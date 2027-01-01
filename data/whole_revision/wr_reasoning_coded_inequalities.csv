@@ -1,0 +1,721 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is neither greater nor smaller than (=) B | 'A ◆ B' means A is not smaller than (≥) B | 'A
+▲ B' means A is not greater than (≤) B | 'A ● B' means A is greater than B | 'A ■ B' means A is smaller than B.
+
+Statement: T ■ W, W ▲ U, U ● Q; R ◆ Q, R ◆ P","Conclusions:
+I. W ■ U
+II. W ★ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: T < W, W <= U, U > Q, R >= Q, R >= P. Possible relation for (W, U): {<, =} → I tests '<'. Possible relation for (W, U): {<, =} → II tests '='. Hence Either I or II is true."
+2,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is greater than B | 'A ▲ B' means A is neither
+greater nor smaller than (=) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: F ◆ A, F ▲ C, C ● G; G ▲ D, D ■ B","Conclusions:
+I. G ▲ D
+II. A ■ B",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: F > A, F = C, C < G, G = D, D <= B. Possible relation for (G, D): {=} → I tests '='. Possible relation for (A, B): {<} → II tests '<='. Hence Both I and II are true."
+3,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is neither greater nor smaller than (=) B | 'A # B' means A is not greater than (≤) B | 'A
+$ B' means A is smaller than B | 'A % B' means A is not smaller than (≥) B | 'A * B' means A is greater than B.
+
+Statement: R $ W, S $ W, S % P; U # P, U * T","Conclusions:
+I. P * S
+II. R % W",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: R < W, S < W, S >= P, U <= P, U > T. Possible relation for (P, S): {<, =} → I tests '>'. Possible relation for (R, W): {<} → II tests '>='. Hence Neither I nor II is true."
+4,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is greater than B | 'A δ B' means A is neither greater
+nor smaller than (=) B | 'A λ B' means A is not smaller than (≥) B | 'A μ B' means A is not greater than (≤) B.
+
+Statement: Z © W, T μ W, T λ X; X δ V, V μ P, Y © P","Conclusions:
+I. P λ Z
+II. W δ Z",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Z < W, T <= W, T >= X, X = V, V <= P, Y < P. Possible relation for (P, Z): {<, =, >} → I tests '>='. Possible relation for (W, Z): {>} → II tests '='. Hence Neither I nor II is true."
+5,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is greater than B | 'A ¥ B' means A is neither greater
+nor smaller than (=) B | 'A ₹ B' means A is not greater than (≤) B | 'A ¢ B' means A is not smaller than (≥) B.
+
+Statement: Y ₹ U, Y ¥ V, V ₹ T; T ₹ P, P ¢ W, W € Z","Conclusions:
+I. U ₹ T
+II. Y ₹ V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: Y <= U, Y = V, V <= T, T <= P, P >= W, W > Z. Possible relation for (U, T): {<, =, >} → I tests '<='. Possible relation for (Y, V): {=} → II tests '<='. Hence Only II is true."
+6,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not smaller than (≥) B | 'A € B' means A is not greater than (≤) B | 'A ¥ B' means A is
+greater than B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is smaller than B.
+
+Statement: B € C, C € D, H € D; F € H, F ₹ G, G € A","Conclusions:
+I. C ¥ H
+II. C € H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: B <= C, C <= D, H <= D, F <= H, F = G, G <= A. Possible relation for (C, H): {<, =, >} → I tests '>'. Possible relation for (C, H): {<, =, >} → II tests '<='. Hence Either I or II is true."
+7,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not greater than (≤) B | 'A ◆ B' means A is not smaller than (≥) B | 'A ▲ B' means A is
+smaller than B | 'A ● B' means A is greater than B | 'A ■ B' means A is neither greater nor smaller than (=) B.
+
+Statement: G ★ H, F ★ H, F ■ B; B ● D, C ● D, C ◆ A","Conclusions:
+I. B ◆ C
+II. B ★ D",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: G <= H, F <= H, F = B, B > D, C > D, C >= A. Possible relation for (B, C): {<, =, >} → I tests '>='. Possible relation for (B, D): {>} → II tests '<='. Hence Neither I nor II is true."
+8,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not smaller than (≥) B | 'A # B' means A is greater than B | 'A $ B' means A is neither
+greater nor smaller than (=) B | 'A % B' means A is smaller than B | 'A * B' means A is not greater than (≤) B.
+
+Statement: S @ Q, Q $ V, T $ V; T * P, P * U","Conclusions:
+I. P # U
+II. V * T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: S >= Q, Q = V, T = V, T <= P, P <= U. Possible relation for (P, U): {<, =} → I tests '>'. Possible relation for (V, T): {=} → II tests '<='. Hence Only II is true."
+9,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is greater than B | 'A ® B' means A is not greater than (≤) B | 'A δ B' means A is smaller
+than B | 'A λ B' means A is neither greater nor smaller than (=) B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: R © W, R μ Q, Q © S; U © S, V ® U, V © P","Conclusions:
+I. V © R
+II. R © P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: R > W, R >= Q, Q > S, U > S, V <= U, V > P. Possible relation for (V, R): {<, =, >} → I tests '>'. Possible relation for (R, P): {<, =, >} → II tests '>'. Hence Neither I nor II is true."
+10,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is neither greater nor smaller than (=) B | 'A ¥ B'
+means A is greater than B | 'A ₹ B' means A is not smaller than (≥) B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: G ¥ H, E ¥ H, E ₹ F; F ₹ A, A £ C, C ₹ D","Conclusions:
+I. C £ F
+II. H ¢ A",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: G > H, E > H, E >= F, F >= A, A < C, C >= D. Possible relation for (C, F): {<, =, >} → I tests '<'. Possible relation for (H, A): {<, =, >} → II tests '<='. Hence Neither I nor II is true."
+11,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is greater than B | 'A δ B' means A is not smaller
+than (≥) B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is neither greater nor smaller than (=) B.
+
+Statement: E © F, F λ C, C μ B; B μ G, H λ G, A ® H","Conclusions:
+I. A ® B
+II. A λ B",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: E < F, F <= C, C = B, B = G, H <= G, A > H. Possible relation for (A, B): {<, =, >} → I tests '>'. Possible relation for (A, B): {<, =, >} → II tests '<='. Hence Either I or II is true."
+12,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is greater than B | 'A € B' means A is not greater than (≤) B | 'A ¥ B' means A is smaller
+than B | 'A ₹ B' means A is not smaller than (≥) B | 'A ¢ B' means A is neither greater nor smaller than (=) B.
+
+Statement: P ₹ R, R ¢ Q, Q ¥ N; N £ L, L ¢ M","Conclusions:
+I. R € Q
+II. R € N",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: P >= R, R = Q, Q < N, N > L, L = M. Possible relation for (R, Q): {=} → I tests '<='. Possible relation for (R, N): {<} → II tests '<='. Hence Both I and II are true."
+13,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is neither greater nor smaller than (=) B | 'A € B' means A is not greater than (≤) B | 'A
+¥ B' means A is not smaller than (≥) B | 'A ₹ B' means A is smaller than B | 'A ¢ B' means A is greater than B.
+
+Statement: V ₹ W, Y ¥ W, U ¢ Y; U ¢ T, Z € T, P ¥ Z","Conclusions:
+I. W € Y
+II. T ¥ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: V < W, Y >= W, U > Y, U > T, Z <= T, P >= Z. Possible relation for (W, Y): {<, =} → I tests '<='. Possible relation for (T, U): {<} → II tests '>='. Hence Only I is true."
+14,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is neither greater nor smaller than (=) B | 'A
+δ B' means A is greater than B | 'A λ B' means A is smaller than B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: E ® C, E ® A, A ® G; F δ G, F λ H, H μ B","Conclusions:
+I. A μ E
+II. G δ H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: E = C, E = A, A = G, F > G, F < H, H >= B. Possible relation for (A, E): {=} → I tests '>='. Possible relation for (G, H): {<} → II tests '>'. Hence Only I is true."
+15,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not smaller than (≥) B | 'A ® B' means A is not greater than (≤) B | 'A δ B' means A is
+neither greater nor smaller than (=) B | 'A λ B' means A is smaller than B | 'A μ B' means A is greater than B.
+
+Statement: U δ Z, U ® W, X ® W; X μ V, V © P","Conclusions:
+I. W ® U
+II. U δ P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: U = Z, U <= W, X <= W, X > V, V >= P. Possible relation for (W, U): {=, >} → I tests '<='. Possible relation for (U, P): {<, =, >} → II tests '='. Hence Neither I nor II is true."
+16,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is greater than B | 'A € B' means A is not greater than (≤) B | 'A ¥ B' means A is smaller
+than B | 'A ₹ B' means A is not smaller than (≥) B | 'A ¢ B' means A is neither greater nor smaller than (=) B.
+
+Statement: O € M, M ¥ N, N £ L; L ¥ K, K ¥ Q, Q € R","Conclusions:
+I. O £ L
+II. O € L",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: O <= M, M < N, N > L, L < K, K < Q, Q <= R. Possible relation for (O, L): {<, =, >} → I tests '>'. Possible relation for (O, L): {<, =, >} → II tests '<='. Hence Either I or II is true."
+17,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is not smaller than (≥) B | 'A $ B' means A is not
+greater than (≤) B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is greater than B.
+
+Statement: F # A, A * H, H $ C; B @ C, B @ D, D # G","Conclusions:
+I. F @ A
+II. B * C",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: F >= A, A > H, H <= C, B < C, B < D, D >= G. Possible relation for (F, A): {=, >} → I tests '<'. Possible relation for (B, C): {<} → II tests '>'. Hence Neither I nor II is true."
+18,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is not greater than (≤) B | 'A δ B' means A is neither
+greater nor smaller than (=) B | 'A λ B' means A is not smaller than (≥) B | 'A μ B' means A is greater than B.
+
+Statement: X μ P, V © P, T λ V; T ® Z, Z μ U, U δ Y","Conclusions:
+I. Y λ T
+II. T © U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: X > P, V < P, T >= V, T <= Z, Z > U, U = Y. Possible relation for (Y, T): {<, =, >} → I tests '>='. Possible relation for (T, U): {<, =, >} → II tests '<'. Hence Neither I nor II is true."
+19,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not greater than (≤) B | 'A # B' means A is neither greater nor smaller than (=) B | 'A
+$ B' means A is greater than B | 'A % B' means A is not smaller than (≥) B | 'A * B' means A is smaller than B.
+
+Statement: W $ P, W * V, V # T; T # Z, U % Z, U # Y","Conclusions:
+I. Z * P
+II. U % P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: W > P, W < V, V = T, T = Z, U >= Z, U = Y. Possible relation for (Z, P): {>} → I tests '<'. Possible relation for (U, P): {>} → II tests '>='. Hence Only II is true."
+20,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is greater than B | 'A ◆ B' means A is not greater than (≤) B | 'A ▲ B' means A is neither
+greater nor smaller than (=) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is not smaller than (≥) B.
+
+Statement: Q ★ L, L ★ O, O ★ P; P ◆ M, K ★ M, N ▲ K","Conclusions:
+I. K ■ Q
+II. K ▲ P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Q > L, L > O, O > P, P <= M, K > M, N = K. Possible relation for (K, Q): {<, =, >} → I tests '>='. Possible relation for (K, P): {>} → II tests '='. Hence Neither I nor II is true."
+21,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not smaller than (≥) B | 'A € B' means A is not greater than (≤) B | 'A ¥ B' means A is
+greater than B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is smaller than B.
+
+Statement: W ₹ T, T € V, Z ₹ V; Z ¢ U, U ₹ P, P ¢ X","Conclusions:
+I. Z ¥ T
+II. Z ₹ T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: W = T, T <= V, Z = V, Z < U, U = P, P < X. Possible relation for (Z, T): {=, >} → I tests '>'. Possible relation for (Z, T): {=, >} → II tests '='. Hence Either I or II is true."
+22,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is neither greater nor smaller than (=) B | 'A
+δ B' means A is smaller than B | 'A λ B' means A is greater than B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: P ® W, U μ W, T © U; T λ Q, V δ Q","Conclusions:
+I. W © T
+II. U δ P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: P = W, U >= W, T <= U, T > Q, V < Q. Possible relation for (W, T): {<, =, >} → I tests '<='. Possible relation for (U, P): {=, >} → II tests '<'. Hence Neither I nor II is true."
+23,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is neither greater nor smaller than (=) B | 'A ◆ B' means A is smaller than B | 'A ▲ B'
+means A is not smaller than (≥) B | 'A ● B' means A is not greater than (≤) B | 'A ■ B' means A is greater than B.
+
+Statement: T ● Q, T ■ P, P ● V; S ▲ V, S ★ U","Conclusions:
+I. S ■ T
+II. U ■ T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: T <= Q, T > P, P <= V, S >= V, S = U. Possible relation for (S, T): {<, =, >} → I tests '>'. Possible relation for (U, T): {<, =, >} → II tests '>'. Hence Neither I nor II is true."
+24,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not greater than (≤) B | 'A € B' means A is smaller than B | 'A ¥ B' means A is not
+smaller than (≥) B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is greater than B.
+
+Statement: D ₹ H, H £ C, C ¢ B; F £ B, F £ E, E £ A","Conclusions:
+I. F € C
+II. C € H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: D = H, H <= C, C > B, F <= B, F <= E, E <= A. Possible relation for (F, C): {<} → I tests '<'. Possible relation for (C, H): {=, >} → II tests '<'. Hence Only I is true."
+25,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is neither greater nor smaller than (=) B | 'A ® B' means A is smaller than B | 'A δ B'
+means A is greater than B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: K © P, P © N, N © L; R μ L, O © R","Conclusions:
+I. O μ P
+II. R δ L",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: K = P, P = N, N = L, R >= L, O = R. Possible relation for (O, P): {=, >} → I tests '>='. Possible relation for (R, L): {=, >} → II tests '>'. Hence Only I is true."
+26,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is neither greater nor smaller than (=) B | 'A ® B' means A is smaller than B | 'A δ B'
+means A is not greater than (≤) B | 'A λ B' means A is greater than B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: Q λ M, M © L, L δ K; R μ K, R λ N","Conclusions:
+I. R λ K
+II. R © K",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: Q > M, M = L, L <= K, R >= K, R > N. Possible relation for (R, K): {=, >} → I tests '>'. Possible relation for (R, K): {=, >} → II tests '='. Hence Either I or II is true."
+27,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is neither greater nor smaller than (=) B | 'A # B' means A is smaller than B | 'A $ B'
+means A is greater than B | 'A % B' means A is not smaller than (≥) B | 'A * B' means A is not greater than (≤) B.
+
+Statement: R $ T, P $ T, P @ V; S % V, S $ Q","Conclusions:
+I. T # S
+II. P * Q",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: R > T, P > T, P = V, S >= V, S > Q. Possible relation for (T, S): {<} → I tests '<'. Possible relation for (P, Q): {<, =, >} → II tests '<='. Hence Only I is true."
+28,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is not smaller than (≥) B | 'A δ B' means A is greater
+than B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is neither greater nor smaller than (=) B.
+
+Statement: P © Q, P ® M, M © L; L δ O, R ® O","Conclusions:
+I. P δ M
+II. P ® O",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: P < Q, P >= M, M < L, L > O, R >= O. Possible relation for (P, M): {=, >} → I tests '>'. Possible relation for (P, O): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+29,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not greater than (≤) B | 'A # B' means A is greater than B | 'A $ B' means A is neither
+greater nor smaller than (=) B | 'A % B' means A is smaller than B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: U % T, T # P, P * Z; X @ Z, W $ X","Conclusions:
+I. P @ T
+II. W $ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: U < T, T > P, P >= Z, X <= Z, W = X. Possible relation for (P, T): {<} → I tests '<='. Possible relation for (W, U): {<, =, >} → II tests '='. Hence Only I is true."
+30,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is greater than B | 'A δ B' means A is not smaller
+than (≥) B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is neither greater nor smaller than (=) B.
+
+Statement: M λ O, M μ N, N © Q; R δ Q, R © L","Conclusions:
+I. L ® R
+II. R μ O",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: M <= O, M = N, N < Q, R >= Q, R < L. Possible relation for (L, R): {>} → I tests '>'. Possible relation for (R, O): {<, =, >} → II tests '='. Hence Only I is true."
+31,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not smaller than (≥) B | 'A € B' means A is greater than B | 'A ¥ B' means A is smaller
+than B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: L ¥ N, L ₹ P, P ¥ K; K £ M, Q € M","Conclusions:
+I. L € Q
+II. L ¢ Q",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: L < N, L = P, P < K, K >= M, Q > M. Possible relation for (L, Q): {<, =, >} → I tests '>'. Possible relation for (L, Q): {<, =, >} → II tests '<='. Hence Either I or II is true."
+32,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is greater than B | 'A # B' means A is smaller than B | 'A $ B' means A is not greater
+than (≤) B | 'A % B' means A is not smaller than (≥) B | 'A * B' means A is neither greater nor smaller than (=) B.
+
+Statement: T % R, R @ V, V % Q; Q # S, S * W, W % P","Conclusions:
+I. T * Q
+II. R @ P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: T >= R, R > V, V >= Q, Q < S, S = W, W >= P. Possible relation for (T, Q): {>} → I tests '='. Possible relation for (R, P): {<, =, >} → II tests '>'. Hence Neither I nor II is true."
+33,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A
+▲ B' means A is not greater than (≤) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is greater than B.
+
+Statement: Z ■ T, T ● W, W ■ X; X ▲ P, P ■ Y","Conclusions:
+I. T ■ Z
+II. X ● W",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: Z > T, T < W, W > X, X <= P, P > Y. Possible relation for (T, Z): {<} → I tests '>'. Possible relation for (X, W): {<} → II tests '<'. Hence Only II is true."
+34,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is greater than B | 'A ▲ B' means A is neither
+greater nor smaller than (=) B | 'A ● B' means A is not greater than (≤) B | 'A ■ B' means A is smaller than B.
+
+Statement: O ▲ M, M ■ Q, R ★ Q; P ★ R, P ◆ L","Conclusions:
+I. O ▲ L
+II. M ● L",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: O = M, M < Q, R >= Q, P >= R, P > L. Possible relation for (O, L): {<, =, >} → I tests '='. Possible relation for (M, L): {<, =, >} → II tests '<='. Hence Neither I nor II is true."
+35,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is greater than B | 'A # B' means A is smaller than B | 'A $ B' means A is not smaller
+than (≥) B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is not greater than (≤) B.
+
+Statement: E % A, A $ D, B % D; B $ C, G # C","Conclusions:
+I. E % C
+II. B $ E",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: E = A, A >= D, B = D, B >= C, G < C. Possible relation for (E, C): {=, >} → I tests '='. Possible relation for (B, E): {<, =} → II tests '>='. Hence Neither I nor II is true."
+36,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is neither greater nor smaller than (=) B | 'A € B' means A is not smaller than (≥) B | 'A
+¥ B' means A is greater than B | 'A ₹ B' means A is not greater than (≤) B | 'A ¢ B' means A is smaller than B.
+
+Statement: K ₹ O, K € N, N ₹ Q; Q £ P, L € P","Conclusions:
+I. Q ¥ O
+II. Q ₹ O",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: K <= O, K >= N, N <= Q, Q = P, L >= P. Possible relation for (Q, O): {<, =, >} → I tests '>'. Possible relation for (Q, O): {<, =, >} → II tests '<='. Hence Either I or II is true."
+37,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is not smaller than (≥) B | 'A δ B' means A is
+neither greater nor smaller than (=) B | 'A λ B' means A is smaller than B | 'A μ B' means A is greater than B.
+
+Statement: W μ Y, Y μ U, P ® U; P λ T, T δ V","Conclusions:
+I. P λ Y
+II. T ® U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: W > Y, Y > U, P >= U, P < T, T = V. Possible relation for (P, Y): {<, =, >} → I tests '<'. Possible relation for (T, U): {>} → II tests '>='. Hence Only II is true."
+38,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is neither greater nor smaller than (=) B | 'A € B' means A is not greater than (≤) B | 'A
+¥ B' means A is smaller than B | 'A ₹ B' means A is not smaller than (≥) B | 'A ¢ B' means A is greater than B.
+
+Statement: P £ R, Q ¢ P, Q ¢ L; L £ K, K ¥ O, O £ M","Conclusions:
+I. M ¢ K
+II. Q ₹ K",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: P = R, Q > P, Q > L, L = K, K < O, O = M. Possible relation for (M, K): {>} → I tests '>'. Possible relation for (Q, K): {>} → II tests '>='. Hence Both I and II are true."
+39,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is not greater than (≤) B | 'A ▲ B' means A is
+neither greater nor smaller than (=) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is greater than B.
+
+Statement: U ■ S, Q ★ S, Q ▲ P; P ■ W, W ● V, V ▲ R","Conclusions:
+I. W ◆ V
+II. S ● R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: U > S, Q >= S, Q = P, P > W, W < V, V = R. Possible relation for (W, V): {<} → I tests '<='. Possible relation for (S, R): {<, =, >} → II tests '<'. Hence Only I is true."
+40,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is not smaller than (≥) B | 'A $ B' means A is neither
+greater nor smaller than (=) B | 'A % B' means A is not greater than (≤) B | 'A * B' means A is greater than B.
+
+Statement: Y @ U, U * Z, Z $ W; X $ W, X * T, V * T","Conclusions:
+I. X * Y
+II. Y # Z",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Y < U, U > Z, Z = W, X = W, X > T, V > T. Possible relation for (X, Y): {<, =, >} → I tests '>'. Possible relation for (Y, Z): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+41,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is greater than B | 'A ◆ B' means A is not smaller than (≥) B | 'A ▲ B' means A is neither
+greater nor smaller than (=) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: W ◆ R, R ● S, S ◆ V; P ◆ V, T ◆ P","Conclusions:
+I. T ★ R
+II. T ■ R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: W >= R, R < S, S >= V, P >= V, T >= P. Possible relation for (T, R): {<, =, >} → I tests '>'. Possible relation for (T, R): {<, =, >} → II tests '<='. Hence Either I or II is true."
+42,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is not greater than (≤) B | 'A $ B' means A is greater
+than B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: B $ E, E % H, H # A; A % D, C $ D","Conclusions:
+I. D # C
+II. B $ D",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: B > E, E = H, H <= A, A = D, C > D. Possible relation for (D, C): {<} → I tests '<='. Possible relation for (B, D): {<, =, >} → II tests '>'. Hence Only I is true."
+43,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is greater than B | 'A ® B' means A is not greater than (≤) B | 'A δ B' means A is neither
+greater nor smaller than (=) B | 'A λ B' means A is not smaller than (≥) B | 'A μ B' means A is smaller than B.
+
+Statement: V λ R, R © P, P ® W; W μ U, Q © U","Conclusions:
+I. W λ V
+II. V μ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: V >= R, R > P, P <= W, W < U, Q > U. Possible relation for (W, V): {<, =, >} → I tests '>='. Possible relation for (V, U): {<, =, >} → II tests '<'. Hence Neither I nor II is true."
+44,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A
+▲ B' means A is greater than B | 'A ● B' means A is smaller than B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: Q ■ R, L ■ Q, K ● L; K ■ N, N ● O, O ▲ M","Conclusions:
+I. Q ◆ L
+II. K ★ L",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Q <= R, L <= Q, K < L, K <= N, N < O, O > M. Possible relation for (Q, L): {=, >} → I tests '='. Possible relation for (K, L): {<} → II tests '>='. Hence Neither I nor II is true."
+45,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is neither greater nor smaller than (=) B | 'A ¥ B'
+means A is not smaller than (≥) B | 'A ₹ B' means A is not greater than (≤) B | 'A ¢ B' means A is greater than B.
+
+Statement: O ₹ N, R ₹ N, K ¥ R; K ₹ M, P ¢ M, Q ¥ P","Conclusions:
+I. N ¥ P
+II. R € N",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: O <= N, R <= N, K >= R, K <= M, P > M, Q >= P. Possible relation for (N, P): {<, =, >} → I tests '>='. Possible relation for (R, N): {<, =} → II tests '='. Hence Neither I nor II is true."
+46,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is neither greater nor smaller than (=) B | 'A ◆ B' means A is smaller than B | 'A ▲ B'
+means A is greater than B | 'A ● B' means A is not greater than (≤) B | 'A ■ B' means A is not smaller than (≥) B.
+
+Statement: Q ◆ M, Q ● R, R ● L; L ■ K, K ◆ N","Conclusions:
+I. R ▲ Q
+II. R ★ Q",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: Q < M, Q <= R, R <= L, L >= K, K < N. Possible relation for (R, Q): {=, >} → I tests '>'. Possible relation for (R, Q): {=, >} → II tests '='. Hence Either I or II is true."
+47,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is neither greater nor smaller than (=) B | 'A $ B'
+means A is not greater than (≤) B | 'A % B' means A is greater than B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: W * U, U % T, T # S; S $ P, P $ Q","Conclusions:
+I. U * S
+II. W # S",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: W >= U, U > T, T = S, S <= P, P <= Q. Possible relation for (U, S): {>} → I tests '>='. Possible relation for (W, S): {>} → II tests '='. Hence Only I is true."
+48,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is neither greater nor smaller than (=) B | 'A € B' means A is smaller than B | 'A ¥ B'
+means A is not smaller than (≥) B | 'A ₹ B' means A is not greater than (≤) B | 'A ¢ B' means A is greater than B.
+
+Statement: H ¢ G, G £ B, B ¥ C; C ¢ A, A £ D","Conclusions:
+I. A ¥ H
+II. A € G",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: H > G, G = B, B >= C, C > A, A = D. Possible relation for (A, H): {<} → I tests '>='. Possible relation for (A, G): {<} → II tests '<'. Hence Only II is true."
+49,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not greater than (≤) B | 'A ◆ B' means A is greater than B | 'A ▲ B' means A is neither
+greater nor smaller than (=) B | 'A ● B' means A is not smaller than (≥) B | 'A ■ B' means A is smaller than B.
+
+Statement: A ● B, H ★ B, H ● F; F ▲ E, E ▲ G","Conclusions:
+I. G ● F
+II. F ▲ H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: A >= B, H <= B, H >= F, F = E, E = G. Possible relation for (G, F): {=} → I tests '>='. Possible relation for (F, H): {<, =} → II tests '='. Hence Only I is true."
+50,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is neither greater nor smaller than (=) B | 'A # B' means A is greater than B | 'A $ B'
+means A is smaller than B | 'A % B' means A is not smaller than (≥) B | 'A * B' means A is not greater than (≤) B.
+
+Statement: K % P, P $ Q, L $ Q; L @ N, N % O, O # M","Conclusions:
+I. M @ N
+II. O $ P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: K >= P, P < Q, L < Q, L = N, N >= O, O > M. Possible relation for (M, N): {<} → I tests '='. Possible relation for (O, P): {<, =, >} → II tests '<'. Hence Neither I nor II is true."
+51,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is greater than B | 'A $ B' means A is not greater
+than (≤) B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: F * B, G % F, G * D; D @ H, H $ E, C * E","Conclusions:
+I. E @ C
+II. E % C",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: F >= B, G = F, G >= D, D < H, H <= E, C >= E. Possible relation for (E, C): {<, =} → I tests '<'. Possible relation for (E, C): {<, =} → II tests '='. Hence Either I or II is true."
+52,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is neither greater nor smaller than (=) B | 'A ¥ B'
+means A is not smaller than (≥) B | 'A ₹ B' means A is greater than B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: P ₹ Q, Q ¢ L, L £ N; N € M, M ¢ O","Conclusions:
+I. L £ M
+II. Q ¥ O",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: P > Q, Q <= L, L < N, N = M, M <= O. Possible relation for (L, M): {<} → I tests '<'. Possible relation for (Q, O): {<} → II tests '>='. Hence Only I is true."
+53,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not smaller than (≥) B | 'A ® B' means A is not greater than (≤) B | 'A δ B' means A is
+greater than B | 'A λ B' means A is neither greater nor smaller than (=) B | 'A μ B' means A is smaller than B.
+
+Statement: X © Y, Y ® Z, T δ Z; T ® V, V δ P, P μ U","Conclusions:
+I. Y δ V
+II. V ® Z",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: X >= Y, Y <= Z, T > Z, T <= V, V > P, P < U. Possible relation for (Y, V): {<} → I tests '>'. Possible relation for (V, Z): {>} → II tests '<='. Hence Neither I nor II is true."
+54,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is smaller than B | 'A ◆ B' means A is greater than B | 'A ▲ B' means A is neither greater
+nor smaller than (=) B | 'A ● B' means A is not smaller than (≥) B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: T ▲ V, V ◆ Q, P ◆ Q; W ■ P, W ▲ R, R ▲ S","Conclusions:
+I. R ■ T
+II. S ▲ V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: T = V, V > Q, P > Q, W <= P, W = R, R = S. Possible relation for (R, T): {<, =, >} → I tests '<='. Possible relation for (S, V): {<, =, >} → II tests '='. Hence Neither I nor II is true."
+55,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is greater than B | 'A ® B' means A is not greater than (≤) B | 'A δ B' means A is neither
+greater nor smaller than (=) B | 'A λ B' means A is smaller than B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: Z δ W, U © W, U © Y; P ® Y, V λ P, X © V","Conclusions:
+I. W ® X
+II. Z ® V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Z = W, U > W, U > Y, P <= Y, V < P, X > V. Possible relation for (W, X): {<, =, >} → I tests '<='. Possible relation for (Z, V): {<, =, >} → II tests '<='. Hence Neither I nor II is true."
+56,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is not smaller than (≥) B | 'A ¥ B' means A is greater
+than B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: G € D, D ¢ A, E £ A; E € H, F ¥ H, B ¢ F","Conclusions:
+I. G ¥ B
+II. G ¢ B",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: G >= D, D <= A, E < A, E >= H, F > H, B <= F. Possible relation for (G, B): {<, =, >} → I tests '>'. Possible relation for (G, B): {<, =, >} → II tests '<='. Hence Either I or II is true."
+57,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is smaller than B | 'A δ B' means A is not
+smaller than (≥) B | 'A λ B' means A is greater than B | 'A μ B' means A is neither greater nor smaller than (=) B.
+
+Statement: R μ P, P μ Q, Q μ V; V μ W, S λ W, S λ T","Conclusions:
+I. V λ T
+II. T © V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: R = P, P = Q, Q = V, V = W, S > W, S > T. Possible relation for (V, T): {<, =, >} → I tests '>'. Possible relation for (T, V): {<, =, >} → II tests '<='. Hence Neither I nor II is true."
+58,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is neither greater nor smaller than (=) B | 'A ◆ B' means A is not greater than (≤) B | 'A
+▲ B' means A is smaller than B | 'A ● B' means A is greater than B | 'A ■ B' means A is not smaller than (≥) B.
+
+Statement: R ▲ W, S ★ W, S ● U; U ■ Q, Q ★ P","Conclusions:
+I. Q ▲ U
+II. S ▲ R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: R < W, S = W, S > U, U >= Q, Q = P. Possible relation for (Q, U): {<, =} → I tests '<'. Possible relation for (S, R): {>} → II tests '<'. Hence Neither I nor II is true."
+59,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is greater than B | 'A # B' means A is smaller than B | 'A $ B' means A is neither greater
+nor smaller than (=) B | 'A % B' means A is not smaller than (≥) B | 'A * B' means A is not greater than (≤) B.
+
+Statement: P # Q, Q $ T, T % R; V # R, V % U","Conclusions:
+I. P $ R
+II. Q @ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: P < Q, Q = T, T >= R, V < R, V >= U. Possible relation for (P, R): {<, =, >} → I tests '='. Possible relation for (Q, U): {>} → II tests '>'. Hence Only II is true."
+60,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is greater than B | 'A ® B' means A is not smaller than (≥) B | 'A δ B' means A is not
+greater than (≤) B | 'A λ B' means A is neither greater nor smaller than (=) B | 'A μ B' means A is smaller than B.
+
+Statement: T ® X, X © U, U © W; W μ Y, Y ® P","Conclusions:
+I. U μ T
+II. U © Y",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: T >= X, X > U, U > W, W < Y, Y >= P. Possible relation for (U, T): {<} → I tests '<'. Possible relation for (U, Y): {<, =, >} → II tests '>'. Hence Only I is true."
+61,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is greater than B | 'A ▲ B' means A is not
+greater than (≤) B | 'A ● B' means A is neither greater nor smaller than (=) B | 'A ■ B' means A is smaller than B.
+
+Statement: Q ■ N, N ★ K, P ● K; L ◆ P, L ★ M, M ◆ R","Conclusions:
+I. N ◆ K
+II. N ● K",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: Q < N, N >= K, P = K, L > P, L >= M, M > R. Possible relation for (N, K): {=, >} → I tests '>'. Possible relation for (N, K): {=, >} → II tests '='. Hence Either I or II is true."
+62,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is greater than B | 'A ® B' means A is neither greater nor smaller than (=) B | 'A δ B'
+means A is not smaller than (≥) B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is smaller than B.
+
+Statement: B λ G, B © E, E δ H; D μ H, A δ D","Conclusions:
+I. H ® G
+II. E λ D",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: B <= G, B > E, E >= H, D < H, A >= D. Possible relation for (H, G): {<} → I tests '='. Possible relation for (E, D): {>} → II tests '<='. Hence Neither I nor II is true."
+63,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is neither greater nor smaller than (=) B | 'A # B' means A is smaller than B | 'A $ B'
+means A is not greater than (≤) B | 'A % B' means A is greater than B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: X % T, T $ Y, Y $ P; P @ Z, Z $ V, U % V","Conclusions:
+I. Z * T
+II. V * U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: X > T, T <= Y, Y <= P, P = Z, Z <= V, U > V. Possible relation for (Z, T): {=, >} → I tests '>='. Possible relation for (V, U): {<} → II tests '>='. Hence Only I is true."
+64,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is smaller than B | 'A δ B' means A is neither
+greater nor smaller than (=) B | 'A λ B' means A is greater than B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: V μ T, T ® Z, U ® Z; X δ U, X δ W, W δ P","Conclusions:
+I. U δ X
+II. X δ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: V >= T, T < Z, U < Z, X = U, X = W, W = P. Possible relation for (U, X): {=} → I tests '='. Possible relation for (X, U): {=} → II tests '='. Hence Both I and II are true."
+65,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not greater than (≤) B | 'A # B' means A is neither greater nor smaller than (=) B | 'A
+$ B' means A is greater than B | 'A % B' means A is smaller than B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: E * C, C * H, D * H; G # D, B * G","Conclusions:
+I. E % C
+II. D * C",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: E >= C, C >= H, D >= H, G = D, B >= G. Possible relation for (E, C): {=, >} → I tests '<'. Possible relation for (D, C): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+66,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A
+▲ B' means A is greater than B | 'A ● B' means A is smaller than B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: V ★ T, W ★ V, W ■ P; P ● R, R ● S","Conclusions:
+I. P ▲ T
+II. P ◆ T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: V >= T, W >= V, W <= P, P < R, R < S. Possible relation for (P, T): {=, >} → I tests '>'. Possible relation for (P, T): {=, >} → II tests '='. Hence Either I or II is true."
+67,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not smaller than (≥) B | 'A # B' means A is not greater than (≤) B | 'A $ B' means A is
+greater than B | 'A % B' means A is smaller than B | 'A * B' means A is neither greater nor smaller than (=) B.
+
+Statement: P $ K, K # O, O * L; L $ N, M $ N, M $ Q","Conclusions:
+I. M # K
+II. N % Q",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: P > K, K <= O, O = L, L > N, M > N, M > Q. Possible relation for (M, K): {<, =, >} → I tests '<='. Possible relation for (N, Q): {<, =, >} → II tests '<'. Hence Neither I nor II is true."
+68,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not greater than (≤) B | 'A # B' means A is neither greater nor smaller than (=) B | 'A
+$ B' means A is greater than B | 'A % B' means A is smaller than B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: X $ W, W $ Z, Z * T; T $ U, U $ P","Conclusions:
+I. Z % X
+II. P % X",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: X > W, W > Z, Z >= T, T > U, U > P. Possible relation for (Z, X): {<} → I tests '<'. Possible relation for (P, X): {<} → II tests '<'. Hence Both I and II are true."
+69,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is greater than B | 'A € B' means A is smaller than B | 'A ¥ B' means A is not smaller than
+(≥) B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: T ₹ U, U ¥ P, P € V; V ₹ Z, Z ¥ W","Conclusions:
+I. Z ¢ W
+II. P ¢ T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: T = U, U >= P, P < V, V = Z, Z >= W. Possible relation for (Z, W): {=, >} → I tests '<='. Possible relation for (P, T): {<, =} → II tests '<='. Hence Only II is true."
+70,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not greater than (≤) B | 'A € B' means A is greater than B | 'A ¥ B' means A is neither
+greater nor smaller than (=) B | 'A ₹ B' means A is smaller than B | 'A ¢ B' means A is not smaller than (≥) B.
+
+Statement: A ¥ E, E ¥ F, F € G; B £ G, B € D, H € D","Conclusions:
+I. F € G
+II. D ₹ G",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: A = E, E = F, F > G, B <= G, B > D, H > D. Possible relation for (F, G): {>} → I tests '>'. Possible relation for (D, G): {<} → II tests '<'. Hence Both I and II are true."
+71,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is greater than B | 'A δ B' means A is not greater
+than (≤) B | 'A λ B' means A is neither greater nor smaller than (=) B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: P © K, P μ O, O © R; R © M, M © L","Conclusions:
+I. P ® L
+II. P δ L",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: P < K, P >= O, O < R, R < M, M < L. Possible relation for (P, L): {<, =, >} → I tests '>'. Possible relation for (P, L): {<, =, >} → II tests '<='. Hence Either I or II is true."
+72,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not smaller than (≥) B | 'A # B' means A is smaller than B | 'A $ B' means A is not
+greater than (≤) B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is greater than B.
+
+Statement: Q # W, W % R, R % T; P @ T, S $ P, S * U","Conclusions:
+I. R * U
+II. S # T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Q < W, W = R, R = T, P >= T, S <= P, S > U. Possible relation for (R, U): {<, =, >} → I tests '>'. Possible relation for (S, T): {<, =, >} → II tests '<'. Hence Neither I nor II is true."
+73,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is greater than B | 'A # B' means A is not smaller than (≥) B | 'A $ B' means A is smaller
+than B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is not greater than (≤) B.
+
+Statement: S $ V, R % V, R @ P; P # U, Q # U, Q # W","Conclusions:
+I. P * Q
+II. Q % S",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: S < V, R = V, R > P, P >= U, Q >= U, Q >= W. Possible relation for (P, Q): {<, =, >} → I tests '<='. Possible relation for (Q, S): {<, =, >} → II tests '='. Hence Neither I nor II is true."
+74,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is smaller than B | 'A ◆ B' means A is not greater than (≤) B | 'A ▲ B' means A is neither
+greater nor smaller than (=) B | 'A ● B' means A is not smaller than (≥) B | 'A ■ B' means A is greater than B.
+
+Statement: Y ● U, X ★ U, T ● X; T ★ V, V ◆ P, P ★ Z","Conclusions:
+I. Y ★ T
+II. Y ● P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Y >= U, X < U, T >= X, T < V, V <= P, P < Z. Possible relation for (Y, T): {<, =, >} → I tests '<'. Possible relation for (Y, P): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+75,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is not greater than (≤) B | 'A ¥ B' means A is greater
+than B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is not smaller than (≥) B.
+
+Statement: P ¢ X, X € V, V ¢ Z; Z ¥ W, U ¥ W","Conclusions:
+I. W € Z
+II. U ¢ Z",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: P >= X, X <= V, V >= Z, Z > W, U > W. Possible relation for (W, Z): {<} → I tests '<='. Possible relation for (U, Z): {<, =, >} → II tests '>='. Hence Only I is true."
+76,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not greater than (≤) B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A
+▲ B' means A is not smaller than (≥) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is greater than B.
+
+Statement: W ■ P, U ▲ P, V ★ U; V ★ S, S ■ R, R ▲ T","Conclusions:
+I. P ■ R
+II. P ★ R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: W > P, U >= P, V <= U, V <= S, S > R, R >= T. Possible relation for (P, R): {<, =, >} → I tests '>'. Possible relation for (P, R): {<, =, >} → II tests '<='. Hence Either I or II is true."
+77,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is neither greater nor smaller than (=) B | 'A ® B' means A is not smaller than (≥) B | 'A
+δ B' means A is smaller than B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is greater than B.
+
+Statement: U λ X, U © V, W δ V; W ® P, P δ T","Conclusions:
+I. P δ V
+II. P λ V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: U <= X, U = V, W < V, W >= P, P < T. Possible relation for (P, V): {<} → I tests '<'. Possible relation for (P, V): {<} → II tests '<='. Hence Both I and II are true."
+78,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is neither greater nor smaller than (=) B | 'A ® B' means A is not smaller than (≥) B | 'A
+δ B' means A is smaller than B | 'A λ B' means A is greater than B | 'A μ B' means A is not greater than (≤) B.
+
+Statement: E λ H, B μ H, B ® F; F δ C, C ® A","Conclusions:
+I. H λ E
+II. A © H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: E > H, B <= H, B >= F, F < C, C >= A. Possible relation for (H, E): {<} → I tests '>'. Possible relation for (A, H): {<, =, >} → II tests '='. Hence Neither I nor II is true."
+79,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is not smaller than (≥) B | 'A $ B' means A is neither
+greater nor smaller than (=) B | 'A % B' means A is greater than B | 'A * B' means A is not greater than (≤) B.
+
+Statement: F $ G, B * G, C * B; C * A, E % A, H * E","Conclusions:
+I. H @ E
+II. H # G",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: F = G, B <= G, C <= B, C <= A, E > A, H <= E. Possible relation for (H, E): {<, =} → I tests '<'. Possible relation for (H, G): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+80,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is greater than B | 'A ◆ B' means A is smaller than B | 'A ▲ B' means A is not greater
+than (≤) B | 'A ● B' means A is neither greater nor smaller than (=) B | 'A ■ B' means A is not smaller than (≥) B.
+
+Statement: V ◆ R, R ● W, W ■ U; U ▲ P, P ★ Q, Q ■ T","Conclusions:
+I. T ■ R
+II. R ■ P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: V < R, R = W, W >= U, U <= P, P > Q, Q >= T. Possible relation for (T, R): {<, =, >} → I tests '>='. Possible relation for (R, P): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+81,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is neither greater nor smaller than (=) B | 'A € B' means A is not smaller than (≥) B | 'A
+¥ B' means A is not greater than (≤) B | 'A ₹ B' means A is greater than B | 'A ¢ B' means A is smaller than B.
+
+Statement: T € S, V ¢ S, V ₹ Q; Q ¥ W, W £ U, U ₹ R","Conclusions:
+I. S ₹ U
+II. S ¥ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: T >= S, V < S, V > Q, Q <= W, W = U, U > R. Possible relation for (S, U): {<, =, >} → I tests '>'. Possible relation for (S, U): {<, =, >} → II tests '<='. Hence Either I or II is true."
+82,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not greater than (≤) B | 'A # B' means A is greater than B | 'A $ B' means A is neither
+greater nor smaller than (=) B | 'A % B' means A is smaller than B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: R # W, W $ P, P @ U; U @ T, Q % T, Q $ S","Conclusions:
+I. T # Q
+II. Q % W",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: R > W, W = P, P <= U, U <= T, Q < T, Q = S. Possible relation for (T, Q): {>} → I tests '>'. Possible relation for (Q, W): {<, =, >} → II tests '<'. Hence Only I is true."
+83,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not greater than (≤) B | 'A € B' means A is not smaller than (≥) B | 'A ¥ B' means A is
+greater than B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is smaller than B.
+
+Statement: R £ K, R £ L, L £ Q; Q ₹ M, M ₹ N","Conclusions:
+I. N ¢ L
+II. R ¢ Q",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: R <= K, R <= L, L <= Q, Q = M, M = N. Possible relation for (N, L): {=, >} → I tests '<'. Possible relation for (R, Q): {<, =} → II tests '<'. Hence Neither I nor II is true."
+84,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not greater than (≤) B | 'A ◆ B' means A is greater than B | 'A ▲ B' means A is not
+smaller than (≥) B | 'A ● B' means A is neither greater nor smaller than (=) B | 'A ■ B' means A is smaller than B.
+
+Statement: W ▲ P, P ▲ Y, Y ■ T; T ◆ X, X ▲ U","Conclusions:
+I. U ◆ T
+II. W ■ T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: W >= P, P >= Y, Y < T, T > X, X >= U. Possible relation for (U, T): {<} → I tests '>'. Possible relation for (W, T): {<, =, >} → II tests '<'. Hence Neither I nor II is true."
+85,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not smaller than (≥) B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A
+▲ B' means A is greater than B | 'A ● B' means A is smaller than B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: A ★ G, G ▲ B, H ■ B; H ◆ E, E ▲ C","Conclusions:
+I. H ▲ G
+II. C ■ B",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: A >= G, G > B, H <= B, H = E, E > C. Possible relation for (H, G): {<} → I tests '>'. Possible relation for (C, B): {<} → II tests '<='. Hence Only II is true."
+86,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is not smaller than (≥) B | 'A ¥ B' means A is greater
+than B | 'A ₹ B' means A is not greater than (≤) B | 'A ¢ B' means A is neither greater nor smaller than (=) B.
+
+Statement: W £ Y, V £ Y, V £ T; Z ¢ T, Z ₹ X, X ¢ U","Conclusions:
+I. U ¥ T
+II. U ¢ T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: W < Y, V < Y, V < T, Z = T, Z <= X, X = U. Possible relation for (U, T): {=, >} → I tests '>'. Possible relation for (U, T): {=, >} → II tests '='. Hence Either I or II is true."
+87,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is greater than B | 'A € B' means A is not smaller than (≥) B | 'A ¥ B' means A is not
+greater than (≤) B | 'A ₹ B' means A is smaller than B | 'A ¢ B' means A is neither greater nor smaller than (=) B.
+
+Statement: L € R, R € O, O £ N; N ¢ M, M ₹ K","Conclusions:
+I. R € M
+II. K € O",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: L >= R, R >= O, O > N, N = M, M < K. Possible relation for (R, M): {>} → I tests '>='. Possible relation for (K, O): {<, =, >} → II tests '>='. Hence Only I is true."
+88,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is neither greater nor smaller than (=) B | 'A
+δ B' means A is greater than B | 'A λ B' means A is smaller than B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: V © W, V μ S, S μ T; U © T, Q δ U, Q ® R","Conclusions:
+I. V λ W
+II. U λ Q",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: V <= W, V >= S, S >= T, U <= T, Q > U, Q = R. Possible relation for (V, W): {<, =} → I tests '<'. Possible relation for (U, Q): {<} → II tests '<'. Hence Only II is true."
+89,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is neither greater nor smaller than (=) B | 'A δ B'
+means A is greater than B | 'A λ B' means A is not smaller than (≥) B | 'A μ B' means A is not greater than (≤) B.
+
+Statement: P ® U, U ® V, T © V; Z © T, Z ® W","Conclusions:
+I. T μ V
+II. W λ V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: P = U, U = V, T < V, Z < T, Z = W. Possible relation for (T, V): {<} → I tests '<='. Possible relation for (W, V): {<} → II tests '>='. Hence Only I is true."
+90,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is greater than B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A ▲ B'
+means A is smaller than B | 'A ● B' means A is not smaller than (≥) B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: Z ◆ U, U ■ T, T ■ Y; Y ■ V, X ★ V, X ● W","Conclusions:
+I. W ★ U
+II. W ● T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Z = U, U <= T, T <= Y, Y <= V, X > V, X >= W. Possible relation for (W, U): {<, =, >} → I tests '>'. Possible relation for (W, T): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+91,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is greater than B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A ▲ B'
+means A is smaller than B | 'A ● B' means A is not greater than (≤) B | 'A ■ B' means A is not smaller than (≥) B.
+
+Statement: X ◆ U, X ◆ T, T ● P; P ★ W, V ▲ W, V ★ Y","Conclusions:
+I. U ★ W
+II. U ● W",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: X = U, X = T, T <= P, P > W, V < W, V > Y. Possible relation for (U, W): {<, =, >} → I tests '>'. Possible relation for (U, W): {<, =, >} → II tests '<='. Hence Either I or II is true."
+92,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not greater than (≤) B | 'A # B' means A is neither greater nor smaller than (=) B | 'A
+$ B' means A is smaller than B | 'A % B' means A is greater than B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: W @ P, P $ V, V @ S; S @ Q, Q $ U, T $ U","Conclusions:
+I. P # Q
+II. V * T",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: W <= P, P < V, V <= S, S <= Q, Q < U, T < U. Possible relation for (P, Q): {<} → I tests '='. Possible relation for (V, T): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+93,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is greater than B | 'A $ B' means A is not smaller
+than (≥) B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is not greater than (≤) B.
+
+Statement: H # A, F # A, F * D; D # E, E * C","Conclusions:
+I. H @ C
+II. E * H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: H > A, F > A, F <= D, D > E, E <= C. Possible relation for (H, C): {<, =, >} → I tests '<'. Possible relation for (E, H): {<, =, >} → II tests '<='. Hence Neither I nor II is true."
+94,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is greater than B | 'A ® B' means A is smaller than B | 'A δ B' means A is neither greater
+nor smaller than (=) B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: T λ W, W δ V, V μ R; R μ U, U μ P, Q ® P","Conclusions:
+I. Q λ V
+II. Q δ W",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: T <= W, W = V, V >= R, R >= U, U >= P, Q < P. Possible relation for (Q, V): {<} → I tests '<='. Possible relation for (Q, W): {<} → II tests '='. Hence Only I is true."
+95,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is neither greater nor smaller than (=) B | 'A € B' means A is not greater than (≤) B | 'A
+¥ B' means A is greater than B | 'A ₹ B' means A is not smaller than (≥) B | 'A ¢ B' means A is smaller than B.
+
+Statement: P ¢ Y, P ¢ X, X ₹ T; T ¥ Z, Z ¢ W, V £ W","Conclusions:
+I. V ¢ Z
+II. P ¥ Y",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: P < Y, P < X, X >= T, T > Z, Z < W, V = W. Possible relation for (V, Z): {>} → I tests '<'. Possible relation for (P, Y): {<} → II tests '>'. Hence Neither I nor II is true."
+96,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is greater than B | 'A € B' means A is smaller than B | 'A ¥ B' means A is neither greater
+nor smaller than (=) B | 'A ₹ B' means A is not smaller than (≥) B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: V ¥ P, W ¥ V, W £ X; X € Z, Z ₹ Y, Y £ U","Conclusions:
+I. V £ Y
+II. V ¢ Y",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: V = P, W = V, W > X, X < Z, Z >= Y, Y > U. Possible relation for (V, Y): {<, =, >} → I tests '>'. Possible relation for (V, Y): {<, =, >} → II tests '<='. Hence Either I or II is true."
+97,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not greater than (≤) B | 'A ◆ B' means A is smaller than B | 'A ▲ B' means A is greater
+than B | 'A ● B' means A is not smaller than (≥) B | 'A ■ B' means A is neither greater nor smaller than (=) B.
+
+Statement: W ▲ Q, V ■ Q, V ■ R; P ■ R, P ● T, U ■ T","Conclusions:
+I. T ■ R
+II. Q ▲ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: W > Q, V = Q, V = R, P = R, P >= T, U = T. Possible relation for (T, R): {<, =} → I tests '='. Possible relation for (Q, U): {=, >} → II tests '>'. Hence Neither I nor II is true."
+98,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is neither greater nor smaller than (=) B | 'A ◆ B' means A is not greater than (≤) B | 'A
+▲ B' means A is not smaller than (≥) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is greater than B.
+
+Statement: Z ● T, T ★ V, V ● X; U ● X, U ■ Y, W ▲ Y","Conclusions:
+I. Z ★ W
+II. V ▲ W",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Z < T, T = V, V < X, U < X, U > Y, W >= Y. Possible relation for (Z, W): {<, =, >} → I tests '='. Possible relation for (V, W): {<, =, >} → II tests '>='. Hence Neither I nor II is true."
+99,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is not smaller than (≥) B | 'A $ B' means A is greater
+than B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is not greater than (≤) B.
+
+Statement: T # V, V * S, P # S; P @ Q, Q % U","Conclusions:
+I. P $ V
+II. U $ P",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: T >= V, V <= S, P >= S, P < Q, Q = U. Possible relation for (P, V): {=, >} → I tests '>'. Possible relation for (U, P): {>} → II tests '>'. Hence Only II is true."
+100,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is greater than B | 'A € B' means A is not smaller than (≥) B | 'A ¥ B' means A is smaller
+than B | 'A ₹ B' means A is neither greater nor smaller than (=) B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: Q ₹ N, Q ₹ P, P ₹ K; K ¢ O, O ¥ R","Conclusions:
+I. N ¥ R
+II. O ¢ R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: Q = N, Q = P, P = K, K <= O, O < R. Possible relation for (N, R): {<} → I tests '<'. Possible relation for (O, R): {<} → II tests '<='. Hence Both I and II are true."
+101,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is smaller than B | 'A ® B' means A is greater than B | 'A δ B' means A is not smaller
+than (≥) B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is neither greater nor smaller than (=) B.
+
+Statement: Y © P, V ® P, V © U; U δ Z, X μ Z","Conclusions:
+I. Y ® Z
+II. Y λ Z",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: Y < P, V > P, V < U, U >= Z, X = Z. Possible relation for (Y, Z): {<, =, >} → I tests '>'. Possible relation for (Y, Z): {<, =, >} → II tests '<='. Hence Either I or II is true."
+102,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is greater than B | 'A ® B' means A is not greater than (≤) B | 'A δ B' means A is not
+smaller than (≥) B | 'A λ B' means A is smaller than B | 'A μ B' means A is neither greater nor smaller than (=) B.
+
+Statement: T ® V, V μ Y, Y δ W; Z © W, Z ® U, U λ X","Conclusions:
+I. X δ U
+II. T © Y",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: T <= V, V = Y, Y >= W, Z > W, Z <= U, U < X. Possible relation for (X, U): {>} → I tests '>='. Possible relation for (T, Y): {<, =} → II tests '>'. Hence Only I is true."
+103,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is neither greater nor smaller than (=) B | 'A
+δ B' means A is smaller than B | 'A λ B' means A is not smaller than (≥) B | 'A μ B' means A is greater than B.
+
+Statement: D © G, C μ D, C δ F; B δ F, B δ A, A λ E","Conclusions:
+I. D λ C
+II. F λ C",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: D <= G, C > D, C < F, B < F, B < A, A >= E. Possible relation for (D, C): {<} → I tests '>='. Possible relation for (F, C): {>} → II tests '>='. Hence Only II is true."
+104,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is not greater than (≤) B | 'A # B' means A is neither greater nor smaller than (=) B | 'A
+$ B' means A is smaller than B | 'A % B' means A is not smaller than (≥) B | 'A * B' means A is greater than B.
+
+Statement: Y $ W, X $ W, X % V; V % T, T # Z","Conclusions:
+I. W # X
+II. X $ Z",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: Y < W, X < W, X >= V, V >= T, T = Z. Possible relation for (W, X): {>} → I tests '='. Possible relation for (X, Z): {=, >} → II tests '<'. Hence Neither I nor II is true."
+105,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is smaller than B | 'A ◆ B' means A is not smaller than (≥) B | 'A ▲ B' means A is greater
+than B | 'A ● B' means A is neither greater nor smaller than (=) B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: H ● E, H ◆ C, B ★ C; B ▲ G, G ● A","Conclusions:
+I. G ★ C
+II. E ★ A",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: H = E, H >= C, B < C, B > G, G = A. Possible relation for (G, C): {<} → I tests '<'. Possible relation for (E, A): {>} → II tests '<'. Hence Only I is true."
+106,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is smaller than B | 'A € B' means A is neither greater nor smaller than (=) B | 'A ¥ B'
+means A is not smaller than (≥) B | 'A ₹ B' means A is greater than B | 'A ¢ B' means A is not greater than (≤) B.
+
+Statement: N € L, L € R, R ¥ M; M ₹ O, O ¢ P","Conclusions:
+I. M £ R
+II. M € R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: N = L, L = R, R >= M, M > O, O <= P. Possible relation for (M, R): {<, =} → I tests '<'. Possible relation for (M, R): {<, =} → II tests '='. Hence Either I or II is true."
+107,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not greater than (≤) B | 'A € B' means A is neither greater nor smaller than (=) B | 'A
+¥ B' means A is not smaller than (≥) B | 'A ₹ B' means A is smaller than B | 'A ¢ B' means A is greater than B.
+
+Statement: A ¢ C, C ₹ E, E £ B; B ¥ H, H £ D, D £ F","Conclusions:
+I. D £ C
+II. A ¢ B",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: A > C, C < E, E <= B, B >= H, H <= D, D <= F. Possible relation for (D, C): {<, =, >} → I tests '<='. Possible relation for (A, B): {<, =, >} → II tests '>'. Hence Neither I nor II is true."
+108,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is greater than B | 'A ◆ B' means A is neither greater nor smaller than (=) B | 'A ▲ B'
+means A is not smaller than (≥) B | 'A ● B' means A is not greater than (≤) B | 'A ■ B' means A is smaller than B.
+
+Statement: P ◆ T, Z ● T, Y ■ Z; Y ▲ V, V ● U","Conclusions:
+I. U ▲ T
+II. T ★ V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: P = T, Z <= T, Y < Z, Y >= V, V <= U. Possible relation for (U, T): {<, =, >} → I tests '>='. Possible relation for (T, V): {>} → II tests '>'. Hence Only II is true."
+109,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not greater than (≤) B | 'A € B' means A is not smaller than (≥) B | 'A ¥ B' means A is
+smaller than B | 'A ₹ B' means A is greater than B | 'A ¢ B' means A is neither greater nor smaller than (=) B.
+
+Statement: W ₹ T, T ¢ P, P ¥ R; R ₹ Q, Q € U, U £ S","Conclusions:
+I. P ₹ Q
+II. S ¥ U",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: W > T, T = P, P < R, R > Q, Q >= U, U <= S. Possible relation for (P, Q): {<, =, >} → I tests '>'. Possible relation for (S, U): {=, >} → II tests '<'. Hence Neither I nor II is true."
+110,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not greater than (≤) B | 'A ◆ B' means A is not smaller than (≥) B | 'A ▲ B' means A is
+greater than B | 'A ● B' means A is smaller than B | 'A ■ B' means A is neither greater nor smaller than (=) B.
+
+Statement: W ▲ P, P ◆ Y, Y ■ X; Z ■ X, Z ▲ T","Conclusions:
+I. W ★ T
+II. P ● Y",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: W > P, P >= Y, Y = X, Z = X, Z > T. Possible relation for (W, T): {>} → I tests '<='. Possible relation for (P, Y): {=, >} → II tests '<'. Hence Neither I nor II is true."
+111,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is not greater than (≤) B | 'A ◆ B' means A is greater than B | 'A ▲ B' means A is smaller
+than B | 'A ● B' means A is neither greater nor smaller than (=) B | 'A ■ B' means A is not smaller than (≥) B.
+
+Statement: V ★ T, Z ◆ T, Z ◆ P; P ★ Y, Y ■ U, U ★ X","Conclusions:
+I. T ◆ X
+II. T ★ X",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: V <= T, Z > T, Z > P, P <= Y, Y >= U, U <= X. Possible relation for (T, X): {<, =, >} → I tests '>'. Possible relation for (T, X): {<, =, >} → II tests '<='. Hence Either I or II is true."
+112,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is smaller than B | 'A ◆ B' means A is not smaller than (≥) B | 'A ▲ B' means A is not
+greater than (≤) B | 'A ● B' means A is greater than B | 'A ■ B' means A is neither greater nor smaller than (=) B.
+
+Statement: P ★ M, R ▲ P, N ■ R; L ◆ N, L ★ K, K ▲ O","Conclusions:
+I. P ● K
+II. K ■ N",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: P < M, R <= P, N = R, L >= N, L < K, K <= O. Possible relation for (P, K): {<, =, >} → I tests '>'. Possible relation for (K, N): {>} → II tests '='. Hence Neither I nor II is true."
+113,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is neither greater nor smaller than (=) B | 'A ® B' means A is smaller than B | 'A δ B'
+means A is not smaller than (≥) B | 'A λ B' means A is not greater than (≤) B | 'A μ B' means A is greater than B.
+
+Statement: B © C, A © C, A μ G; G © E, E δ H","Conclusions:
+I. E λ C
+II. G λ H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: B = C, A = C, A > G, G = E, E >= H. Possible relation for (E, C): {<} → I tests '<='. Possible relation for (G, H): {=, >} → II tests '<='. Hence Only I is true."
+114,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is smaller than B | 'A δ B' means A is neither
+greater nor smaller than (=) B | 'A λ B' means A is greater than B | 'A μ B' means A is not smaller than (≥) B.
+
+Statement: G μ E, E λ F, F © D; C λ D, C ® A","Conclusions:
+I. C μ F
+II. G λ F",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,E,"Decoded: G >= E, E > F, F <= D, C > D, C < A. Possible relation for (C, F): {>} → I tests '>='. Possible relation for (G, F): {>} → II tests '>'. Hence Both I and II are true."
+115,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is neither greater nor smaller than (=) B | 'A ◆ B' means A is greater than B | 'A ▲ B'
+means A is not smaller than (≥) B | 'A ● B' means A is smaller than B | 'A ■ B' means A is not greater than (≤) B.
+
+Statement: C ▲ B, C ● F, F ◆ G; G ◆ H, H ■ E","Conclusions:
+I. F ▲ C
+II. F ■ E",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,A,"Decoded: C >= B, C < F, F > G, G > H, H <= E. Possible relation for (F, C): {>} → I tests '>='. Possible relation for (F, E): {<, =, >} → II tests '<='. Hence Only I is true."
+116,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is neither greater nor smaller than (=) B | 'A # B' means A is not smaller than (≥) B | 'A
+$ B' means A is smaller than B | 'A % B' means A is greater than B | 'A * B' means A is not greater than (≤) B.
+
+Statement: B # G, B # H, H * F; F # E, D # E, D * C","Conclusions:
+I. G % H
+II. G * H",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,C,"Decoded: B >= G, B >= H, H <= F, F >= E, D >= E, D <= C. Possible relation for (G, H): {<, =, >} → I tests '>'. Possible relation for (G, H): {<, =, >} → II tests '<='. Hence Either I or II is true."
+117,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A £ B' means A is not smaller than (≥) B | 'A € B' means A is not greater than (≤) B | 'A ¥ B' means A is
+smaller than B | 'A ₹ B' means A is greater than B | 'A ¢ B' means A is neither greater nor smaller than (=) B.
+
+Statement: M £ L, K ¢ L, N € K; N € Q, Q ¢ R, R ¢ O","Conclusions:
+I. R ¥ N
+II. Q £ R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: M >= L, K = L, N <= K, N <= Q, Q = R, R = O. Possible relation for (R, N): {=, >} → I tests '<'. Possible relation for (Q, R): {=} → II tests '>='. Hence Only II is true."
+118,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A @ B' means A is smaller than B | 'A # B' means A is greater than B | 'A $ B' means A is not greater
+than (≤) B | 'A % B' means A is neither greater nor smaller than (=) B | 'A * B' means A is not smaller than (≥) B.
+
+Statement: O % M, M # L, P @ L; K # P, Q # K, Q # R","Conclusions:
+I. L % O
+II. Q $ R",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: O = M, M > L, P < L, K > P, Q > K, Q > R. Possible relation for (L, O): {<} → I tests '='. Possible relation for (Q, R): {>} → II tests '<='. Hence Neither I nor II is true."
+119,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A © B' means A is not greater than (≤) B | 'A ® B' means A is neither greater nor smaller than (=) B | 'A
+δ B' means A is not smaller than (≥) B | 'A λ B' means A is greater than B | 'A μ B' means A is smaller than B.
+
+Statement: U ® X, P λ X, P δ Y; Y λ V, W δ V, Z δ W","Conclusions:
+I. X ® Z
+II. P © V",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,D,"Decoded: U = X, P > X, P >= Y, Y > V, W >= V, Z >= W. Possible relation for (X, Z): {<, =, >} → I tests '='. Possible relation for (P, V): {>} → II tests '<='. Hence Neither I nor II is true."
+120,wr-reas-coded-inequalities,Coded Inequalities,Hard,"Directions: 'A ★ B' means A is smaller than B | 'A ◆ B' means A is not smaller than (≥) B | 'A ▲ B' means A is not
+greater than (≤) B | 'A ● B' means A is greater than B | 'A ■ B' means A is neither greater nor smaller than (=) B.
+
+Statement: W ★ U, P ● U, X ★ P; X ▲ Y, Z ● Y, V ◆ Z","Conclusions:
+I. V ▲ U
+II. V ◆ Z",Only I is true,Only II is true,Either I or II is true,Neither I nor II is true,Both I and II are true,B,"Decoded: W < U, P > U, X < P, X <= Y, Z > Y, V >= Z. Possible relation for (V, U): {<, =, >} → I tests '<='. Possible relation for (V, Z): {=, >} → II tests '>='. Hence Only II is true."

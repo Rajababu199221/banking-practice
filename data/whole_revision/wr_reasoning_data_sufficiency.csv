@@ -1,0 +1,76 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+How is M related to N?
+I. M is the only son of P, who is the father-in-law of N.
+II. N is married to Q, who is the sister of M.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,"I gives M(+), P(+)=father-in-law of N, but N could be M's wife or sibling's spouse. II tells N is married to M's sister Q, proving M is brother-in-law of N (both needed)."
+2,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+What is the distance between Point A and Point B?
+I. A is 6 m North of C, and B is 8 m East of C.
+II. D is 4 m South of B and 8 m East of E.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,A,"From I alone, ∠ACB = 90°, so AB = √(6² + 8²) = 10 m. II introduces D and E without linking to A."
+3,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+Who among P, Q, R, S, and T is the tallest?
+I. P is taller than Q and R, but shorter than S.
+II. S is shorter than T.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,"I gives S > P > {Q, R} (T unknown). II gives T > S. Together T > S > P > {Q, R}, so T is tallest."
+4,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+In a row facing North, what is Arjun's rank from the right end?
+I. There are 28 students in the row.
+II. Arjun is 11th from the left end.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,Right rank = Total − Left + 1. Both Total (28) and Left (11) are required: 28 − 11 + 1 = 18.
+5,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+On which day of the week was the meeting held (Mon–Sun)?
+I. It was held after Wednesday but before Saturday.
+II. It was held on an odd-numbered day if Monday = 1.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,I leaves Thursday (4) or Friday (5). II selects the odd day → Friday (5). Both needed.
+6,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+In a certain code language, what is the code for 'bond'?
+I. 'safe bond rate' is coded as 'ka ti lo'.
+II. 'bond fund safe' is coded as 'ti ma ka'.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,D,"Comparing I & II gives {'safe', 'bond'} = {'ka', 'ti'}, so 'bond' cannot be uniquely separated from 'safe'."
+7,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+Is A > C?
+I. A > B = D ≥ C.
+II. C ≤ E < A.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,C,From I alone: A > B = D ≥ C ⇒ A > C. From II alone: A > E ≥ C ⇒ A > C. Either alone suffices.
+8,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+How many boxes are kept between Box X and Box Y in a 6-box stack?
+I. X is 2nd from the bottom; Y is 2nd from the top.
+II. Z is directly above X.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,A,"I fixes X at pos 2 and Y at pos 5 → exactly 2 boxes (pos 3, 4) between them. II lacks Y."
+9,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+In a circular table of 6 persons facing centre, who sits opposite to K?
+I. L sits 2nd to the right of K, and M sits immediately left of L.
+II. P sits 3rd to the left of K.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,B,"In a 6-seat circle, 3rd to the left IS the opposite seat, so II alone uniquely gives P opposite K."
+10,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+What is the code for 'profit'?
+I. 'bank profit risk' = 'zu pe ri'.
+II. 'profit loss' = 'pe no'.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,"Common word between I & II is 'profit', common code is 'pe'. Both statements together uniquely identify it."
+11,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+What is Rahul's birth month in 2026?
+I. It is after April but before August.
+II. The month has exactly 30 days.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,"I gives May (31), June (30), July (31). II selects June (30 days). Both needed."
+12,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+Is X an even integer?
+I. X + 5 is an odd integer.
+II. 3X is an even integer.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,C,I: X + 5 odd ⇒ X even (since odd+even=odd). II: 3X even ⇒ X even (3 is odd). Either alone suffices.
+13,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+Who lives on the top floor of a 4-floor building (P, Q, R, S)?
+I. Q lives above R and P.
+II. S lives below R.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,"I gives Q > {R, P}. II gives R > S. Together Q > R > S and Q > P, so Q is on the top floor."
+14,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+What is the direction of Hospital with respect to School?
+I. Mall is 5 m East of School; Hospital is 5 m North of Mall.
+II. Park is 5 m West of Hospital.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,A,"I directly places Hospital at (+5, +5) from School → North-East. II does not relate School to Park."
+15,wr-reas-data-sufficiency,Data Sufficiency,Hard,,"Determine whether the given statements are sufficient to answer the question.
+
+Five books A, B, C, D, E have distinct weights. Which is heaviest?
+I. A > B, C > D, and E > C.
+II. B > E.",Only Statement I is sufficient,Only Statement II is sufficient,Either Statement I alone or II alone is sufficient,Neither Statement I nor II is sufficient,Both Statements I and II together are necessary,E,"I gives A > B and E > C > D. II links B > E, yielding A > B > E > C > D → A is heaviest."

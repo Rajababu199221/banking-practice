@@ -1,0 +1,501 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: TRADER → @24I, METHOD → @11W, INCOME → @20V, SYMBOL → @31O
+
+What is the code for 'FINANCE'?",#16W,#15V,#16V,#17V,@16V,C,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('I'=9) + length (7) = 16. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = #16V."
+2,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:$, B:7, C:5, D:4, E:9, F:2, G:@, H:#, K:%
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'BDAHG'.",7 # β 4 @,★ 4 β # 7,7 4 $ # @,@ 4 β # 7,@ # β 4 7,D,Base codes for BDAHG: 7 4 $ # @. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = @ 4 β # 7.
+3,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: DEPOSIT → #12G, SYSTEM → @31N, OUTPUT → @27G, MARKET → @7G
+
+What is the code for 'REVENUE'?",#12W,#12V,#11V,@12V,#13V,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (7) = 12. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = #12V."
+4,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:7, B:5, C:$, D:2, E:4, F:%, G:9, H:#, K:@
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'KBEGH'.",# 5 β 9 @,@ 5 4 9 #,# 9 β 5 @,@ 9 β 5 #,★ 5 β 9 @,A,Base codes for KBEGH: @ 5 4 9 #. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = # 5 β 9 @.
+5,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: MARGIN → @7M, RESERVE → #12V, NUMBER → @27I, OUTPUT → @27G
+
+What is the code for 'BINARY'?",@15B,@14B,@15C,#15B,@16B,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('I'=9) + length (6) = 15. (3) Letter: reverse alphabet of last letter ('Y'↔'B'). Code = @15B."
+6,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:5, B:#, C:4, D:$, E:%, F:7, G:2, H:@, K:9
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'KCEDA'.",9 4 β $ 5,5 $ β 4 9,9 $ β 4 5,9 4 % $ 5,★ 4 β $ 5,A,Base codes for KCEDA: 9 4 % $ 5. Applied: Rule 3 (middle vowel → β). Final code = 9 4 β $ 5.
+7,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: ANSWER → @20I, BRIDGE → @24V, VENDOR → @11I, UPDATE → @22V
+
+What is the code for 'MATRIX'?",#7C,@6C,@7D,@7C,@8C,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (6) = 7. (3) Letter: reverse alphabet of last letter ('X'↔'C'). Code = @7C."
+8,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:@, B:4, C:#, D:7, E:9, F:2, G:$, H:5, K:%
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'FEHBK'.",% 4 5 9 2,% 9 5 4 2,2 9 5 4 %,2 4 5 9 %,★ 9 5 4 2,B,Base codes for FEHBK: 2 9 5 4 %. Applied: Rule 2 (both ends consonants → swap their codes). Final code = % 9 5 4 2.
+9,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: FINANCE → #16V, RETURN → @11M, CREDIT → @24G, TRADER → @24I
+
+What is the code for 'TARGET'?",@7G,@7H,@6G,@8G,#7G,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (6) = 7. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = @7G."
+10,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:#, B:%, C:4, D:9, E:$, F:2, G:@, H:7, K:5
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'BGEHC'.",4 @ β 7 %,% @ $ 7 4,★ @ β 7 %,% 7 β @ 4,4 7 β @ %,A,Base codes for BGEHC: % @ $ 7 4. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = 4 @ β 7 %.
+11,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: BRIDGE → @24V, VENDOR → @11I, GLOBAL → @18O, CREDIT → @24G
+
+What is the code for 'METHOD'?",#11W,@10W,@12W,@11W,@11X,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('D'↔'W'). Code = @11W."
+12,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:9, B:@, C:2, D:5, E:$, F:4, G:%, H:#, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'GFBKE'.",★ 4 @ 7 $,% 7 @ 4 $,% 4 @ 7 $,5 2 9 4 %,$ 7 @ 4 %,C,Base codes for GFBKE: % 4 @ 7 $. Applied: No override conditions apply. Final code = % 4 @ 7 $.
+13,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: REVENUE → #12V, FISCAL → @15O, STRING → @26T, AGENCY → @13B
+
+What is the code for 'COUPON'?",#21M,@20M,@21M,@22M,@21N,C,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('O'=15) + length (6) = 21. (3) Letter: reverse alphabet of last letter ('N'↔'M'). Code = @21M."
+14,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:@, B:%, C:2, D:9, E:$, F:5, G:#, H:4, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DBGHC'.",2 4 # % 9,2 % # 4 9,9 4 # % 2,9 % # 4 2,★ % # 4 9,B,Base codes for DBGHC: 9 % # 4 2. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 2 % # 4 9.
+15,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: CHOICE → @14V, RESERVE → #12V, FISCAL → @15O, METHOD → @11W
+
+What is the code for 'QUARTER'?",@28I,#27I,#28J,#29I,#28I,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('U'=21) + length (7) = 28. (3) Letter: reverse alphabet of last letter ('R'↔'I'). Code = #28I."
+16,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:7, B:9, C:2, D:4, E:#, F:%, G:$, H:@, K:5
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DKBAE'.",★ 5 9 7 #,4 5 9 7 #,9 @ 7 5 %,4 7 9 5 #,# 7 9 5 4,B,Base codes for DKBAE: 4 5 9 7 #. Applied: No override conditions apply. Final code = 4 5 9 7 #.
+17,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: CAPITAL → #8O, METHOD → @11W, BANKING → #8T, BROKER → @24I
+
+What is the code for 'ANNUAL'?",@21O,@20P,#20O,@20O,@19O,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('N'=14) + length (6) = 20. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = @20O."
+18,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:$, B:@, C:9, D:%, E:4, F:7, G:2, H:5, K:#
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'GKHFE'.",4 7 5 # 2,★ # 5 7 4,2 # 5 7 4,2 7 5 # 4,9 $ 4 2 @,C,Base codes for GKHFE: 2 # 5 7 4. Applied: No override conditions apply. Final code = 2 # 5 7 4.
+19,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: REPORT → @11G, EQUITY → @23B, SECURE → @11V, FACTOR → @7I
+
+What is the code for 'LEDGER'?",@11I,#11I,@12I,@10I,@11J,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('R'↔'I'). Code = @11I."
+20,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:7, B:$, C:5, D:@, E:%, F:9, G:#, H:4, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'KECFD'.",2 % 5 9 @,★ % 5 9 2,2 9 5 % @,@ % 5 9 2,@ 9 5 % 2,D,Base codes for KECFD: 2 % 5 9 @. Applied: Rule 2 (both ends consonants → swap their codes). Final code = @ % 5 9 2.
+21,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: VECTOR → @11I, MODULE → @21V, ANSWER → @20I, CREDIT → @24G
+
+What is the code for 'BINARY'?",#15B,@14B,@16B,@15B,@15C,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('I'=9) + length (6) = 15. (3) Letter: reverse alphabet of last letter ('Y'↔'B'). Code = @15B."
+22,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:2, B:5, C:7, D:9, E:%, F:#, G:4, H:@, K:$
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'ABDFE'.",% # 9 5 2,★ 5 9 # %,2 # 9 5 %,# 2 % 9 $,2 5 9 # %,E,Base codes for ABDFE: 2 5 9 # %. Applied: No override conditions apply. Final code = 2 5 9 # %.
+23,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SERIES → @11H, FACTOR → @7I, POLICY → @21B, MERGER → @11I
+
+What is the code for 'REVENUE'?",#13V,#12V,#12W,@12V,#11V,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (7) = 12. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = #12V."
+24,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:2, B:4, C:#, D:7, E:9, F:%, G:$, H:5, K:@
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'EFDBG'.",5 @ 7 2 %,★ % 7 4 ©,9 % 7 4 $,© 4 7 % ©,© % 7 4 ©,E,"Base codes for EFDBG: 9 % 7 4 $. Applied: Rule 1 (1st vowel, last consonant → both ©). Final code = © % 7 4 ©."
+25,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SPREAD → @22W, ANNUAL → @20O, PUBLIC → @27X, NUMBER → @27I
+
+What is the code for 'VENDOR'?",#11I,@10I,@11J,@12I,@11I,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('R'↔'I'). Code = @11I."
+26,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:5, B:7, C:2, D:%, E:9, F:#, G:4, H:$, K:@
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'GFKEA'.",4 # @ 9 5,★ # @ 9 5,4 9 @ # 5,5 9 @ # 4,4 % 2 $ 9,A,Base codes for GFKEA: 4 # @ 9 5. Applied: No override conditions apply. Final code = 4 # @ 9 5.
+27,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SAMPLE → @7V, MARGIN → @7M, BROKER → @24I, BANKING → #8T
+
+What is the code for 'SYSTEM'?",@32N,#31N,@31O,@30N,@31N,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('Y'=25) + length (6) = 31. (3) Letter: reverse alphabet of last letter ('M'↔'N'). Code = @31N."
+28,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:@, B:2, C:%, D:7, E:9, F:5, G:$, H:#, K:4
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'GHFEA'.",★ # 5 9 @,$ 9 5 # @,$ # 5 9 @,@ 9 5 # $,# @ 9 5 $,C,Base codes for GHFEA: $ # 5 9 @. Applied: No override conditions apply. Final code = $ # 5 9 @.
+29,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: LEDGER → @11I, FUTURE → @27V, SAVINGS → #8H, BINARY → @15B
+
+What is the code for 'FINANCE'?",@16V,#16W,#17V,#16V,#15V,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('I'=9) + length (7) = 16. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = #16V."
+30,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:%, B:$, C:@, D:2, E:5, F:4, G:7, H:#, K:9
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'CKGBF'.",@ 9 7 $ 4,★ 9 7 $ @,@ $ 7 9 4,4 $ 7 9 @,4 9 7 $ @,E,Base codes for CKGBF: @ 9 7 $ 4. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 4 9 7 $ @.
+31,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: BUDGET → @27G, BROKER → @24I, ANSWER → @20I, SIGNAL → @15O
+
+What is the code for 'REVENUE'?",#12V,#11V,#12W,#13V,@12V,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (7) = 12. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = #12V."
+32,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:9, B:@, C:$, D:7, E:%, F:4, G:5, H:#, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'CAFDG'.",$ 9 4 7 5,$ 7 4 9 5,★ 9 4 7 $,5 7 4 9 $,5 9 4 7 $,E,Base codes for CAFDG: $ 9 4 7 5. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 5 9 4 7 $.
+33,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: CREDIT → @24G, FISCAL → @15O, RESERVE → #12V, POLICY → @21B
+
+What is the code for 'SYMBOL'?",@32O,@31O,@31P,@30O,#31O,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('Y'=25) + length (6) = 31. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = @31O."
+34,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:#, B:@, C:%, D:7, E:4, F:9, G:5, H:2, K:$
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'ECDGF'.",4 % 7 5 9,© % 7 5 ©,7 4 2 % 9,★ % 7 5 ©,© 5 7 % ©,B,"Base codes for ECDGF: 4 % 7 5 9. Applied: Rule 1 (1st vowel, last consonant → both ©). Final code = © % 7 5 ©."
+35,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: BANKING → #8T, EQUITY → @23B, SERVER → @11I, FINANCE → #16V
+
+What is the code for 'OPTION'?",@23M,@21M,#22M,@22M,@22N,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('P'=16) + length (6) = 22. (3) Letter: reverse alphabet of last letter ('N'↔'M'). Code = @22M."
+36,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:4, B:%, C:@, D:5, E:2, F:#, G:$, H:7, K:9
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'HDGAF'.",7 5 $ 4 #,# 4 $ 5 7,# 5 $ 4 7,7 4 $ 5 #,★ 5 $ 4 7,C,Base codes for HDGAF: 7 5 $ 4 #. Applied: Rule 2 (both ends consonants → swap their codes). Final code = # 5 $ 4 7.
+37,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: BRIDGE → @24V, SAMPLE → @7V, CAPITAL → #8O, LEDGER → @11I
+
+What is the code for 'CHOICE'?",@14W,@14V,@15V,@13V,#14V,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('H'=8) + length (6) = 14. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = @14V."
+38,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:@, B:#, C:$, D:9, E:7, F:2, G:%, H:5, K:4
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'EGABD'.",9 5 2 % 4,© % β # ©,© # β % ©,7 % @ # 9,★ % β # ©,B,"Base codes for EGABD: 7 % @ # 9. Applied: Rule 1 (1st vowel, last consonant → both ©); Rule 3 (middle vowel → β). Final code = © % β # ©."
+39,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: REPORT → @11G, CLIENT → @18G, ANSWER → @20I, BINARY → @15B
+
+What is the code for 'SERIES'?",#11H,@11I,@10H,@12H,@11H,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('S'↔'H'). Code = @11H."
+40,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:@, B:4, C:#, D:7, E:2, F:5, G:9, H:$, K:%
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'KEHAG'.",★ 2 $ @ %,9 @ $ 2 %,% @ $ 2 9,% 2 $ @ 9,9 2 $ @ %,E,Base codes for KEHAG: % 2 $ @ 9. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 9 2 $ @ %.
+41,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: VECTOR → @11I, VENDOR → @11I, FISCAL → @15O, SECURE → @11V
+
+What is the code for 'SIGNAL'?",@16O,#15O,@15P,@14O,@15O,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('I'=9) + length (6) = 15. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = @15O."
+42,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:5, B:9, C:%, D:$, E:4, F:2, G:#, H:@, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'FHCEB'.",9 @ % 4 2,2 4 % @ 9,★ @ % 4 2,9 4 % @ 2,2 @ % 4 9,A,Base codes for FHCEB: 2 @ % 4 9. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 9 @ % 4 2.
+43,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: REPORT → @11G, SAFETY → @7B, SECURE → @11V, SYMBOL → @31O
+
+What is the code for 'RETURN'?",@11M,#11M,@10M,@11N,@12M,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('N'↔'M'). Code = @11M."
+44,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:7, B:4, C:$, D:9, E:2, F:#, G:5, H:@, K:%
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DFHKB'.",9 % @ # 4,9 # @ % 4,4 % @ # 9,4 # @ % 9,★ # @ % 9,D,Base codes for DFHKB: 9 # @ % 4. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 4 # @ % 9.
+45,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: MATRIX → @7C, MODULE → @21V, SAVINGS → #8H, COUPON → @21M
+
+What is the code for 'TRADER'?",@23I,@24J,@25I,#24I,@24I,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('R'=18) + length (6) = 24. (3) Letter: reverse alphabet of last letter ('R'↔'I'). Code = @24I."
+46,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:4, B:$, C:9, D:5, E:%, F:7, G:@, H:#, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DHAKF'.",7 2 β # 5,5 # 4 2 7,★ # β 2 5,7 # β 2 5,5 2 β # 7,D,Base codes for DHAKF: 5 # 4 2 7. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = 7 # β 2 5.
+47,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: INCOME → @20V, BINARY → @15B, FORMAT → @21G, SYMBOL → @31O
+
+What is the code for 'POLICY'?",#21B,@22B,@21B,@20B,@21C,C,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('O'=15) + length (6) = 21. (3) Letter: reverse alphabet of last letter ('Y'↔'B'). Code = @21B."
+48,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:9, B:%, C:$, D:@, E:7, F:2, G:4, H:#, K:5
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'ACBHK'.",5 4 2 # 9,© $ % # ©,★ $ % # ©,© # % $ ©,9 $ % # 5,B,"Base codes for ACBHK: 9 $ % # 5. Applied: Rule 1 (1st vowel, last consonant → both ©). Final code = © $ % # ©."
+49,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: TARGET → @7G, VECTOR → @11I, MATRIX → @7C, STATUS → @26H
+
+What is the code for 'MARGIN'?",#7M,@6M,@8M,@7N,@7M,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (6) = 7. (3) Letter: reverse alphabet of last letter ('N'↔'M'). Code = @7M."
+50,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:$, B:7, C:#, D:5, E:4, F:@, G:2, H:%, K:9
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DHCGK'.",★ % # 2 5,5 2 # % 9,5 % # 2 9,9 % # 2 5,9 2 # % 5,D,Base codes for DHCGK: 5 % # 2 9. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 9 % # 2 5.
+51,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: GLOBAL → @18O, MARKET → @7G, EQUITY → @23B, SAVINGS → #8H
+
+What is the code for 'SAMPLE'?",@7W,@8V,#7V,@7V,@6V,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (6) = 7. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = @7V."
+52,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:4, B:%, C:7, D:#, E:9, F:@, G:5, H:$, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'EACGF'.",# % 7 2 9,© 5 7 4 ©,9 4 7 5 @,© 4 7 5 ©,★ 4 7 5 ©,D,"Base codes for EACGF: 9 4 7 5 @. Applied: Rule 1 (1st vowel, last consonant → both ©). Final code = © 4 7 5 ©."
+53,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SAFETY → @7B, TARGET → @7G, QUARTER → #28I, SERVER → @11I
+
+What is the code for 'MARKET'?",#7G,@7G,@6G,@8G,@7H,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (6) = 7. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = @7G."
+54,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:9, B:5, C:2, D:4, E:$, F:@, G:%, H:#, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'FAKCG'.",★ 9 7 2 @,@ 9 7 2 %,% 2 7 9 @,@ 2 7 9 %,% 9 7 2 @,E,Base codes for FAKCG: @ 9 7 2 %. Applied: Rule 2 (both ends consonants → swap their codes). Final code = % 9 7 2 @.
+55,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: PUZZLE → @27V, LEDGER → @11I, PUBLIC → @27X, UPDATE → @22V
+
+What is the code for 'SECURE'?",@10V,@11V,@11W,#11V,@12V,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = @11V."
+56,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:5, B:2, C:4, D:9, E:7, F:%, G:$, H:@, K:#
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'FEHBC'.",★ 7 @ 2 %,% 7 @ 2 4,4 2 @ 7 %,% 2 @ 7 4,4 7 @ 2 %,E,Base codes for FEHBC: % 7 @ 2 4. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 4 7 @ 2 %.
+57,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: METHOD → @11W, SIGNAL → @15O, ANNUAL → @20O, MATRIX → @7C
+
+What is the code for 'RETURN'?",@12M,@11N,#11M,@10M,@11M,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('N'↔'M'). Code = @11M."
+58,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:2, B:#, C:$, D:5, E:@, F:4, G:9, H:7, K:%
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'EAHGC'.",@ 7 $ 5 2,@ 2 7 9 $,© 2 7 9 ©,© 9 7 2 ©,★ 2 7 9 ©,C,"Base codes for EAHGC: @ 2 7 9 $. Applied: Rule 1 (1st vowel, last consonant → both ©). Final code = © 2 7 9 ©."
+59,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SERVER → @11I, SIGNAL → @15O, PUZZLE → @27V, REVIEW → @11D
+
+What is the code for 'REPORT'?",@10G,@12G,@11G,@11H,#11G,C,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = @11G."
+60,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:2, B:%, C:$, D:5, E:9, F:@, G:7, H:#, K:4
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'GBFEK'.",4 % @ 9 7,7 9 @ % 4,7 % @ 9 4,★ % @ 9 7,4 9 @ % 7,A,Base codes for GBFEK: 7 % @ 9 4. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 4 % @ 9 7.
+61,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: FINANCE → #16V, QUARTER → #28I, LETTER → @11I, BRANCH → @24S
+
+What is the code for 'GLOBAL'?",@18O,@17O,@19O,#18O,@18P,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('L'=12) + length (6) = 18. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = @18O."
+62,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:5, B:$, C:@, D:9, E:2, F:#, G:4, H:%, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'CDBHA'.",@ 9 $ % 5,5 % $ 9 @,% 9 7 $ 2,@ % $ 9 5,★ 9 $ % 5,A,Base codes for CDBHA: @ 9 $ % 5. Applied: No override conditions apply. Final code = @ 9 $ % 5.
+63,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: LEDGER → @11I, FACTOR → @7I, MARGIN → @7M, TARGET → @7G
+
+What is the code for 'CAPITAL'?",#8P,#9O,#7O,@8O,#8O,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (7) = 8. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = #8O."
+64,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:9, B:%, C:5, D:@, E:4, F:2, G:#, H:7, K:$
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'HKGCD'.",@ 5 # $ 7,7 5 # $ @,7 $ # 5 @,@ $ # 5 7,★ $ # 5 7,D,Base codes for HKGCD: 7 $ # 5 @. Applied: Rule 2 (both ends consonants → swap their codes). Final code = @ $ # 5 7.
+65,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SPREAD → @22W, RETURN → @11M, SYSTEM → @31N, QUARTER → #28I
+
+What is the code for 'MODULE'?",#21V,@21V,@22V,@21W,@20V,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('O'=15) + length (6) = 21. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = @21V."
+66,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:4, B:$, C:@, D:5, E:%, F:7, G:#, H:9, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'BCFAK'.",2 @ 7 4 $,$ 4 7 @ 2,2 4 7 @ $,$ @ 7 4 2,★ @ 7 4 $,A,Base codes for BCFAK: $ @ 7 4 2. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 2 @ 7 4 $.
+67,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SYMBOL → @31O, FINANCE → #16V, VENDOR → @11I, LEDGER → @11I
+
+What is the code for 'REVENUE'?",#12W,#12V,#11V,#13V,@12V,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (7) = 12. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = #12V."
+68,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:9, B:4, C:$, D:#, E:7, F:2, G:%, H:5, K:@
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'FKEGC'.",★ @ β % 2,$ % β @ 2,$ @ β % 2,2 @ 7 % $,2 % β @ $,C,Base codes for FKEGC: 2 @ 7 % $. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = $ @ β % 2.
+69,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SERIES → @11H, ECONOMY → #10B, FORMAT → @21G, RETURN → @11M
+
+What is the code for 'QUARTER'?",#28I,@28I,#27I,#29I,#28J,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('U'=21) + length (7) = 28. (3) Letter: reverse alphabet of last letter ('R'↔'I'). Code = #28I."
+70,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:$, B:@, C:2, D:9, E:%, F:#, G:5, H:4, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DKFEC'.",9 7 # % 2,2 7 # % 9,9 % # 7 2,★ 7 # % 9,2 % # 7 9,B,Base codes for DKFEC: 9 7 # % 2. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 2 7 # % 9.
+71,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: RETURN → @11M, PUBLIC → @27X, STRING → @26T, BINARY → @15B
+
+What is the code for 'SYSTEM'?",@30N,#31N,@32N,@31N,@31O,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('Y'=25) + length (6) = 31. (3) Letter: reverse alphabet of last letter ('M'↔'N'). Code = @31N."
+72,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:#, B:2, C:@, D:9, E:7, F:%, G:4, H:5, K:$
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'KCBFH'.",$ @ 2 % 5,5 % 2 @ $,5 @ 2 % $,$ % 2 @ 5,★ @ 2 % $,C,Base codes for KCBFH: $ @ 2 % 5. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 5 @ 2 % $.
+73,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: MATRIX → @7C, ANNUAL → @20O, SAVINGS → #8H, NUMBER → @27I
+
+What is the code for 'SYMBOL'?",@32O,@30O,@31O,@31P,#31O,C,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('Y'=25) + length (6) = 31. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = @31O."
+74,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:#, B:$, C:5, D:4, E:9, F:%, G:7, H:@, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DCFAH'.",4 # % 5 @,@ # % 5 4,4 5 % # @,★ 5 % # 4,@ 5 % # 4,E,Base codes for DCFAH: 4 5 % # @. Applied: Rule 2 (both ends consonants → swap their codes). Final code = @ 5 % # 4.
+75,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: PUBLIC → @27X, LEDGER → @11I, FUTURE → @27V, SPREAD → @22W
+
+What is the code for 'CAPITAL'?",@8O,#8P,#7O,#8O,#9O,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (7) = 8. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = #8O."
+76,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:5, B:7, C:#, D:9, E:2, F:$, G:%, H:@, K:4
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'FABKE'.",@ % 7 5 #,2 4 7 5 $,★ 5 7 4 2,$ 5 7 4 2,$ 4 7 5 2,D,Base codes for FABKE: $ 5 7 4 2. Applied: No override conditions apply. Final code = $ 5 7 4 2.
+77,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: DEPOSIT → #12G, MODULE → @21V, NUMBER → @27I, FINANCE → #16V
+
+What is the code for 'SECURE'?",@11V,#11V,@10V,@12V,@11W,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = @11V."
+78,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:4, B:%, C:9, D:@, E:$, F:7, G:5, H:2, K:#
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'KEABH'.",2 % β $ #,★ $ β % #,2 $ β % #,# % β $ 2,# $ 4 % 2,C,Base codes for KEABH: # $ 4 % 2. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = 2 $ β % #.
+79,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: TARGET → @7G, VENDOR → @11I, SIGNAL → @15O, SPREAD → @22W
+
+What is the code for 'REPORT'?",@11H,@12G,@11G,@10G,#11G,C,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (6) = 11. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = @11G."
+80,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:4, B:5, C:$, D:@, E:#, F:9, G:7, H:%, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DKEFB'.",★ 2 β 9 @,@ 2 # 9 5,5 2 β 9 @,@ 9 β 2 5,5 9 β 2 @,C,Base codes for DKEFB: @ 2 # 9 5. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = 5 2 β 9 @.
+81,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SYSTEM → @31N, SPREAD → @22W, UPDATE → @22V, CREDIT → @24G
+
+What is the code for 'NUMBER'?",#27I,@26I,@28I,@27J,@27I,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('U'=21) + length (6) = 27. (3) Letter: reverse alphabet of last letter ('R'↔'I'). Code = @27I."
+82,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:4, B:7, C:#, D:2, E:@, F:$, G:%, H:5, K:9
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'KDBEA'.",9 2 7 @ 4,# 7 @ $ 9,9 @ 7 2 4,4 @ 7 2 9,★ 2 7 @ 4,A,Base codes for KDBEA: 9 2 7 @ 4. Applied: No override conditions apply. Final code = 9 2 7 @ 4.
+83,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: TRADER → @24I, PUZZLE → @27V, LETTER → @11I, FORMAT → @21G
+
+What is the code for 'CLIENT'?",@18H,@18G,#18G,@19G,@17G,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('L'=12) + length (6) = 18. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = @18G."
+84,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:#, B:@, C:9, D:2, E:%, F:$, G:5, H:4, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'EFDKC'.",© 7 2 $ ©,© $ 2 7 ©,$ % 2 5 7,★ $ 2 7 ©,% $ 2 7 9,B,"Base codes for EFDKC: % $ 2 7 9. Applied: Rule 1 (1st vowel, last consonant → both ©). Final code = © $ 2 7 ©."
+85,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: MODULE → @21V, PUBLIC → @27X, REVENUE → #12V, SYSTEM → @31N
+
+What is the code for 'BINARY'?",#15B,@14B,@16B,@15B,@15C,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('I'=9) + length (6) = 15. (3) Letter: reverse alphabet of last letter ('Y'↔'B'). Code = @15B."
+86,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:%, B:#, C:9, D:4, E:@, F:7, G:5, H:2, K:$
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'BCGHF'.",7 2 5 9 #,★ 9 5 2 #,7 9 5 2 #,# 2 5 9 7,# 9 5 2 7,C,Base codes for BCGHF: # 9 5 2 7. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 7 9 5 2 #.
+87,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: BRIDGE → @24V, PUZZLE → @27V, TOKENS → @21H, CREDIT → @24G
+
+What is the code for 'NUMBER'?",@26I,@28I,#27I,@27I,@27J,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('U'=21) + length (6) = 27. (3) Letter: reverse alphabet of last letter ('R'↔'I'). Code = @27I."
+88,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:%, B:9, C:4, D:2, E:5, F:7, G:$, H:#, K:@
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DHBAC'.",4 # 9 % 2,2 % 9 # 4,★ # 9 % 2,4 % 9 # 2,2 # 9 % 4,A,Base codes for DHBAC: 2 # 9 % 4. Applied: Rule 2 (both ends consonants → swap their codes). Final code = 4 # 9 % 2.
+89,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: TARGET → @7G, MATRIX → @7C, MARKET → @7G, INCOME → @20V
+
+What is the code for 'DEPOSIT'?",#13G,#12G,#11G,#12H,@12G,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '#' (len=7). (2) Number: alphabet pos of 2nd letter ('E'=5) + length (7) = 12. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = #12G."
+90,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:2, B:4, C:5, D:7, E:9, F:$, G:#, H:@, K:%
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'CBEFH'.",5 $ β 4 @,@ 4 β $ 5,★ 4 β $ 5,@ $ β 4 5,5 4 9 $ @,B,Base codes for CBEFH: 5 4 9 $ @. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = @ 4 β $ 5.
+91,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: LEDGER → @11I, CHOICE → @14V, REVENUE → #12V, INCOME → @20V
+
+What is the code for 'GLOBAL'?",@17O,#18O,@18O,@19O,@18P,C,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('L'=12) + length (6) = 18. (3) Letter: reverse alphabet of last letter ('L'↔'O'). Code = @18O."
+92,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:@, B:2, C:4, D:$, E:9, F:%, G:#, H:5, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'HBGED'.",★ 2 # 9 5,5 2 # 9 $,5 9 # 2 $,$ 9 # 2 5,$ 2 # 9 5,E,Base codes for HBGED: 5 2 # 9 $. Applied: Rule 2 (both ends consonants → swap their codes). Final code = $ 2 # 9 5.
+93,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SPREAD → @22W, BUDGET → @27G, DEPOSIT → #12G, FINANCE → #16V
+
+What is the code for 'CLIENT'?",@19G,#18G,@18H,@17G,@18G,E,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('L'=12) + length (6) = 18. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = @18G."
+94,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:%, B:5, C:2, D:4, E:#, F:@, G:$, H:9, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'DKBFE'.",4 7 5 @ #,★ 7 5 @ #,9 @ 4 2 7,4 @ 5 7 #,# @ 5 7 4,A,Base codes for DKBFE: 4 7 5 @ #. Applied: No override conditions apply. Final code = 4 7 5 @ #.
+95,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: SERVER → @11I, SIGNAL → @15O, EQUITY → @23B, BROKER → @24I
+
+What is the code for 'SPREAD'?",#22W,@22W,@22X,@21W,@23W,B,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('P'=16) + length (6) = 22. (3) Letter: reverse alphabet of last letter ('D'↔'W'). Code = @22W."
+96,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:%, B:2, C:#, D:9, E:7, F:@, G:4, H:5, K:$
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'GBEDH'.",4 2 7 9 5,5 2 β 9 4,5 9 β 2 4,★ 2 β 9 4,4 9 β 2 5,B,Base codes for GBEDH: 4 2 7 9 5. Applied: Rule 2 (both ends consonants → swap their codes); Rule 3 (middle vowel → β). Final code = 5 2 β 9 4.
+97,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: ANNUAL → @20O, FISCAL → @15O, ANSWER → @20I, BRIDGE → @24V
+
+What is the code for 'MODULE'?",@22V,@20V,@21W,@21V,#21V,D,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('O'=15) + length (6) = 21. (3) Letter: reverse alphabet of last letter ('E'↔'V'). Code = @21V."
+98,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:5, B:%, C:2, D:$, E:4, F:#, G:@, H:9, K:7
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'HCFBG'.",9 % # 2 @,@ % # 2 9,@ 2 # % 9,★ 2 # % 9,9 2 # % @,C,Base codes for HCFBG: 9 2 # % @. Applied: Rule 2 (both ends consonants → swap their codes). Final code = @ 2 # % 9.
+99,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"In a certain code language: VECTOR → @11I, CREDIT → @24G, SYSTEM → @31N, SYMBOL → @31O
+
+What is the code for 'TARGET'?",@7G,@8G,#7G,@6G,@7H,A,"Rule: (1) Symbol: '#' for odd length, '@' for even length → '@' (len=6). (2) Number: alphabet pos of 2nd letter ('A'=1) + length (6) = 7. (3) Letter: reverse alphabet of last letter ('T'↔'G'). Code = @7G."
+100,wr-reas-coding-decoding,Coding-Decoding (New Pattern & Conditional),Hard,,"Code table: A:#, B:9, C:7, D:4, E:$, F:@, G:%, H:5, K:2
+Conditions:
+• If 1st letter is vowel & last is consonant, code both as '©'.
+• If both 1st & last letters are consonants, swap their codes.
+• If the middle (3rd) letter is a vowel, code it as 'β'.
+
+Find the code for 'EADKG'.",© 2 4 # ©,★ # 4 2 ©,9 @ # % 7,$ # 4 2 %,© # 4 2 ©,E,"Base codes for EADKG: $ # 4 2 %. Applied: Rule 1 (1st vowel, last consonant → both ©). Final code = © # 4 2 ©."

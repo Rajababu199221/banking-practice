@@ -1,0 +1,301 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² + 20x + 50 = 0
+II. y² + 9y + 18 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (-5))(x − (-5)) = 0 ⇒ x ∈ {-5, -5}. Factoring II gives 1(y − (-6))(y − (-3)) = 0 ⇒ y ∈ {-6, -3}. Comparing every pair gives: x = y or no relation can be established."
+2,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − x − 6 = 0
+II. 4y² + 40y + 36 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (3))(x − (-2)) = 0 ⇒ x ∈ {-2, 3}. Factoring II gives 4(y − (-1))(y − (-9)) = 0 ⇒ y ∈ {-9, -1}. Comparing every pair gives: x = y or no relation can be established."
+3,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 20x + 75 = 0
+II. 2y² − 20y − 22 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (15))(x − (5)) = 0 ⇒ x ∈ {5, 15}. Factoring II gives 2(y − (-1))(y − (11)) = 0 ⇒ y ∈ {-1, 11}. Comparing every pair gives: x = y or no relation can be established."
+4,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 72x + 180 = 0
+II. y² − 3y − 108 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (3))(x − (15)) = 0 ⇒ x ∈ {3, 15}. Factoring II gives 1(y − (12))(y − (-9)) = 0 ⇒ y ∈ {-9, 12}. Comparing every pair gives: x = y or no relation can be established."
+5,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 6x − 55 = 0
+II. 2y² + 20y + 48 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (5))(x − (-11)) = 0 ⇒ x ∈ {-11, 5}. Factoring II gives 2(y − (-4))(y − (-6)) = 0 ⇒ y ∈ {-6, -4}. Comparing every pair gives: x = y or no relation can be established."
+6,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 8x − 20 = 0
+II. 4y² + 68y + 288 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (2))(x − (-10)) = 0 ⇒ x ∈ {-10, 2}. Factoring II gives 4(y − (-9))(y − (-8)) = 0 ⇒ y ∈ {-9, -8}. Comparing every pair gives: x = y or no relation can be established."
+7,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 20x − 150 = 0
+II. 4y² + 36y − 144 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (-5))(x − (15)) = 0 ⇒ x ∈ {-5, 15}. Factoring II gives 4(y − (3))(y − (-12)) = 0 ⇒ y ∈ {-12, 3}. Comparing every pair gives: x = y or no relation can be established."
+8,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² + 12x − 280 = 0
+II. y² + 2y − 48 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-10))(x − (7)) = 0 ⇒ x ∈ {-10, 7}. Factoring II gives 1(y − (-8))(y − (6)) = 0 ⇒ y ∈ {-8, 6}. Comparing every pair gives: x = y or no relation can be established."
+9,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 24x + 21 = 0
+II. 2y² − 50y + 288 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 3(x − (1))(x − (7)) = 0 ⇒ x ∈ {1, 7}. Factoring II gives 2(y − (16))(y − (9)) = 0 ⇒ y ∈ {9, 16}. Comparing every pair gives: x < y."
+10,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 48x + 270 = 0
+II. 3y² − 21y + 30 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 2(x − (9))(x − (15)) = 0 ⇒ x ∈ {9, 15}. Factoring II gives 3(y − (5))(y − (2)) = 0 ⇒ y ∈ {2, 5}. Comparing every pair gives: x > y."
+11,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 6x − 16 = 0
+II. 3y² + 27y + 60 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (2))(x − (-8)) = 0 ⇒ x ∈ {-8, 2}. Factoring II gives 3(y − (-4))(y − (-5)) = 0 ⇒ y ∈ {-5, -4}. Comparing every pair gives: x = y or no relation can be established."
+12,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 11x − 42 = 0
+II. 3y² − 51y + 90 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-3))(x − (14)) = 0 ⇒ x ∈ {-3, 14}. Factoring II gives 3(y − (15))(y − (2)) = 0 ⇒ y ∈ {2, 15}. Comparing every pair gives: x = y or no relation can be established."
+13,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 51x + 90 = 0
+II. 3y² − 57y + 210 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (15))(x − (2)) = 0 ⇒ x ∈ {2, 15}. Factoring II gives 3(y − (14))(y − (5)) = 0 ⇒ y ∈ {5, 14}. Comparing every pair gives: x = y or no relation can be established."
+14,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² + 57x + 270 = 0
+II. 4y² − 32y − 260 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 3(x − (-10))(x − (-9)) = 0 ⇒ x ∈ {-10, -9}. Factoring II gives 4(y − (13))(y − (-5)) = 0 ⇒ y ∈ {-5, 13}. Comparing every pair gives: x < y."
+15,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 19x + 90 = 0
+II. 4y² − 36y + 72 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 1(x − (10))(x − (9)) = 0 ⇒ x ∈ {9, 10}. Factoring II gives 4(y − (6))(y − (3)) = 0 ⇒ y ∈ {3, 6}. Comparing every pair gives: x > y."
+16,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 4x − 198 = 0
+II. 3y² − 12y − 180 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (-9))(x − (11)) = 0 ⇒ x ∈ {-9, 11}. Factoring II gives 3(y − (10))(y − (-6)) = 0 ⇒ y ∈ {-6, 10}. Comparing every pair gives: x = y or no relation can be established."
+17,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 18x − 104 = 0
+II. y² − 4y + 3 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (13))(x − (-4)) = 0 ⇒ x ∈ {-4, 13}. Factoring II gives 1(y − (1))(y − (3)) = 0 ⇒ y ∈ {1, 3}. Comparing every pair gives: x = y or no relation can be established."
+18,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 52x − 192 = 0
+II. 4y² + 8y − 140 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-3))(x − (16)) = 0 ⇒ x ∈ {-3, 16}. Factoring II gives 4(y − (-7))(y − (5)) = 0 ⇒ y ∈ {-7, 5}. Comparing every pair gives: x = y or no relation can be established."
+19,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 32x + 96 = 0
+II. 4y² − 12y − 280 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (12))(x − (4)) = 0 ⇒ x ∈ {4, 12}. Factoring II gives 4(y − (10))(y − (-7)) = 0 ⇒ y ∈ {-7, 10}. Comparing every pair gives: x = y or no relation can be established."
+20,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 28x − 64 = 0
+II. 3y² − 84y + 576 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (-2))(x − (16)) = 0 ⇒ x ∈ {-2, 16}. Factoring II gives 3(y − (12))(y − (16)) = 0 ⇒ y ∈ {12, 16}. Comparing every pair gives: x = y or no relation can be established."
+21,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 14x + 33 = 0
+II. 4y² − 12y + 8 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 1(x − (11))(x − (3)) = 0 ⇒ x ∈ {3, 11}. Factoring II gives 4(y − (2))(y − (1)) = 0 ⇒ y ∈ {1, 2}. Comparing every pair gives: x > y."
+22,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 15x + 14 = 0
+II. 2y² + 8y − 90 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (14))(x − (1)) = 0 ⇒ x ∈ {1, 14}. Factoring II gives 2(y − (-9))(y − (5)) = 0 ⇒ y ∈ {-9, 5}. Comparing every pair gives: x = y or no relation can be established."
+23,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² + 56x + 132 = 0
+II. 4y² + 24y + 32 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-11))(x − (-3)) = 0 ⇒ x ∈ {-11, -3}. Factoring II gives 4(y − (-4))(y − (-2)) = 0 ⇒ y ∈ {-4, -2}. Comparing every pair gives: x = y or no relation can be established."
+24,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 34x + 132 = 0
+II. 4y² + 28y − 120 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 2(x − (11))(x − (6)) = 0 ⇒ x ∈ {6, 11}. Factoring II gives 4(y − (3))(y − (-10)) = 0 ⇒ y ∈ {-10, 3}. Comparing every pair gives: x > y."
+25,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² + 60x + 176 = 0
+II. 4y² + 24y − 220 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-4))(x − (-11)) = 0 ⇒ x ∈ {-11, -4}. Factoring II gives 4(y − (5))(y − (-11)) = 0 ⇒ y ∈ {-11, 5}. Comparing every pair gives: x = y or no relation can be established."
+26,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² + 20x − 22 = 0
+II. 3y² − 36y + 96 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 2(x − (-11))(x − (1)) = 0 ⇒ x ∈ {-11, 1}. Factoring II gives 3(y − (4))(y − (8)) = 0 ⇒ y ∈ {4, 8}. Comparing every pair gives: x < y."
+27,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² + 18x − 44 = 0
+II. 3y² − 66y + 360 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 2(x − (2))(x − (-11)) = 0 ⇒ x ∈ {-11, 2}. Factoring II gives 3(y − (10))(y − (12)) = 0 ⇒ y ∈ {10, 12}. Comparing every pair gives: x < y."
+28,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 6x − 504 = 0
+II. 2y² − 4y − 160 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (-12))(x − (14)) = 0 ⇒ x ∈ {-12, 14}. Factoring II gives 2(y − (10))(y − (-8)) = 0 ⇒ y ∈ {-8, 10}. Comparing every pair gives: x = y or no relation can be established."
+29,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² + 33x + 54 = 0
+II. 3y² + 12y − 135 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (-9))(x − (-2)) = 0 ⇒ x ∈ {-9, -2}. Factoring II gives 3(y − (5))(y − (-9)) = 0 ⇒ y ∈ {-9, 5}. Comparing every pair gives: x = y or no relation can be established."
+30,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 10x − 72 = 0
+II. 2y² − 12y − 182 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (-4))(x − (9)) = 0 ⇒ x ∈ {-4, 9}. Factoring II gives 2(y − (-7))(y − (13)) = 0 ⇒ y ∈ {-7, 13}. Comparing every pair gives: x = y or no relation can be established."
+31,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 40x − 96 = 0
+II. 2y² + 16y + 32 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 4(x − (-2))(x − (12)) = 0 ⇒ x ∈ {-2, 12}. Factoring II gives 2(y − (-4))(y − (-4)) = 0 ⇒ y ∈ {-4, -4}. Comparing every pair gives: x > y."
+32,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 24x + 36 = 0
+II. 4y² − 56y + 132 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (6))(x − (2)) = 0 ⇒ x ∈ {2, 6}. Factoring II gives 4(y − (11))(y − (3)) = 0 ⇒ y ∈ {3, 11}. Comparing every pair gives: x = y or no relation can be established."
+33,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 8x − 24 = 0
+II. 3y² + 3y − 90 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (-2))(x − (6)) = 0 ⇒ x ∈ {-2, 6}. Factoring II gives 3(y − (5))(y − (-6)) = 0 ⇒ y ∈ {-6, 5}. Comparing every pair gives: x = y or no relation can be established."
+34,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 60x + 288 = 0
+II. 2y² − 42y + 208 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (8))(x − (12)) = 0 ⇒ x ∈ {8, 12}. Factoring II gives 2(y − (13))(y − (8)) = 0 ⇒ y ∈ {8, 13}. Comparing every pair gives: x = y or no relation can be established."
+35,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 6x + 5 = 0
+II. 2y² + 4y − 16 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (1))(x − (5)) = 0 ⇒ x ∈ {1, 5}. Factoring II gives 2(y − (2))(y − (-4)) = 0 ⇒ y ∈ {-4, 2}. Comparing every pair gives: x = y or no relation can be established."
+36,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 100 = 0
+II. 3y² − 51y + 156 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (5))(x − (-5)) = 0 ⇒ x ∈ {-5, 5}. Factoring II gives 3(y − (13))(y − (4)) = 0 ⇒ y ∈ {4, 13}. Comparing every pair gives: x = y or no relation can be established."
+37,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 40x + 198 = 0
+II. 4y² + 16y − 128 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 2(x − (11))(x − (9)) = 0 ⇒ x ∈ {9, 11}. Factoring II gives 4(y − (-8))(y − (4)) = 0 ⇒ y ∈ {-8, 4}. Comparing every pair gives: x > y."
+38,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − x − 6 = 0
+II. 4y² − 28y − 576 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-2))(x − (3)) = 0 ⇒ x ∈ {-2, 3}. Factoring II gives 4(y − (16))(y − (-9)) = 0 ⇒ y ∈ {-9, 16}. Comparing every pair gives: x = y or no relation can be established."
+39,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² + 40x + 192 = 0
+II. 2y² − 32 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 2(x − (-8))(x − (-12)) = 0 ⇒ x ∈ {-12, -8}. Factoring II gives 2(y − (4))(y − (-4)) = 0 ⇒ y ∈ {-4, 4}. Comparing every pair gives: x < y."
+40,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² + 48x + 165 = 0
+II. 2y² + 26y + 60 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (-11))(x − (-5)) = 0 ⇒ x ∈ {-11, -5}. Factoring II gives 2(y − (-3))(y − (-10)) = 0 ⇒ y ∈ {-10, -3}. Comparing every pair gives: x = y or no relation can be established."
+41,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 72x + 288 = 0
+II. 2y² + 32y + 120 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 4(x − (12))(x − (6)) = 0 ⇒ x ∈ {6, 12}. Factoring II gives 2(y − (-6))(y − (-10)) = 0 ⇒ y ∈ {-10, -6}. Comparing every pair gives: x > y."
+42,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 32x + 120 = 0
+II. 2y² − 46y + 260 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,D,"Factoring I gives 2(x − (10))(x − (6)) = 0 ⇒ x ∈ {6, 10}. Factoring II gives 2(y − (13))(y − (10)) = 0 ⇒ y ∈ {10, 13}. Comparing every pair gives: x ≤ y."
+43,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 32x − 132 = 0
+II. y² − 8y − 48 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-3))(x − (11)) = 0 ⇒ x ∈ {-3, 11}. Factoring II gives 1(y − (12))(y − (-4)) = 0 ⇒ y ∈ {-4, 12}. Comparing every pair gives: x = y or no relation can be established."
+44,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 63x + 324 = 0
+II. 3y² + 6y − 72 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 3(x − (12))(x − (9)) = 0 ⇒ x ∈ {9, 12}. Factoring II gives 3(y − (-6))(y − (4)) = 0 ⇒ y ∈ {-6, 4}. Comparing every pair gives: x > y."
+45,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 44x − 240 = 0
+II. 3y² + 3y − 126 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-4))(x − (15)) = 0 ⇒ x ∈ {-4, 15}. Factoring II gives 3(y − (-7))(y − (6)) = 0 ⇒ y ∈ {-7, 6}. Comparing every pair gives: x = y or no relation can be established."
+46,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² + 32x − 36 = 0
+II. 2y² − 34y + 60 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 4(x − (1))(x − (-9)) = 0 ⇒ x ∈ {-9, 1}. Factoring II gives 2(y − (15))(y − (2)) = 0 ⇒ y ∈ {2, 15}. Comparing every pair gives: x < y."
+47,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 7x + 6 = 0
+II. 4y² − 72y + 288 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,D,"Factoring I gives 1(x − (1))(x − (6)) = 0 ⇒ x ∈ {1, 6}. Factoring II gives 4(y − (6))(y − (12)) = 0 ⇒ y ∈ {6, 12}. Comparing every pair gives: x ≤ y."
+48,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² + 28x + 24 = 0
+II. y² − 23y + 112 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 4(x − (-1))(x − (-6)) = 0 ⇒ x ∈ {-6, -1}. Factoring II gives 1(y − (7))(y − (16)) = 0 ⇒ y ∈ {7, 16}. Comparing every pair gives: x < y."
+49,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 36x − 360 = 0
+II. y² + y − 90 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-6))(x − (15)) = 0 ⇒ x ∈ {-6, 15}. Factoring II gives 1(y − (-10))(y − (9)) = 0 ⇒ y ∈ {-10, 9}. Comparing every pair gives: x = y or no relation can be established."
+50,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 16x + 14 = 0
+II. 4y² − 4y − 624 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (1))(x − (7)) = 0 ⇒ x ∈ {1, 7}. Factoring II gives 4(y − (-12))(y − (13)) = 0 ⇒ y ∈ {-12, 13}. Comparing every pair gives: x = y or no relation can be established."
+51,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 14x + 33 = 0
+II. 2y² + 12y + 10 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-11))(x − (-3)) = 0 ⇒ x ∈ {-11, -3}. Factoring II gives 2(y − (-1))(y − (-5)) = 0 ⇒ y ∈ {-5, -1}. Comparing every pair gives: x = y or no relation can be established."
+52,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 6x − 40 = 0
+II. y² − 144 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-4))(x − (10)) = 0 ⇒ x ∈ {-4, 10}. Factoring II gives 1(y − (12))(y − (-12)) = 0 ⇒ y ∈ {-12, 12}. Comparing every pair gives: x = y or no relation can be established."
+53,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 57x + 252 = 0
+II. 3y² − 27y − 270 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (7))(x − (12)) = 0 ⇒ x ∈ {7, 12}. Factoring II gives 3(y − (-6))(y − (15)) = 0 ⇒ y ∈ {-6, 15}. Comparing every pair gives: x = y or no relation can be established."
+54,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 11x − 60 = 0
+II. y² + 11y − 12 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (15))(x − (-4)) = 0 ⇒ x ∈ {-4, 15}. Factoring II gives 1(y − (1))(y − (-12)) = 0 ⇒ y ∈ {-12, 1}. Comparing every pair gives: x = y or no relation can be established."
+55,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 3x − 4 = 0
+II. 2y² − 38y + 180 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 1(x − (-4))(x − (1)) = 0 ⇒ x ∈ {-4, 1}. Factoring II gives 2(y − (10))(y − (9)) = 0 ⇒ y ∈ {9, 10}. Comparing every pair gives: x < y."
+56,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 8x − 12 = 0
+II. 4y² − 36y + 72 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,D,"Factoring I gives 4(x − (-1))(x − (3)) = 0 ⇒ x ∈ {-1, 3}. Factoring II gives 4(y − (3))(y − (6)) = 0 ⇒ y ∈ {3, 6}. Comparing every pair gives: x ≤ y."
+57,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 32x + 28 = 0
+II. y² + 5y − 66 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (1))(x − (7)) = 0 ⇒ x ∈ {1, 7}. Factoring II gives 1(y − (-11))(y − (6)) = 0 ⇒ y ∈ {-11, 6}. Comparing every pair gives: x = y or no relation can be established."
+58,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² + 32x + 110 = 0
+II. 2y² − 54y + 352 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 2(x − (-11))(x − (-5)) = 0 ⇒ x ∈ {-11, -5}. Factoring II gives 2(y − (16))(y − (11)) = 0 ⇒ y ∈ {11, 16}. Comparing every pair gives: x < y."
+59,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 10x + 9 = 0
+II. 2y² + 12y − 80 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (1))(x − (9)) = 0 ⇒ x ∈ {1, 9}. Factoring II gives 2(y − (4))(y − (-10)) = 0 ⇒ y ∈ {-10, 4}. Comparing every pair gives: x = y or no relation can be established."
+60,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 18x + 77 = 0
+II. 3y² + 9y − 324 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-7))(x − (-11)) = 0 ⇒ x ∈ {-11, -7}. Factoring II gives 3(y − (9))(y − (-12)) = 0 ⇒ y ∈ {-12, 9}. Comparing every pair gives: x = y or no relation can be established."
+61,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² + 51x + 198 = 0
+II. 2y² − 18y + 28 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 3(x − (-11))(x − (-6)) = 0 ⇒ x ∈ {-11, -6}. Factoring II gives 2(y − (2))(y − (7)) = 0 ⇒ y ∈ {2, 7}. Comparing every pair gives: x < y."
+62,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² + 12x − 72 = 0
+II. 4y² + 64y + 240 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,B,"Factoring I gives 4(x − (3))(x − (-6)) = 0 ⇒ x ∈ {-6, 3}. Factoring II gives 4(y − (-10))(y − (-6)) = 0 ⇒ y ∈ {-10, -6}. Comparing every pair gives: x ≥ y."
+63,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² + 6x − 20 = 0
+II. 4y² − 36y + 80 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 2(x − (-5))(x − (2)) = 0 ⇒ x ∈ {-5, 2}. Factoring II gives 4(y − (4))(y − (5)) = 0 ⇒ y ∈ {4, 5}. Comparing every pair gives: x < y."
+64,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 20x − 504 = 0
+II. 3y² + 39y + 120 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (14))(x − (-9)) = 0 ⇒ x ∈ {-9, 14}. Factoring II gives 3(y − (-5))(y − (-8)) = 0 ⇒ y ∈ {-8, -5}. Comparing every pair gives: x = y or no relation can be established."
+65,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 48x − 256 = 0
+II. 4y² + 4y − 48 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (16))(x − (-4)) = 0 ⇒ x ∈ {-4, 16}. Factoring II gives 4(y − (-4))(y − (3)) = 0 ⇒ y ∈ {-4, 3}. Comparing every pair gives: x = y or no relation can be established."
+66,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 20x + 100 = 0
+II. 2y² − 8y + 6 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 1(x − (10))(x − (10)) = 0 ⇒ x ∈ {10, 10}. Factoring II gives 2(y − (3))(y − (1)) = 0 ⇒ y ∈ {1, 3}. Comparing every pair gives: x > y."
+67,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 21x + 18 = 0
+II. 4y² − 76y + 336 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 3(x − (1))(x − (6)) = 0 ⇒ x ∈ {1, 6}. Factoring II gives 4(y − (12))(y − (7)) = 0 ⇒ y ∈ {7, 12}. Comparing every pair gives: x < y."
+68,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 100 = 0
+II. y² − 13y − 30 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (5))(x − (-5)) = 0 ⇒ x ∈ {-5, 5}. Factoring II gives 1(y − (-2))(y − (15)) = 0 ⇒ y ∈ {-2, 15}. Comparing every pair gives: x = y or no relation can be established."
+69,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² + 16x − 84 = 0
+II. 3y² − 6y − 9 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (3))(x − (-7)) = 0 ⇒ x ∈ {-7, 3}. Factoring II gives 3(y − (3))(y − (-1)) = 0 ⇒ y ∈ {-1, 3}. Comparing every pair gives: x = y or no relation can be established."
+70,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 17x + 72 = 0
+II. 4y² − 36y + 72 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 1(x − (-8))(x − (-9)) = 0 ⇒ x ∈ {-9, -8}. Factoring II gives 4(y − (3))(y − (6)) = 0 ⇒ y ∈ {3, 6}. Comparing every pair gives: x < y."
+71,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 8x − 24 = 0
+II. 3y² − 6y − 504 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (6))(x − (-2)) = 0 ⇒ x ∈ {-2, 6}. Factoring II gives 3(y − (-12))(y − (14)) = 0 ⇒ y ∈ {-12, 14}. Comparing every pair gives: x = y or no relation can be established."
+72,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 12x + 16 = 0
+II. 2y² − 18y + 40 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,D,"Factoring I gives 2(x − (4))(x − (2)) = 0 ⇒ x ∈ {2, 4}. Factoring II gives 2(y − (5))(y − (4)) = 0 ⇒ y ∈ {4, 5}. Comparing every pair gives: x ≤ y."
+73,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² + 60x + 288 = 0
+II. y² − 3y − 154 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (-12))(x − (-8)) = 0 ⇒ x ∈ {-12, -8}. Factoring II gives 1(y − (-11))(y − (14)) = 0 ⇒ y ∈ {-11, 14}. Comparing every pair gives: x = y or no relation can be established."
+74,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 28x + 40 = 0
+II. 3y² − 33y + 90 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,D,"Factoring I gives 4(x − (2))(x − (5)) = 0 ⇒ x ∈ {2, 5}. Factoring II gives 3(y − (6))(y − (5)) = 0 ⇒ y ∈ {5, 6}. Comparing every pair gives: x ≤ y."
+75,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 42x − 45 = 0
+II. 2y² + 26y + 44 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 3(x − (15))(x − (-1)) = 0 ⇒ x ∈ {-1, 15}. Factoring II gives 2(y − (-2))(y − (-11)) = 0 ⇒ y ∈ {-11, -2}. Comparing every pair gives: x > y."
+76,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − x − 90 = 0
+II. y² + 4y − 45 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-9))(x − (10)) = 0 ⇒ x ∈ {-9, 10}. Factoring II gives 1(y − (5))(y − (-9)) = 0 ⇒ y ∈ {-9, 5}. Comparing every pair gives: x = y or no relation can be established."
+77,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 10x − 168 = 0
+II. y² + 5y − 24 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (-7))(x − (12)) = 0 ⇒ x ∈ {-7, 12}. Factoring II gives 1(y − (3))(y − (-8)) = 0 ⇒ y ∈ {-8, 3}. Comparing every pair gives: x = y or no relation can be established."
+78,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 36x − 40 = 0
+II. 3y² − 30y + 75 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (10))(x − (-1)) = 0 ⇒ x ∈ {-1, 10}. Factoring II gives 3(y − (5))(y − (5)) = 0 ⇒ y ∈ {5, 5}. Comparing every pair gives: x = y or no relation can be established."
+79,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 2x − 60 = 0
+II. 3y² − 87y + 624 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 2(x − (-5))(x − (6)) = 0 ⇒ x ∈ {-5, 6}. Factoring II gives 3(y − (13))(y − (16)) = 0 ⇒ y ∈ {13, 16}. Comparing every pair gives: x < y."
+80,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 28x + 90 = 0
+II. 2y² − 14y + 20 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,B,"Factoring I gives 2(x − (9))(x − (5)) = 0 ⇒ x ∈ {5, 9}. Factoring II gives 2(y − (2))(y − (5)) = 0 ⇒ y ∈ {2, 5}. Comparing every pair gives: x ≥ y."
+81,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 30x + 28 = 0
+II. 4y² − 8y − 480 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 2(x − (1))(x − (14)) = 0 ⇒ x ∈ {1, 14}. Factoring II gives 4(y − (12))(y − (-10)) = 0 ⇒ y ∈ {-10, 12}. Comparing every pair gives: x = y or no relation can be established."
+82,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 243 = 0
+II. y² − 9y − 22 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (9))(x − (-9)) = 0 ⇒ x ∈ {-9, 9}. Factoring II gives 1(y − (-2))(y − (11)) = 0 ⇒ y ∈ {-2, 11}. Comparing every pair gives: x = y or no relation can be established."
+83,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 48x + 288 = 0
+II. y² + 4y − 12 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 2(x − (12))(x − (12)) = 0 ⇒ x ∈ {12, 12}. Factoring II gives 1(y − (2))(y − (-6)) = 0 ⇒ y ∈ {-6, 2}. Comparing every pair gives: x > y."
+84,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 4x − 192 = 0
+II. y² + 5y − 36 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (16))(x − (-12)) = 0 ⇒ x ∈ {-12, 16}. Factoring II gives 1(y − (-9))(y − (4)) = 0 ⇒ y ∈ {-9, 4}. Comparing every pair gives: x = y or no relation can be established."
+85,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 8x + 15 = 0
+II. 2y² + 20y − 22 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-3))(x − (-5)) = 0 ⇒ x ∈ {-5, -3}. Factoring II gives 2(y − (-11))(y − (1)) = 0 ⇒ y ∈ {-11, 1}. Comparing every pair gives: x = y or no relation can be established."
+86,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + x − 30 = 0
+II. 2y² − 14y − 36 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (5))(x − (-6)) = 0 ⇒ x ∈ {-6, 5}. Factoring II gives 2(y − (9))(y − (-2)) = 0 ⇒ y ∈ {-2, 9}. Comparing every pair gives: x = y or no relation can be established."
+87,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 72x + 384 = 0
+II. 4y² − 36 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 3(x − (16))(x − (8)) = 0 ⇒ x ∈ {8, 16}. Factoring II gives 4(y − (-3))(y − (3)) = 0 ⇒ y ∈ {-3, 3}. Comparing every pair gives: x > y."
+88,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 64x + 112 = 0
+II. 4y² − 88y + 468 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (2))(x − (14)) = 0 ⇒ x ∈ {2, 14}. Factoring II gives 4(y − (13))(y − (9)) = 0 ⇒ y ∈ {9, 13}. Comparing every pair gives: x = y or no relation can be established."
+89,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² + 63x + 330 = 0
+II. 3y² − 45y + 150 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 3(x − (-11))(x − (-10)) = 0 ⇒ x ∈ {-11, -10}. Factoring II gives 3(y − (5))(y − (10)) = 0 ⇒ y ∈ {5, 10}. Comparing every pair gives: x < y."
+90,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 5x + 6 = 0
+II. 2y² − 2y − 144 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (3))(x − (2)) = 0 ⇒ x ∈ {2, 3}. Factoring II gives 2(y − (9))(y − (-8)) = 0 ⇒ y ∈ {-8, 9}. Comparing every pair gives: x = y or no relation can be established."
+91,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 8x − 20 = 0
+II. 2y² + 14y + 12 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (-2))(x − (10)) = 0 ⇒ x ∈ {-2, 10}. Factoring II gives 2(y − (-1))(y − (-6)) = 0 ⇒ y ∈ {-6, -1}. Comparing every pair gives: x = y or no relation can be established."
+92,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 24x + 135 = 0
+II. 3y² − 192 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 1(x − (15))(x − (9)) = 0 ⇒ x ∈ {9, 15}. Factoring II gives 3(y − (-8))(y − (8)) = 0 ⇒ y ∈ {-8, 8}. Comparing every pair gives: x > y."
+93,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 14x + 20 = 0
+II. 3y² + 21y + 36 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 2(x − (5))(x − (2)) = 0 ⇒ x ∈ {2, 5}. Factoring II gives 3(y − (-4))(y − (-3)) = 0 ⇒ y ∈ {-4, -3}. Comparing every pair gives: x > y."
+94,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 12x − 180 = 0
+II. y² + 4y − 21 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 3(x − (10))(x − (-6)) = 0 ⇒ x ∈ {-6, 10}. Factoring II gives 1(y − (3))(y − (-7)) = 0 ⇒ y ∈ {-7, 3}. Comparing every pair gives: x = y or no relation can be established."
+95,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 5x − 176 = 0
+II. y² − 36 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 1(x − (16))(x − (-11)) = 0 ⇒ x ∈ {-11, 16}. Factoring II gives 1(y − (-6))(y − (6)) = 0 ⇒ y ∈ {-6, 6}. Comparing every pair gives: x = y or no relation can be established."
+96,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 3x² − 39x − 42 = 0
+II. 3y² + 24y + 36 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 3(x − (14))(x − (-1)) = 0 ⇒ x ∈ {-1, 14}. Factoring II gives 3(y − (-2))(y − (-6)) = 0 ⇒ y ∈ {-6, -2}. Comparing every pair gives: x > y."
+97,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 4x² − 4x − 624 = 0
+II. 4y² − 40y − 44 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,E,"Factoring I gives 4(x − (-12))(x − (13)) = 0 ⇒ x ∈ {-12, 13}. Factoring II gives 4(y − (-1))(y − (11)) = 0 ⇒ y ∈ {-1, 11}. Comparing every pair gives: x = y or no relation can be established."
+98,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. 2x² − 24x − 128 = 0
+II. 4y² + 60y + 176 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,B,"Factoring I gives 2(x − (-4))(x − (16)) = 0 ⇒ x ∈ {-4, 16}. Factoring II gives 4(y − (-11))(y − (-4)) = 0 ⇒ y ∈ {-11, -4}. Comparing every pair gives: x ≥ y."
+99,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² − 19x + 60 = 0
+II. 2y² + 42y + 216 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,A,"Factoring I gives 1(x − (4))(x − (15)) = 0 ⇒ x ∈ {4, 15}. Factoring II gives 2(y − (-9))(y − (-12)) = 0 ⇒ y ∈ {-12, -9}. Comparing every pair gives: x > y."
+100,wr-quant-quadratic-equations,Quadratic Equations (x vs y),Hard,,"Solve the two equations and establish the relationship between x and y:
+I. x² + 7x − 18 = 0
+II. 3y² − 87y + 624 = 0",x > y,x ≥ y,x < y,x ≤ y,x = y or no relation can be established,C,"Factoring I gives 1(x − (2))(x − (-9)) = 0 ⇒ x ∈ {-9, 2}. Factoring II gives 3(y − (16))(y − (13)) = 0 ⇒ y ∈ {13, 16}. Comparing every pair gives: x < y."

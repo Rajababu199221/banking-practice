@@ -41,6 +41,7 @@
     layer: "dashboard", // 'dashboard' | 'subject' | 'mock-lobby' | 'quiz' | 'results'
     activeSubjectId: null,
     difficultyFilter: "All",
+    revisionCategoryFilter: "All",
     mockFilter: "All",  // 'All' | 'Full' | 'Tough' | 'Quick'
     reviewFilter: "all", // 'all' | 'correct' | 'wrong' | 'skipped'
     practicePrefs: {
@@ -210,7 +211,10 @@
     }
     state.layer = layer;
     if (opts.subjectId !== undefined) state.activeSubjectId = opts.subjectId;
-    if (opts.resetFilter) state.difficultyFilter = "All";
+    if (opts.resetFilter) {
+      state.difficultyFilter = "All";
+      state.revisionCategoryFilter = "All";
+    }
     if (opts.resetReviewFilter) state.reviewFilter = "all";
     render();
     scrollTop();
@@ -295,6 +299,15 @@
       questions = getQuestionsBySubject(subjectId);
       title = `${subj.shortName} — Full Practice Set`;
       topicKey = `${subjectId}:all`;
+    } else if (String(topicId).startsWith("cat:")) {
+      const catId = String(topicId).slice(4);
+      const allowedTopicIds = new Set(
+        subj.topics.filter((t) => t.category === catId).map((t) => t.id)
+      );
+      questions = DATA.questions.filter((q) => q.subject === subjectId && allowedTopicIds.has(q.topic));
+      const catLabel = getSectionLabel(catId);
+      title = `${subj.shortName} — ${catLabel} (All Topics)`;
+      topicKey = `${subjectId}:cat:${catId}`;
     } else {
       const topic = getTopic(subjectId, topicId);
       questions = getQuestionsByTopic(subjectId, topicId);
@@ -741,14 +754,13 @@
     const subjectCardsHtml = DATA.subjects.map((subj) => {
       const qCount = getQuestionsBySubject(subj.id).length;
       const extraCls = subj.id === "whole-revision" ? " is-revision" : "";
-      const footerUnit = subj.id === "whole-revision" ? `${subj.topics.length} Revision Banks` : `${subj.topics.length} Topics`;
       return `
         <button type="button" class="category-card${extraCls}" id="card-subject-${subj.id}" data-open-subject="${subj.id}">
           <div class="category-icon" aria-hidden="true">${icons[subj.id] || icons.reasoning}</div>
           <h3 class="category-title">${escapeHtml(subj.shortName)}</h3>
           <p class="category-desc">${escapeHtml(subj.tagline)}</p>
           <div class="category-footer">
-            <span class="tabular">${footerUnit} · ${qCount.toLocaleString()} MCQs</span>
+            <span class="tabular">${subj.topics.length} Topics · ${qCount.toLocaleString()} MCQs</span>
             <span class="category-arrow" aria-hidden="true">Explore →</span>
           </div>
         </button>
@@ -913,20 +925,45 @@
 
     const stats = Storage.getStats();
     const allSubjQuestions = getQuestionsBySubject(subj.id);
+    const isWholeRevision = subj.id === "whole-revision";
     const difficulties = ["All", "Easy", "Medium", "Hard"];
+    const revisionCategories = [
+      { id: "All", label: `All Topics (${subj.topics.length})` },
+      { id: "reasoning", label: `Reasoning (${subj.topics.filter((t) => t.category === "reasoning").length})` },
+      { id: "quant", label: `Quantitative Aptitude (${subj.topics.filter((t) => t.category === "quant").length})` },
+      { id: "english", label: `English (${subj.topics.filter((t) => t.category === "english").length})` }
+    ];
     const prefs = state.practicePrefs;
     const presetMinutes = [10, 15, 20, 30, 50];
 
     const activeModeSummary = `${prefs.marksMode === "instant" ? "Instant Marks" : "Timed-Out Marks"} · ${prefs.timedEnabled ? prefs.timeLimitMinutes + " min" : "Untimed"}`;
 
     const filteredTopics = subj.topics.filter((t) => {
+      if (isWholeRevision) {
+        if (state.revisionCategoryFilter === "All") return true;
+        return t.category === state.revisionCategoryFilter;
+      }
       if (state.difficultyFilter === "All") return true;
       return t.difficulty === state.difficultyFilter;
     });
 
+    // Dynamic Practice All button target (respects active Whole Revision subject filter)
+    let practiceAllTopicArg = "all";
+    let practiceAllCount = allSubjQuestions.length;
+    let practiceAllLabel = `Practice All (${practiceAllCount.toLocaleString()} MCQs)`;
+    if (isWholeRevision && state.revisionCategoryFilter !== "All") {
+      practiceAllTopicArg = `cat:${state.revisionCategoryFilter}`;
+      const catTopicIds = new Set(filteredTopics.map((t) => t.id));
+      practiceAllCount = allSubjQuestions.filter((q) => catTopicIds.has(q.topic)).length;
+      practiceAllLabel = `Practice All ${getSectionLabel(state.revisionCategoryFilter)} (${practiceAllCount.toLocaleString()} MCQs)`;
+    }
+
     const topicsHtml = filteredTopics.map((topic) => {
       const count = getQuestionsByTopic(subj.id, topic.id).length;
       const best = stats.topicBest[`${subj.id}:${topic.id}`];
+      const catBadgeHtml = isWholeRevision && topic.category
+        ? `<span class="badge badge-navy">${escapeHtml(getSectionLabel(topic.category))}</span>`
+        : "";
       return `
         <article class="topic-card">
           <div>
@@ -935,7 +972,10 @@
                 <h3 class="topic-name">${escapeHtml(topic.name)}</h3>
                 <p class="topic-desc">${escapeHtml(topic.description)}</p>
               </div>
-              <span class="badge ${difficultyBadgeClass(topic.difficulty)}">${escapeHtml(topic.difficulty)}</span>
+              <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end; flex-shrink:0;">
+                ${catBadgeHtml}
+                <span class="badge ${difficultyBadgeClass(topic.difficulty)}">${escapeHtml(topic.difficulty)}</span>
+              </div>
             </div>
           </div>
           <div class="topic-card-bottom">
@@ -950,6 +990,26 @@
       `;
     }).join("");
 
+    const filterPillsHtml = isWholeRevision
+      ? `
+        <div class="filter-pills" role="group" aria-label="Filter Whole Revision topics by subject">
+          ${revisionCategories.map((cat) => `
+            <button type="button" class="pill-btn ${state.revisionCategoryFilter === cat.id ? "is-active" : ""}" data-rev-cat-filter="${cat.id}">
+              ${escapeHtml(cat.label)}
+            </button>
+          `).join("")}
+        </div>
+      `
+      : `
+        <div class="filter-pills" role="group" aria-label="Filter topics by difficulty">
+          ${difficulties.map((diff) => `
+            <button type="button" class="pill-btn ${state.difficultyFilter === diff ? "is-active" : ""}" data-diff-filter="${diff}">
+              ${diff === "All" ? `All Topics (${subj.topics.length})` : diff}
+            </button>
+          `).join("")}
+        </div>
+      `;
+
     rootEl.innerHTML = `
       <div class="container layer-view">
         <button type="button" class="back-btn" id="back-to-dashboard-btn">← Back to Dashboard</button>
@@ -957,10 +1017,10 @@
         <div class="layer-header">
           <div>
             <h1 class="layer-title">${escapeHtml(subj.name)}</h1>
-            <p class="layer-subtitle">${escapeHtml(subj.tagline)}. Select a focused topic set below or practice all ${allSubjQuestions.length} questions in one session.</p>
+            <p class="layer-subtitle">${escapeHtml(subj.tagline)}. Select a focused topic set below or practice all ${allSubjQuestions.length.toLocaleString()} questions in one session.</p>
           </div>
           <button type="button" class="btn btn-primary" id="practice-all-subject-btn">
-            Practice All (${allSubjQuestions.length} MCQs)
+            ${escapeHtml(practiceAllLabel)}
           </button>
         </div>
 
@@ -1013,23 +1073,16 @@
           </div>
         </section>
 
-        <!-- Difficulty Filter -->
-        <div class="filter-pills" role="group" aria-label="Filter topics by difficulty">
-          ${difficulties.map((diff) => `
-            <button type="button" class="pill-btn ${state.difficultyFilter === diff ? "is-active" : ""}" data-diff-filter="${diff}">
-              ${diff === "All" ? `All Topics (${subj.topics.length})` : diff}
-            </button>
-          `).join("")}
-        </div>
+        ${filterPillsHtml}
 
         <div class="topic-grid">
-          ${topicsHtml || `<p style="color: var(--ink-500);">No topics match the selected difficulty level.</p>`}
+          ${topicsHtml || `<p style="color: var(--ink-500);">No topics match the selected filter.</p>`}
         </div>
       </div>
     `;
 
     document.getElementById("back-to-dashboard-btn").addEventListener("click", () => navigateTo("dashboard"));
-    document.getElementById("practice-all-subject-btn").addEventListener("click", () => startPracticeQuiz(subj.id, "all"));
+    document.getElementById("practice-all-subject-btn").addEventListener("click", () => startPracticeQuiz(subj.id, practiceAllTopicArg));
 
     rootEl.querySelectorAll("[data-marks-mode]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1063,6 +1116,13 @@
     rootEl.querySelectorAll("[data-diff-filter]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.difficultyFilter = btn.dataset.diffFilter;
+        renderSubjectLayer();
+      });
+    });
+
+    rootEl.querySelectorAll("[data-rev-cat-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.revisionCategoryFilter = btn.dataset.revCatFilter;
         renderSubjectLayer();
       });
     });

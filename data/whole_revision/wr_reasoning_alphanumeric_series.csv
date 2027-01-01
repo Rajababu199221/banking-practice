@@ -1,0 +1,151 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: O 9 I 1 ? X U 4 6 5 O 3 I # Y K ! 8 I U T 4 7 $
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+2,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 7 U ! = @ ? 9 6 V U * 3 9 6 ? L ? # O 3 8 C ? E
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+3,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: E # J U E 1 E ! M 9 J A V & Y O 8 W J X K A D E
+
+If all symbols are dropped from the series, which element will be 11th from the right end?",1,V,O,8,E,B,Filtered series (21 elements): E J U E 1 E M 9 J A V Y O 8 W J X K A D E. Counting 11 from the right end gives 'V'.
+4,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: @ 9 ! 5 5 ? E L = ? ? A D K W B S 2 2 H @ M I 4
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: 2H@. Total count = 1.
+5,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: W K 2 S $ 5 1 9 I C U O O A O D H 2 # 1 I A U P
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+6,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: J R A 1 + 1 K K 5 $ P Q E @ # O A 9 W 9 W 4 E 8
+
+If all symbols are dropped from the series, which element will be 9th from the right end?",W,5,O,9,J,C,Filtered series (20 elements): J R A 1 1 K K 5 P Q E O A 9 W 9 W 4 E 8. Counting 9 from the right end gives 'O'.
+7,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: G 5 A I I V 9 % E 8 D A T + @ 4 ! V O ? A @ Y A
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+8,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: ? C & A # ? A Q E E 2 E * O B 3 I * U 1 @ I * Z
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+9,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 3 # G * O H E O $ 7 V O 5 E E C 7 = * U U 3 E D
+
+If all symbols are dropped from the series, which element will be 7th from the right end?",O,E,U,3,C,E,Filtered series (19 elements): 3 G O H E O 7 V O 5 E E C 7 U U 3 E D. Counting 7 from the right end gives 'C'.
+10,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: $ M U 3 R Y ! 2 O U O * & 1 V 5 % U K 8 8 6 3 W
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+11,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: V 9 7 F @ L O 8 6 A 5 U 6 I X E F R E 4 2 4 W %
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+12,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: & T 3 * + % 6 Q ? A N # A * $ ? 5 I D P D $ 6 2
+
+If all symbols are dropped from the series, which element will be 9th from the right end?",5,N,3,6,A,B,Filtered series (14 elements): T 3 6 Q A N A 5 I D P D 6 2. Counting 9 from the right end gives 'N'.
+13,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: $ 4 A Q U U @ W C J # Z 6 8 7 % ! V A D F A A 8
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+14,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 7 & I 3 V Y I % @ % C L = 9 C E * 5 % O E R A U
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: =9C. Total count = 1.
+15,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 1 7 # 9 A = @ O @ & 4 7 ! D U A 8 H & E F * 9 5
+
+If all symbols are dropped from the series, which element will be 7th from the right end?",1,H,9,A,8,D,Filtered series (16 elements): 1 7 9 A O 4 7 D U A 8 H E F 9 5. Counting 7 from the right end gives 'A'.
+16,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 4 $ C L ! O 6 E 8 2 J 1 M ! U G # + G G 2 9 $ A
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: 1M!. Total count = 1.
+17,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: P A * = * $ B 6 X U U E A Y ? ! O A 1 8 F = S E
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+18,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: # + A I X T A S E C = ! O 9 U J A C & 6 @ L 3 I
+
+If all symbols are dropped from the series, which element will be 6th from the right end?",S,A,X,3,C,B,Filtered series (18 elements): A I X T A S E C O 9 U J A C 6 L 3 I. Counting 6 from the right end gives 'A'.
+19,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: B % & P A E K 7 E @ V = C ! P A P ! ? 5 5 O S A
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+20,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: J % 9 E R W I J 9 * D G Q * 7 7 N J + G Q F A A
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+21,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: & = A H O G & B U 6 ? O % C P U S 2 A 4 @ & A 9
+
+If all symbols are dropped from the series, which element will be 6th from the right end?",S,P,6,A,O,A,Filtered series (17 elements): A H O G B U 6 O C P U S 2 A 4 A 9. Counting 6 from the right end gives 'S'.
+22,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: J 5 K E R I U # % X 1 ! L 7 A 3 = T = O 3 = A I
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+23,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: Q I T Q N U & 3 I M @ ! + A & & L I @ $ U $ % U
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+24,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: A % D A Y 6 O 9 4 7 7 1 C 9 ? I @ & 9 V 8 E R W
+
+If all symbols are dropped from the series, which element will be 9th from the right end?",4,Y,9,C,A,D,Filtered series (20 elements): A D A Y 6 O 9 4 7 7 1 C 9 I 9 V 8 E R W. Counting 9 from the right end gives 'C'.
+25,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 5 A O * 4 O @ ? I G W ? 5 E N 1 C 5 $ T U $ = N
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+26,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: P * 2 3 ! 8 7 W O & J U E U % * H U 5 D 2 I 6 U
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+27,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 1 A A = 8 % I @ 4 O # 3 $ U H ! I + T 8 # E 2 !
+
+If all symbols are dropped from the series, which element will be 5th from the right end?",E,I,T,O,A,B,Filtered series (15 elements): 1 A A 8 I 4 O 3 U H I T 8 E 2. Counting 5 from the right end gives 'I'.
+28,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: + * U Z U R * B V 7 P B 3 3 N 5 8 2 + B 8 1 U U
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+29,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 3 6 N Q # 3 S 2 T 8 1 O J 6 U K 8 4 2 U 5 2 ? E
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: #3S. Total count = 1.
+30,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 9 O A Q + Q I A = S U G I = A ! Z * 3 E % E 1 O
+
+If all symbols are dropped from the series, which element will be 8th from the right end?",S,E,U,A,I,E,Filtered series (18 elements): 9 O A Q Q I A S U G I A Z 3 E E 1 O. Counting 8 from the right end gives 'I'.
+31,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 5 Y 5 $ I + 2 $ + 8 6 % 1 8 + U T + M * # ! O O
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+32,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: A L & P 4 U 1 ! 3 U N P X W I L A 1 $ # V D I Y
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+33,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: # I N A # $ @ U A % & N 1 9 & 1 J 1 2 O B L H H
+
+If all symbols are dropped from the series, which element will be 5th from the right end?",O,B,L,J,2,A,Filtered series (17 elements): I N A U A N 1 9 1 J 1 2 O B L H H. Counting 5 from the right end gives 'O'.
+34,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: U & $ 7 U V F S I A 8 A M + 4 I + N E E E T Z E
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+35,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 8 + I I U M H I Q 2 5 1 9 K * 1 * O 2 ? 9 X 2 O
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: ?9X. Total count = 1.
+36,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: B = 5 # 6 T 2 O 8 P E D 2 M F U Y E A 4 T 8 2 @
+
+If all symbols are dropped from the series, which element will be 8th from the right end?",D,U,E,O,8,B,Filtered series (21 elements): B 5 6 T 2 O 8 P E D 2 M F U Y E A 4 T 8 2. Counting 8 from the right end gives 'U'.
+37,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: X B 3 @ D $ F U $ ! 2 N @ I = A 6 # ! B S G A E
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: 2N@. Total count = 1.
+38,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: J G O 4 U S P & E 2 G 4 5 O M E 2 P U 3 * & A 2
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+39,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: S X I O ? * * 4 B K O E 4 K Z A 6 @ 7 % M + 1 N
+
+If all symbols are dropped from the series, which element will be 10th from the right end?",1,6,N,E,O,D,Filtered series (18 elements): S X I O 4 B K O E 4 K Z A 6 7 M 1 N. Counting 10 from the right end gives 'E'.
+40,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: ? & ! @ Y 4 G + O K B C O ! 1 + R ! = I * # ? *
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: 4G+. Total count = 1.
+41,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: I E 2 I L 5 * N S $ I S 3 ? 7 A K 9 = $ O O A 2
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+42,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: S J 8 E B + U 7 9 E K O * 2 @ @ U A 9 O 6 1 % 1
+
+If all symbols are dropped from the series, which element will be 10th from the right end?",K,9,E,8,O,A,Filtered series (19 elements): S J 8 E B U 7 9 E K O 2 U A 9 O 6 1 1. Counting 10 from the right end gives 'K'.
+43,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: V O 4 ? = ? B I I = V 6 J 1 + Q & 1 5 D % 9 A O
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: 5D%. Total count = 1.
+44,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: ! % E & 3 ? M 2 A E M K $ H 8 8 + 8 2 7 8 C 1 U
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+45,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: T = $ 5 I Y D K + 2 X 7 $ = E G 2 T % $ # 2 J !
+
+If all symbols are dropped from the series, which element will be 6th from the right end?",T,Y,2,X,E,E,Filtered series (15 elements): T 5 I Y D K 2 X 7 E G 2 T 2 J. Counting 6 from the right end gives 'E'.
+46,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: B I + 3 # 7 @ 7 O U N 4 2 Z & F 7 ! O 2 ? C H =
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,B,Matching triplets: 2Z&. Total count = 1.
+47,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: O V I N 6 S C E M 1 8 A 6 7 Z Z 9 @ C C 8 M L 1
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+48,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: % $ 2 ? Z A * O 3 + % H O * U 3 ? 8 + I W L 5 B
+
+If all symbols are dropped from the series, which element will be 8th from the right end?",W,L,O,U,B,D,Filtered series (15 elements): 2 Z A O 3 H O U 3 8 I W L 5 B. Counting 8 from the right end gives 'U'.
+49,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 7 A Q E 4 9 1 9 + U T 9 R A N E H 1 E # T E D =
+
+How many consonants are immediately preceded by a digit and immediately followed by a symbol?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.
+50,wr-reas-alphanumeric-series,Alpha-Numeric-Symbol Series,Hard,,"Series: 5 A * H 1 U O 9 Q 8 & 1 = * F + & C W = 4 A 8 2
+
+How many digits are immediately preceded by a symbol and immediately followed by a consonant?",None (0),One (1),Two (2),Three (3),More than three,A,Matching triplets: None. Total count = 0.

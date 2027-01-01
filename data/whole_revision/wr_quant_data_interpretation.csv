@@ -1,0 +1,721 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 1] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 260 | 150 | 5% | 15
+South | 290 | 290 | 4% | 50
+East | 190 | 90 | 6% | 45
+West | 120 | 200 | 5% | 25","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",85.4%,81.9%,82.9%,84.9%,86.9%,D,"Total Loans = ₹730 Cr, Total Deposits = ₹860 Cr. Ratio = (730/860)×100 = 84.9%."
+2,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 1] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 260 | 150 | 5% | 15
+South | 290 | 290 | 4% | 50
+East | 190 | 90 | 6% | 45
+West | 120 | 200 | 5% | 25",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹36.50 Cr,₹34.50 Cr,₹34.25 Cr,₹33.50 Cr,₹31.50 Cr,B,NPA = Loans × NPA%: 7.50 + 11.60 + 5.40 + 10.00 = ₹34.50 Cr.
+3,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 1] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 260 | 150 | 5% | 15
+South | 290 | 290 | 4% | 50
+East | 190 | 90 | 6% | 45
+West | 120 | 200 | 5% | 25",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹34.00 Cr,₹33.00 Cr,₹34.50 Cr,₹31.50 Cr,₹32.50 Cr,E,"Avg Deposits = 860/4 = 215.00, Avg Loans = 730/4 = 182.50. Difference = ₹32.50 Cr."
+4,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 1] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 260 | 150 | 5% | 15
+South | 290 | 290 | 4% | 50
+East | 190 | 90 | 6% | 45
+West | 120 | 200 | 5% | 25",What percentage of total Revenue is contributed by the highest-revenue branch (South)?,36.8%,38.0%,38.5%,37.0%,36.0%,D,Total Revenue = ₹135 Cr. South share = (50/135)×100 = 37.0%.
+5,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 1] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 260 | 150 | 5% | 15
+South | 290 | 290 | 4% | 50
+East | 190 | 90 | 6% | 45
+West | 120 | 200 | 5% | 25",Find the simplified ratio of combined Deposits of North & South to combined Loans of East & West.,56:29,55:29,57:28,29:55,54:31,B,(260+290) : (90+200) = 550:290. Dividing by GCD (10) gives 55:29.
+6,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 2] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 240 | 90 | 2% | 60
+Beta | 410 | 270 | 2% | 35
+Gamma | 210 | 290 | 3% | 55
+Delta | 250 | 210 | 2% | 50","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",79.0%,77.5%,75.5%,77.8%,80.5%,B,"Total Loans = ₹860 Cr, Total Deposits = ₹1110 Cr. Ratio = (860/1110)×100 = 77.5%."
+7,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 2] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 240 | 90 | 2% | 60
+Beta | 410 | 270 | 2% | 35
+Gamma | 210 | 290 | 3% | 55
+Delta | 250 | 210 | 2% | 50",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹21.60 Cr,₹20.35 Cr,₹20.10 Cr,₹18.60 Cr,₹19.60 Cr,C,NPA = Loans × NPA%: 1.80 + 5.40 + 8.70 + 4.20 = ₹20.10 Cr.
+8,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 2] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 240 | 90 | 2% | 60
+Beta | 410 | 270 | 2% | 35
+Gamma | 210 | 290 | 3% | 55
+Delta | 250 | 210 | 2% | 50",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹59.50 Cr,₹62.50 Cr,₹63.00 Cr,₹60.50 Cr,₹61.00 Cr,B,"Avg Deposits = 1110/4 = 277.50, Avg Loans = 860/4 = 215.00. Difference = ₹62.50 Cr."
+9,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 2] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 240 | 90 | 2% | 60
+Beta | 410 | 270 | 2% | 35
+Gamma | 210 | 290 | 3% | 55
+Delta | 250 | 210 | 2% | 50",What percentage of total Revenue is contributed by the highest-revenue branch (Alpha)?,30.0%,31.0%,31.5%,32.0%,33.0%,A,Total Revenue = ₹200 Cr. Alpha share = (60/200)×100 = 30.0%.
+10,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 2] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 240 | 90 | 2% | 60
+Beta | 410 | 270 | 2% | 35
+Gamma | 210 | 290 | 3% | 55
+Delta | 250 | 210 | 2% | 50",Find the simplified ratio of combined Deposits of Alpha & Beta to combined Loans of Gamma & Delta.,10:13,12:12,15:9,14:10,13:10,E,(240+410) : (290+210) = 650:500. Dividing by GCD (50) gives 13:10.
+11,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 3] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 410 | 100 | 5% | 25
+Unit B | 400 | 210 | 3% | 25
+Unit C | 240 | 200 | 4% | 60
+Unit D | 150 | 230 | 4% | 55","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",61.7%,60.7%,62.7%,63.2%,61.2%,A,"Total Loans = ₹740 Cr, Total Deposits = ₹1200 Cr. Ratio = (740/1200)×100 = 61.7%."
+12,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 3] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 410 | 100 | 5% | 25
+Unit B | 400 | 210 | 3% | 25
+Unit C | 240 | 200 | 4% | 60
+Unit D | 150 | 230 | 4% | 55",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹29.00 Cr,₹28.00 Cr,₹28.75 Cr,₹31.50 Cr,₹28.50 Cr,E,NPA = Loans × NPA%: 5.00 + 6.30 + 8.00 + 9.20 = ₹28.50 Cr.
+13,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 3] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 410 | 100 | 5% | 25
+Unit B | 400 | 210 | 3% | 25
+Unit C | 240 | 200 | 4% | 60
+Unit D | 150 | 230 | 4% | 55",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹115.00 Cr,₹116.00 Cr,₹115.50 Cr,₹114.75 Cr,₹115.25 Cr,A,"Avg Deposits = 1200/4 = 300.00, Avg Loans = 740/4 = 185.00. Difference = ₹115.00 Cr."
+14,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 3] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 410 | 100 | 5% | 25
+Unit B | 400 | 210 | 3% | 25
+Unit C | 240 | 200 | 4% | 60
+Unit D | 150 | 230 | 4% | 55",What percentage of total Revenue is contributed by the highest-revenue branch (Unit C)?,36.4%,35.9%,35.4%,36.9%,39.4%,A,Total Revenue = ₹165 Cr. Unit C share = (60/165)×100 = 36.4%.
+15,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 3] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 410 | 100 | 5% | 25
+Unit B | 400 | 210 | 3% | 25
+Unit C | 240 | 200 | 4% | 60
+Unit D | 150 | 230 | 4% | 55",Find the simplified ratio of combined Deposits of Unit A & Unit B to combined Loans of Unit C & Unit D.,82:43,81:44,81:43,80:45,43:81,C,(410+400) : (200+230) = 810:430. Dividing by GCD (10) gives 81:43.
+16,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 4] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 380 | 290 | 4% | 45
+Mumbai | 280 | 300 | 5% | 50
+Pune | 350 | 80 | 4% | 25
+Kochi | 220 | 230 | 3% | 25","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",73.2%,73.7%,72.7%,71.7%,72.2%,A,"Total Loans = ₹900 Cr, Total Deposits = ₹1230 Cr. Ratio = (900/1230)×100 = 73.2%."
+17,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 4] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 380 | 290 | 4% | 45
+Mumbai | 280 | 300 | 5% | 50
+Pune | 350 | 80 | 4% | 25
+Kochi | 220 | 230 | 3% | 25",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹33.70 Cr,₹36.95 Cr,₹36.70 Cr,₹39.70 Cr,₹35.20 Cr,C,NPA = Loans × NPA%: 11.60 + 15.00 + 3.20 + 6.90 = ₹36.70 Cr.
+18,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 4] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 380 | 290 | 4% | 45
+Mumbai | 280 | 300 | 5% | 50
+Pune | 350 | 80 | 4% | 25
+Kochi | 220 | 230 | 3% | 25",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹79.50 Cr,₹84.00 Cr,₹84.50 Cr,₹82.50 Cr,₹85.50 Cr,D,"Avg Deposits = 1230/4 = 307.50, Avg Loans = 900/4 = 225.00. Difference = ₹82.50 Cr."
+19,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 4] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 380 | 290 | 4% | 45
+Mumbai | 280 | 300 | 5% | 50
+Pune | 350 | 80 | 4% | 25
+Kochi | 220 | 230 | 3% | 25",What percentage of total Revenue is contributed by the highest-revenue branch (Mumbai)?,36.5%,34.2%,33.5%,33.0%,34.5%,E,Total Revenue = ₹145 Cr. Mumbai share = (50/145)×100 = 34.5%.
+20,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 4] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 380 | 290 | 4% | 45
+Mumbai | 280 | 300 | 5% | 50
+Pune | 350 | 80 | 4% | 25
+Kochi | 220 | 230 | 3% | 25",Find the simplified ratio of combined Deposits of Delhi & Mumbai to combined Loans of Pune & Kochi.,31:66,66:31,65:33,68:30,66:32,B,(380+280) : (80+230) = 660:310. Dividing by GCD (10) gives 66:31.
+21,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 5] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 400 | 160 | 3% | 45
+South | 380 | 310 | 5% | 20
+East | 180 | 170 | 4% | 55
+West | 300 | 160 | 3% | 30","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",65.5%,63.2%,63.8%,65.0%,63.5%,E,"Total Loans = ₹800 Cr, Total Deposits = ₹1260 Cr. Ratio = (800/1260)×100 = 63.5%."
+22,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 5] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 400 | 160 | 3% | 45
+South | 380 | 310 | 5% | 20
+East | 180 | 170 | 4% | 55
+West | 300 | 160 | 3% | 30",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹31.65 Cr,₹32.90 Cr,₹33.90 Cr,₹30.40 Cr,₹31.90 Cr,E,NPA = Loans × NPA%: 4.80 + 15.50 + 6.80 + 4.80 = ₹31.90 Cr.
+23,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 5] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 400 | 160 | 3% | 45
+South | 380 | 310 | 5% | 20
+East | 180 | 170 | 4% | 55
+West | 300 | 160 | 3% | 30",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹116.50 Cr,₹118.00 Cr,₹112.00 Cr,₹114.00 Cr,₹115.00 Cr,E,"Avg Deposits = 1260/4 = 315.00, Avg Loans = 800/4 = 200.00. Difference = ₹115.00 Cr."
+24,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 5] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 400 | 160 | 3% | 45
+South | 380 | 310 | 5% | 20
+East | 180 | 170 | 4% | 55
+West | 300 | 160 | 3% | 30",What percentage of total Revenue is contributed by the highest-revenue branch (East)?,39.7%,36.5%,37.7%,36.7%,34.7%,D,Total Revenue = ₹150 Cr. East share = (55/150)×100 = 36.7%.
+25,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 5] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 400 | 160 | 3% | 45
+South | 380 | 310 | 5% | 20
+East | 180 | 170 | 4% | 55
+West | 300 | 160 | 3% | 30",Find the simplified ratio of combined Deposits of North & South to combined Loans of East & West.,11:26,27:11,26:11,25:13,26:12,C,(400+380) : (170+160) = 780:330. Dividing by GCD (30) gives 26:11.
+26,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 6] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 290 | 150 | 6% | 25
+Beta | 350 | 120 | 6% | 15
+Gamma | 360 | 100 | 4% | 35
+Delta | 200 | 310 | 2% | 50","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",58.7%,57.0%,56.2%,56.7%,55.7%,D,"Total Loans = ₹680 Cr, Total Deposits = ₹1200 Cr. Ratio = (680/1200)×100 = 56.7%."
+27,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 6] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 290 | 150 | 6% | 25
+Beta | 350 | 120 | 6% | 15
+Gamma | 360 | 100 | 4% | 35
+Delta | 200 | 310 | 2% | 50",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹24.90 Cr,₹27.90 Cr,₹26.40 Cr,₹26.65 Cr,₹23.40 Cr,C,NPA = Loans × NPA%: 9.00 + 7.20 + 4.00 + 6.20 = ₹26.40 Cr.
+28,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 6] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 290 | 150 | 6% | 25
+Beta | 350 | 120 | 6% | 15
+Gamma | 360 | 100 | 4% | 35
+Delta | 200 | 310 | 2% | 50",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹133.00 Cr,₹129.00 Cr,₹129.75 Cr,₹130.25 Cr,₹130.00 Cr,E,"Avg Deposits = 1200/4 = 300.00, Avg Loans = 680/4 = 170.00. Difference = ₹130.00 Cr."
+29,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 6] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 290 | 150 | 6% | 25
+Beta | 350 | 120 | 6% | 15
+Gamma | 360 | 100 | 4% | 35
+Delta | 200 | 310 | 2% | 50",What percentage of total Revenue is contributed by the highest-revenue branch (Delta)?,40.2%,41.5%,38.0%,40.0%,39.0%,D,Total Revenue = ₹125 Cr. Delta share = (50/125)×100 = 40.0%.
+30,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 6] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 290 | 150 | 6% | 25
+Beta | 350 | 120 | 6% | 15
+Gamma | 360 | 100 | 4% | 35
+Delta | 200 | 310 | 2% | 50",Find the simplified ratio of combined Deposits of Alpha & Beta to combined Loans of Gamma & Delta.,64:41,41:64,64:42,65:41,66:40,A,(290+350) : (100+310) = 640:410. Dividing by GCD (10) gives 64:41.
+31,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 7] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 250 | 90 | 2% | 35
+Unit B | 360 | 250 | 3% | 40
+Unit C | 360 | 140 | 6% | 40
+Unit D | 400 | 190 | 2% | 20","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",48.9%,46.9%,49.1%,47.9%,49.9%,A,"Total Loans = ₹670 Cr, Total Deposits = ₹1370 Cr. Ratio = (670/1370)×100 = 48.9%."
+32,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 7] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 250 | 90 | 2% | 35
+Unit B | 360 | 250 | 3% | 40
+Unit C | 360 | 140 | 6% | 40
+Unit D | 400 | 190 | 2% | 20",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹21.00 Cr,₹20.00 Cr,₹21.50 Cr,₹21.75 Cr,₹21.25 Cr,C,NPA = Loans × NPA%: 1.80 + 7.50 + 8.40 + 3.80 = ₹21.50 Cr.
+33,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 7] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 250 | 90 | 2% | 35
+Unit B | 360 | 250 | 3% | 40
+Unit C | 360 | 140 | 6% | 40
+Unit D | 400 | 190 | 2% | 20",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹173.50 Cr,₹173.00 Cr,₹175.25 Cr,₹174.50 Cr,₹175.00 Cr,E,"Avg Deposits = 1370/4 = 342.50, Avg Loans = 670/4 = 167.50. Difference = ₹175.00 Cr."
+34,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 7] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 250 | 90 | 2% | 35
+Unit B | 360 | 250 | 3% | 40
+Unit C | 360 | 140 | 6% | 40
+Unit D | 400 | 190 | 2% | 20",What percentage of total Revenue is contributed by the highest-revenue branch (Unit B)?,29.1%,32.6%,26.6%,28.1%,29.6%,E,Total Revenue = ₹135 Cr. Unit B share = (40/135)×100 = 29.6%.
+35,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 7] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 250 | 90 | 2% | 35
+Unit B | 360 | 250 | 3% | 40
+Unit C | 360 | 140 | 6% | 40
+Unit D | 400 | 190 | 2% | 20",Find the simplified ratio of combined Deposits of Unit A & Unit B to combined Loans of Unit C & Unit D.,61:34,61:33,60:35,62:33,33:61,B,(250+360) : (140+190) = 610:330. Dividing by GCD (10) gives 61:33.
+36,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 8] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 160 | 240 | 2% | 15
+Mumbai | 400 | 230 | 6% | 35
+Pune | 340 | 300 | 4% | 55
+Kochi | 330 | 260 | 6% | 40","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",83.7%,83.5%,85.2%,82.7%,84.0%,A,"Total Loans = ₹1030 Cr, Total Deposits = ₹1230 Cr. Ratio = (1030/1230)×100 = 83.7%."
+37,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 8] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 160 | 240 | 2% | 15
+Mumbai | 400 | 230 | 6% | 35
+Pune | 340 | 300 | 4% | 55
+Kochi | 330 | 260 | 6% | 40",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹46.20 Cr,₹45.20 Cr,₹48.20 Cr,₹43.20 Cr,₹45.95 Cr,A,NPA = Loans × NPA%: 4.80 + 13.80 + 12.00 + 15.60 = ₹46.20 Cr.
+38,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 8] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 160 | 240 | 2% | 15
+Mumbai | 400 | 230 | 6% | 35
+Pune | 340 | 300 | 4% | 55
+Kochi | 330 | 260 | 6% | 40",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹48.50 Cr,₹47.00 Cr,₹50.00 Cr,₹51.00 Cr,₹50.25 Cr,C,"Avg Deposits = 1230/4 = 307.50, Avg Loans = 1030/4 = 257.50. Difference = ₹50.00 Cr."
+39,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 8] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 160 | 240 | 2% | 15
+Mumbai | 400 | 230 | 6% | 35
+Pune | 340 | 300 | 4% | 55
+Kochi | 330 | 260 | 6% | 40",What percentage of total Revenue is contributed by the highest-revenue branch (Pune)?,34.9%,37.9%,36.9%,38.9%,39.9%,B,Total Revenue = ₹145 Cr. Pune share = (55/145)×100 = 37.9%.
+40,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 8] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 160 | 240 | 2% | 15
+Mumbai | 400 | 230 | 6% | 35
+Pune | 340 | 300 | 4% | 55
+Kochi | 330 | 260 | 6% | 40",Find the simplified ratio of combined Deposits of Delhi & Mumbai to combined Loans of Pune & Kochi.,1:1,1:2,2:1,1:3,3:1,A,(160+400) : (300+260) = 560:560. Dividing by GCD (560) gives 1:1.
+41,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 9] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 210 | 210 | 2% | 25
+South | 120 | 90 | 6% | 20
+East | 380 | 190 | 2% | 60
+West | 170 | 210 | 6% | 30","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",78.5%,79.0%,76.5%,80.0%,79.5%,E,"Total Loans = ₹700 Cr, Total Deposits = ₹880 Cr. Ratio = (700/880)×100 = 79.5%."
+42,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 9] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 210 | 210 | 2% | 25
+South | 120 | 90 | 6% | 20
+East | 380 | 190 | 2% | 60
+West | 170 | 210 | 6% | 30",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹27.50 Cr,₹25.50 Cr,₹26.00 Cr,₹25.75 Cr,₹26.25 Cr,C,NPA = Loans × NPA%: 4.20 + 5.40 + 3.80 + 12.60 = ₹26.00 Cr.
+43,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 9] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 210 | 210 | 2% | 25
+South | 120 | 90 | 6% | 20
+East | 380 | 190 | 2% | 60
+West | 170 | 210 | 6% | 30",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹46.50 Cr,₹45.00 Cr,₹43.50 Cr,₹44.50 Cr,₹48.00 Cr,B,"Avg Deposits = 880/4 = 220.00, Avg Loans = 700/4 = 175.00. Difference = ₹45.00 Cr."
+44,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 9] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 210 | 210 | 2% | 25
+South | 120 | 90 | 6% | 20
+East | 380 | 190 | 2% | 60
+West | 170 | 210 | 6% | 30",What percentage of total Revenue is contributed by the highest-revenue branch (East)?,43.4%,44.4%,45.9%,42.4%,46.4%,B,Total Revenue = ₹135 Cr. East share = (60/135)×100 = 44.4%.
+45,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 9] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 210 | 210 | 2% | 25
+South | 120 | 90 | 6% | 20
+East | 380 | 190 | 2% | 60
+West | 170 | 210 | 6% | 30",Find the simplified ratio of combined Deposits of North & South to combined Loans of East & West.,33:40,32:42,34:40,40:33,33:41,A,(210+120) : (190+210) = 330:400. Dividing by GCD (10) gives 33:40.
+46,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 10] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 160 | 4% | 30
+Beta | 390 | 310 | 3% | 55
+Gamma | 220 | 280 | 5% | 40
+Delta | 320 | 270 | 2% | 50","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",77.3%,78.8%,75.8%,80.3%,76.8%,A,"Total Loans = ₹1020 Cr, Total Deposits = ₹1320 Cr. Ratio = (1020/1320)×100 = 77.3%."
+47,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 10] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 160 | 4% | 30
+Beta | 390 | 310 | 3% | 55
+Gamma | 220 | 280 | 5% | 40
+Delta | 320 | 270 | 2% | 50",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹34.10 Cr,₹33.10 Cr,₹32.10 Cr,₹35.10 Cr,₹36.60 Cr,D,NPA = Loans × NPA%: 6.40 + 9.30 + 14.00 + 5.40 = ₹35.10 Cr.
+48,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 10] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 160 | 4% | 30
+Beta | 390 | 310 | 3% | 55
+Gamma | 220 | 280 | 5% | 40
+Delta | 320 | 270 | 2% | 50",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹75.50 Cr,₹74.50 Cr,₹75.00 Cr,₹77.00 Cr,₹75.25 Cr,C,"Avg Deposits = 1320/4 = 330.00, Avg Loans = 1020/4 = 255.00. Difference = ₹75.00 Cr."
+49,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 10] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 160 | 4% | 30
+Beta | 390 | 310 | 3% | 55
+Gamma | 220 | 280 | 5% | 40
+Delta | 320 | 270 | 2% | 50",What percentage of total Revenue is contributed by the highest-revenue branch (Beta)?,32.9%,30.9%,29.9%,31.4%,29.4%,D,Total Revenue = ₹175 Cr. Beta share = (55/175)×100 = 31.4%.
+50,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 10] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 160 | 4% | 30
+Beta | 390 | 310 | 3% | 55
+Gamma | 220 | 280 | 5% | 40
+Delta | 320 | 270 | 2% | 50",Find the simplified ratio of combined Deposits of Alpha & Beta to combined Loans of Gamma & Delta.,80:54,77:57,78:55,79:55,78:56,C,(390+390) : (280+270) = 780:550. Dividing by GCD (10) gives 78:55.
+51,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 11] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 380 | 280 | 5% | 35
+Unit B | 370 | 200 | 5% | 20
+Unit C | 340 | 130 | 2% | 25
+Unit D | 170 | 260 | 5% | 55","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",69.5%,69.0%,66.0%,72.0%,70.5%,B,"Total Loans = ₹870 Cr, Total Deposits = ₹1260 Cr. Ratio = (870/1260)×100 = 69.0%."
+52,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 11] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 380 | 280 | 5% | 35
+Unit B | 370 | 200 | 5% | 20
+Unit C | 340 | 130 | 2% | 25
+Unit D | 170 | 260 | 5% | 55",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹38.60 Cr,₹41.60 Cr,₹39.10 Cr,₹39.60 Cr,₹39.85 Cr,D,NPA = Loans × NPA%: 14.00 + 10.00 + 2.60 + 13.00 = ₹39.60 Cr.
+53,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 11] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 380 | 280 | 5% | 35
+Unit B | 370 | 200 | 5% | 20
+Unit C | 340 | 130 | 2% | 25
+Unit D | 170 | 260 | 5% | 55",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹97.75 Cr,₹97.25 Cr,₹95.50 Cr,₹98.50 Cr,₹97.50 Cr,E,"Avg Deposits = 1260/4 = 315.00, Avg Loans = 870/4 = 217.50. Difference = ₹97.50 Cr."
+54,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 11] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 380 | 280 | 5% | 35
+Unit B | 370 | 200 | 5% | 20
+Unit C | 340 | 130 | 2% | 25
+Unit D | 170 | 260 | 5% | 55",What percentage of total Revenue is contributed by the highest-revenue branch (Unit D)?,40.7%,40.5%,41.7%,42.7%,40.2%,A,Total Revenue = ₹135 Cr. Unit D share = (55/135)×100 = 40.7%.
+55,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 11] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 380 | 280 | 5% | 35
+Unit B | 370 | 200 | 5% | 20
+Unit C | 340 | 130 | 2% | 25
+Unit D | 170 | 260 | 5% | 55",Find the simplified ratio of combined Deposits of Unit A & Unit B to combined Loans of Unit C & Unit D.,24:15,25:14,26:13,25:13,13:25,D,(380+370) : (130+260) = 750:390. Dividing by GCD (30) gives 25:13.
+56,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 12] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 320 | 140 | 3% | 55
+Mumbai | 250 | 270 | 5% | 55
+Pune | 230 | 220 | 3% | 50
+Kochi | 380 | 120 | 4% | 30","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",63.6%,63.9%,64.6%,65.1%,65.6%,A,"Total Loans = ₹750 Cr, Total Deposits = ₹1180 Cr. Ratio = (750/1180)×100 = 63.6%."
+57,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 12] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 320 | 140 | 3% | 55
+Mumbai | 250 | 270 | 5% | 55
+Pune | 230 | 220 | 3% | 50
+Kochi | 380 | 120 | 4% | 30",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹29.60 Cr,₹32.10 Cr,₹27.10 Cr,₹28.60 Cr,₹29.10 Cr,E,NPA = Loans × NPA%: 4.20 + 13.50 + 6.60 + 4.80 = ₹29.10 Cr.
+58,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 12] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 320 | 140 | 3% | 55
+Mumbai | 250 | 270 | 5% | 55
+Pune | 230 | 220 | 3% | 50
+Kochi | 380 | 120 | 4% | 30",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹105.50 Cr,₹107.50 Cr,₹107.25 Cr,₹109.00 Cr,₹108.50 Cr,B,"Avg Deposits = 1180/4 = 295.00, Avg Loans = 750/4 = 187.50. Difference = ₹107.50 Cr."
+59,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 12] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 320 | 140 | 3% | 55
+Mumbai | 250 | 270 | 5% | 55
+Pune | 230 | 220 | 3% | 50
+Kochi | 380 | 120 | 4% | 30",What percentage of total Revenue is contributed by the highest-revenue branch (Delhi)?,29.9%,25.9%,27.4%,28.6%,28.9%,E,Total Revenue = ₹190 Cr. Delhi share = (55/190)×100 = 28.9%.
+60,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 12] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 320 | 140 | 3% | 55
+Mumbai | 250 | 270 | 5% | 55
+Pune | 230 | 220 | 3% | 50
+Kochi | 380 | 120 | 4% | 30",Find the simplified ratio of combined Deposits of Delhi & Mumbai to combined Loans of Pune & Kochi.,56:36,57:35,58:34,57:34,59:33,D,(320+250) : (220+120) = 570:340. Dividing by GCD (10) gives 57:34.
+61,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 13] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 310 | 280 | 3% | 35
+South | 250 | 150 | 5% | 15
+East | 220 | 100 | 4% | 30
+West | 290 | 260 | 5% | 30","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",75.3%,73.5%,73.3%,70.8%,73.8%,E,"Total Loans = ₹790 Cr, Total Deposits = ₹1070 Cr. Ratio = (790/1070)×100 = 73.8%."
+62,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 13] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 310 | 280 | 3% | 35
+South | 250 | 150 | 5% | 15
+East | 220 | 100 | 4% | 30
+West | 290 | 260 | 5% | 30",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹30.90 Cr,₹32.40 Cr,₹33.90 Cr,₹32.90 Cr,₹32.65 Cr,D,NPA = Loans × NPA%: 8.40 + 7.50 + 4.00 + 13.00 = ₹32.90 Cr.
+63,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 13] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 310 | 280 | 3% | 35
+South | 250 | 150 | 5% | 15
+East | 220 | 100 | 4% | 30
+West | 290 | 260 | 5% | 30",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹70.00 Cr,₹68.50 Cr,₹70.25 Cr,₹70.50 Cr,₹73.00 Cr,A,"Avg Deposits = 1070/4 = 267.50, Avg Loans = 790/4 = 197.50. Difference = ₹70.00 Cr."
+64,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 13] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 310 | 280 | 3% | 35
+South | 250 | 150 | 5% | 15
+East | 220 | 100 | 4% | 30
+West | 290 | 260 | 5% | 30",What percentage of total Revenue is contributed by the highest-revenue branch (North)?,31.8%,32.8%,30.8%,32.0%,30.3%,A,Total Revenue = ₹110 Cr. North share = (35/110)×100 = 31.8%.
+65,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 13] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 310 | 280 | 3% | 35
+South | 250 | 150 | 5% | 15
+East | 220 | 100 | 4% | 30
+West | 290 | 260 | 5% | 30",Find the simplified ratio of combined Deposits of North & South to combined Loans of East & West.,16:8,14:10,14:9,15:9,9:14,C,(310+250) : (100+260) = 560:360. Dividing by GCD (40) gives 14:9.
+66,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 14] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 340 | 140 | 3% | 35
+Beta | 300 | 300 | 6% | 50
+Gamma | 290 | 310 | 6% | 20
+Delta | 310 | 190 | 6% | 50","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",75.3%,75.8%,76.0%,76.8%,77.8%,B,"Total Loans = ₹940 Cr, Total Deposits = ₹1240 Cr. Ratio = (940/1240)×100 = 75.8%."
+67,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 14] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 340 | 140 | 3% | 35
+Beta | 300 | 300 | 6% | 50
+Gamma | 290 | 310 | 6% | 20
+Delta | 310 | 190 | 6% | 50",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹52.70 Cr,₹53.70 Cr,₹51.70 Cr,₹54.20 Cr,₹52.20 Cr,E,NPA = Loans × NPA%: 4.20 + 18.00 + 18.60 + 11.40 = ₹52.20 Cr.
+68,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 14] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 340 | 140 | 3% | 35
+Beta | 300 | 300 | 6% | 50
+Gamma | 290 | 310 | 6% | 20
+Delta | 310 | 190 | 6% | 50",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹75.00 Cr,₹73.50 Cr,₹75.25 Cr,₹76.50 Cr,₹76.00 Cr,A,"Avg Deposits = 1240/4 = 310.00, Avg Loans = 940/4 = 235.00. Difference = ₹75.00 Cr."
+69,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 14] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 340 | 140 | 3% | 35
+Beta | 300 | 300 | 6% | 50
+Gamma | 290 | 310 | 6% | 20
+Delta | 310 | 190 | 6% | 50",What percentage of total Revenue is contributed by the highest-revenue branch (Beta)?,32.3%,32.0%,30.3%,33.8%,32.5%,A,Total Revenue = ₹155 Cr. Beta share = (50/155)×100 = 32.3%.
+70,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 14] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 340 | 140 | 3% | 35
+Beta | 300 | 300 | 6% | 50
+Gamma | 290 | 310 | 6% | 20
+Delta | 310 | 190 | 6% | 50",Find the simplified ratio of combined Deposits of Alpha & Beta to combined Loans of Gamma & Delta.,32:25,33:25,25:32,31:27,34:24,A,(340+300) : (310+190) = 640:500. Dividing by GCD (20) gives 32:25.
+71,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 15] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 340 | 290 | 3% | 20
+Unit B | 280 | 290 | 3% | 45
+Unit C | 400 | 170 | 4% | 20
+Unit D | 130 | 150 | 2% | 40","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",77.8%,78.3%,75.3%,76.3%,77.3%,B,"Total Loans = ₹900 Cr, Total Deposits = ₹1150 Cr. Ratio = (900/1150)×100 = 78.3%."
+72,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 15] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 340 | 290 | 3% | 20
+Unit B | 280 | 290 | 3% | 45
+Unit C | 400 | 170 | 4% | 20
+Unit D | 130 | 150 | 2% | 40",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹30.20 Cr,₹25.70 Cr,₹28.70 Cr,₹26.20 Cr,₹27.20 Cr,E,NPA = Loans × NPA%: 8.70 + 8.70 + 6.80 + 3.00 = ₹27.20 Cr.
+73,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 15] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 340 | 290 | 3% | 20
+Unit B | 280 | 290 | 3% | 45
+Unit C | 400 | 170 | 4% | 20
+Unit D | 130 | 150 | 2% | 40",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹64.00 Cr,₹64.50 Cr,₹62.50 Cr,₹63.50 Cr,₹61.00 Cr,C,"Avg Deposits = 1150/4 = 287.50, Avg Loans = 900/4 = 225.00. Difference = ₹62.50 Cr."
+74,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 15] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 340 | 290 | 3% | 20
+Unit B | 280 | 290 | 3% | 45
+Unit C | 400 | 170 | 4% | 20
+Unit D | 130 | 150 | 2% | 40",What percentage of total Revenue is contributed by the highest-revenue branch (Unit B)?,35.5%,37.5%,36.0%,33.0%,38.0%,C,Total Revenue = ₹125 Cr. Unit B share = (45/125)×100 = 36.0%.
+75,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 15] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 340 | 290 | 3% | 20
+Unit B | 280 | 290 | 3% | 45
+Unit C | 400 | 170 | 4% | 20
+Unit D | 130 | 150 | 2% | 40",Find the simplified ratio of combined Deposits of Unit A & Unit B to combined Loans of Unit C & Unit D.,33:15,31:17,31:16,16:31,30:18,C,(340+280) : (170+150) = 620:320. Dividing by GCD (20) gives 31:16.
+76,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 16] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 130 | 80 | 2% | 45
+Mumbai | 320 | 140 | 2% | 50
+Pune | 200 | 300 | 3% | 40
+Kochi | 210 | 180 | 6% | 15","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",81.4%,82.4%,84.4%,83.4%,79.9%,A,"Total Loans = ₹700 Cr, Total Deposits = ₹860 Cr. Ratio = (700/860)×100 = 81.4%."
+77,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 16] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 130 | 80 | 2% | 45
+Mumbai | 320 | 140 | 2% | 50
+Pune | 200 | 300 | 3% | 40
+Kochi | 210 | 180 | 6% | 15",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹27.20 Cr,₹25.70 Cr,₹24.20 Cr,₹21.20 Cr,₹26.20 Cr,C,NPA = Loans × NPA%: 1.60 + 2.80 + 9.00 + 10.80 = ₹24.20 Cr.
+78,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 16] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 130 | 80 | 2% | 45
+Mumbai | 320 | 140 | 2% | 50
+Pune | 200 | 300 | 3% | 40
+Kochi | 210 | 180 | 6% | 15",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹37.00 Cr,₹39.50 Cr,₹40.00 Cr,₹38.50 Cr,₹38.00 Cr,C,"Avg Deposits = 860/4 = 215.00, Avg Loans = 700/4 = 175.00. Difference = ₹40.00 Cr."
+79,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 16] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 130 | 80 | 2% | 45
+Mumbai | 320 | 140 | 2% | 50
+Pune | 200 | 300 | 3% | 40
+Kochi | 210 | 180 | 6% | 15",What percentage of total Revenue is contributed by the highest-revenue branch (Mumbai)?,34.8%,32.8%,31.8%,33.3%,33.5%,D,Total Revenue = ₹150 Cr. Mumbai share = (50/150)×100 = 33.3%.
+80,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 16] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 130 | 80 | 2% | 45
+Mumbai | 320 | 140 | 2% | 50
+Pune | 200 | 300 | 3% | 40
+Kochi | 210 | 180 | 6% | 15",Find the simplified ratio of combined Deposits of Delhi & Mumbai to combined Loans of Pune & Kochi.,15:16,17:15,16:15,15:17,14:18,A,(130+320) : (300+180) = 450:480. Dividing by GCD (30) gives 15:16.
+81,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 17] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 380 | 110 | 2% | 40
+South | 280 | 300 | 5% | 50
+East | 290 | 110 | 4% | 35
+West | 370 | 150 | 2% | 35","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",49.8%,51.8%,50.8%,47.8%,52.8%,C,"Total Loans = ₹670 Cr, Total Deposits = ₹1320 Cr. Ratio = (670/1320)×100 = 50.8%."
+82,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 17] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 380 | 110 | 2% | 40
+South | 280 | 300 | 5% | 50
+East | 290 | 110 | 4% | 35
+West | 370 | 150 | 2% | 35",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹22.60 Cr,₹24.85 Cr,₹25.10 Cr,₹26.60 Cr,₹24.60 Cr,E,NPA = Loans × NPA%: 2.20 + 15.00 + 4.40 + 3.00 = ₹24.60 Cr.
+83,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 17] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 380 | 110 | 2% | 40
+South | 280 | 300 | 5% | 50
+East | 290 | 110 | 4% | 35
+West | 370 | 150 | 2% | 35",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹161.50 Cr,₹163.50 Cr,₹164.00 Cr,₹161.00 Cr,₹162.50 Cr,E,"Avg Deposits = 1320/4 = 330.00, Avg Loans = 670/4 = 167.50. Difference = ₹162.50 Cr."
+84,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 17] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 380 | 110 | 2% | 40
+South | 280 | 300 | 5% | 50
+East | 290 | 110 | 4% | 35
+West | 370 | 150 | 2% | 35",What percentage of total Revenue is contributed by the highest-revenue branch (South)?,33.2%,31.2%,30.9%,29.7%,31.7%,B,Total Revenue = ₹160 Cr. South share = (50/160)×100 = 31.2%.
+85,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 17] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 380 | 110 | 2% | 40
+South | 280 | 300 | 5% | 50
+East | 290 | 110 | 4% | 35
+West | 370 | 150 | 2% | 35",Find the simplified ratio of combined Deposits of North & South to combined Loans of East & West.,32:15,34:13,33:13,35:12,13:33,C,(380+280) : (110+150) = 660:260. Dividing by GCD (20) gives 33:13.
+86,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 18] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 170 | 5% | 35
+Beta | 240 | 290 | 2% | 60
+Gamma | 270 | 210 | 6% | 15
+Delta | 120 | 140 | 2% | 35","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",78.4%,77.4%,79.4%,77.9%,80.4%,C,"Total Loans = ₹810 Cr, Total Deposits = ₹1020 Cr. Ratio = (810/1020)×100 = 79.4%."
+87,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 18] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 170 | 5% | 35
+Beta | 240 | 290 | 2% | 60
+Gamma | 270 | 210 | 6% | 15
+Delta | 120 | 140 | 2% | 35",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹30.20 Cr,₹32.70 Cr,₹28.20 Cr,₹29.20 Cr,₹29.70 Cr,E,NPA = Loans × NPA%: 8.50 + 5.80 + 12.60 + 2.80 = ₹29.70 Cr.
+88,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 18] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 170 | 5% | 35
+Beta | 240 | 290 | 2% | 60
+Gamma | 270 | 210 | 6% | 15
+Delta | 120 | 140 | 2% | 35",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹52.50 Cr,₹50.50 Cr,₹51.50 Cr,₹52.25 Cr,₹52.00 Cr,A,"Avg Deposits = 1020/4 = 255.00, Avg Loans = 810/4 = 202.50. Difference = ₹52.50 Cr."
+89,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 18] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 170 | 5% | 35
+Beta | 240 | 290 | 2% | 60
+Gamma | 270 | 210 | 6% | 15
+Delta | 120 | 140 | 2% | 35",What percentage of total Revenue is contributed by the highest-revenue branch (Beta)?,41.1%,40.4%,41.4%,38.4%,44.4%,C,Total Revenue = ₹145 Cr. Beta share = (60/145)×100 = 41.4%.
+90,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 18] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 390 | 170 | 5% | 35
+Beta | 240 | 290 | 2% | 60
+Gamma | 270 | 210 | 6% | 15
+Delta | 120 | 140 | 2% | 35",Find the simplified ratio of combined Deposits of Alpha & Beta to combined Loans of Gamma & Delta.,10:5,8:7,5:9,9:5,11:4,D,(390+240) : (210+140) = 630:350. Dividing by GCD (70) gives 9:5.
+91,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 19] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 210 | 310 | 5% | 55
+Unit B | 160 | 260 | 3% | 35
+Unit C | 160 | 270 | 6% | 20
+Unit D | 370 | 120 | 6% | 30","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",108.2%,104.7%,106.7%,106.2%,108.7%,C,"Total Loans = ₹960 Cr, Total Deposits = ₹900 Cr. Ratio = (960/900)×100 = 106.7%."
+92,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 19] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 210 | 310 | 5% | 55
+Unit B | 160 | 260 | 3% | 35
+Unit C | 160 | 270 | 6% | 20
+Unit D | 370 | 120 | 6% | 30",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹48.70 Cr,₹46.95 Cr,₹46.70 Cr,₹48.20 Cr,₹46.45 Cr,C,NPA = Loans × NPA%: 15.50 + 7.80 + 16.20 + 7.20 = ₹46.70 Cr.
+93,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 19] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 210 | 310 | 5% | 55
+Unit B | 160 | 260 | 3% | 35
+Unit C | 160 | 270 | 6% | 20
+Unit D | 370 | 120 | 6% | 30",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹-17.00 Cr,₹-14.75 Cr,₹-15.50 Cr,₹-15.00 Cr,₹-18.00 Cr,D,"Avg Deposits = 900/4 = 225.00, Avg Loans = 960/4 = 240.00. Difference = ₹-15.00 Cr."
+94,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 19] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 210 | 310 | 5% | 55
+Unit B | 160 | 260 | 3% | 35
+Unit C | 160 | 270 | 6% | 20
+Unit D | 370 | 120 | 6% | 30",What percentage of total Revenue is contributed by the highest-revenue branch (Unit A)?,39.3%,42.3%,39.0%,37.3%,37.8%,A,Total Revenue = ₹140 Cr. Unit A share = (55/140)×100 = 39.3%.
+95,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 19] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 210 | 310 | 5% | 55
+Unit B | 160 | 260 | 3% | 35
+Unit C | 160 | 270 | 6% | 20
+Unit D | 370 | 120 | 6% | 30",Find the simplified ratio of combined Deposits of Unit A & Unit B to combined Loans of Unit C & Unit D.,37:39,37:40,39:38,39:37,36:41,A,(210+160) : (270+120) = 370:390. Dividing by GCD (10) gives 37:39.
+96,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 20] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 270 | 310 | 5% | 20
+Mumbai | 160 | 150 | 6% | 60
+Pune | 260 | 80 | 4% | 15
+Kochi | 130 | 300 | 4% | 60","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",99.4%,100.4%,101.4%,103.9%,102.4%,E,"Total Loans = ₹840 Cr, Total Deposits = ₹820 Cr. Ratio = (840/820)×100 = 102.4%."
+97,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 20] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 270 | 310 | 5% | 20
+Mumbai | 160 | 150 | 6% | 60
+Pune | 260 | 80 | 4% | 15
+Kochi | 130 | 300 | 4% | 60",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹41.70 Cr,₹39.70 Cr,₹40.20 Cr,₹40.70 Cr,₹36.70 Cr,B,NPA = Loans × NPA%: 15.50 + 9.00 + 3.20 + 12.00 = ₹39.70 Cr.
+98,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 20] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 270 | 310 | 5% | 20
+Mumbai | 160 | 150 | 6% | 60
+Pune | 260 | 80 | 4% | 15
+Kochi | 130 | 300 | 4% | 60",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹-3.00 Cr,₹-6.00 Cr,₹-4.00 Cr,₹-7.00 Cr,₹-5.00 Cr,E,"Avg Deposits = 820/4 = 205.00, Avg Loans = 840/4 = 210.00. Difference = ₹-5.00 Cr."
+99,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 20] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 270 | 310 | 5% | 20
+Mumbai | 160 | 150 | 6% | 60
+Pune | 260 | 80 | 4% | 15
+Kochi | 130 | 300 | 4% | 60",What percentage of total Revenue is contributed by the highest-revenue branch (Mumbai)?,38.7%,37.7%,40.7%,36.7%,35.7%,A,Total Revenue = ₹155 Cr. Mumbai share = (60/155)×100 = 38.7%.
+100,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 20] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 270 | 310 | 5% | 20
+Mumbai | 160 | 150 | 6% | 60
+Pune | 260 | 80 | 4% | 15
+Kochi | 130 | 300 | 4% | 60",Find the simplified ratio of combined Deposits of Delhi & Mumbai to combined Loans of Pune & Kochi.,45:37,42:40,43:38,43:39,44:38,C,(270+160) : (80+300) = 430:380. Dividing by GCD (10) gives 43:38.
+101,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 21] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 170 | 250 | 4% | 20
+South | 200 | 290 | 6% | 55
+East | 190 | 100 | 5% | 15
+West | 320 | 210 | 4% | 20","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",93.6%,96.6%,98.1%,97.1%,95.1%,B,"Total Loans = ₹850 Cr, Total Deposits = ₹880 Cr. Ratio = (850/880)×100 = 96.6%."
+102,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 21] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 170 | 250 | 4% | 20
+South | 200 | 290 | 6% | 55
+East | 190 | 100 | 5% | 15
+West | 320 | 210 | 4% | 20",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹40.80 Cr,₹40.30 Cr,₹38.80 Cr,₹41.05 Cr,₹40.55 Cr,A,NPA = Loans × NPA%: 10.00 + 17.40 + 5.00 + 8.40 = ₹40.80 Cr.
+103,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 21] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 170 | 250 | 4% | 20
+South | 200 | 290 | 6% | 55
+East | 190 | 100 | 5% | 15
+West | 320 | 210 | 4% | 20",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹6.50 Cr,₹9.50 Cr,₹4.50 Cr,₹7.25 Cr,₹7.50 Cr,E,"Avg Deposits = 880/4 = 220.00, Avg Loans = 850/4 = 212.50. Difference = ₹7.50 Cr."
+104,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 21] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 170 | 250 | 4% | 20
+South | 200 | 290 | 6% | 55
+East | 190 | 100 | 5% | 15
+West | 320 | 210 | 4% | 20",What percentage of total Revenue is contributed by the highest-revenue branch (South)?,48.5%,48.0%,53.0%,52.0%,50.0%,E,Total Revenue = ₹110 Cr. South share = (55/110)×100 = 50.0%.
+105,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 21] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+North | 170 | 250 | 4% | 20
+South | 200 | 290 | 6% | 55
+East | 190 | 100 | 5% | 15
+West | 320 | 210 | 4% | 20",Find the simplified ratio of combined Deposits of North & South to combined Loans of East & West.,36:33,37:31,31:37,38:31,39:30,B,(170+200) : (100+210) = 370:310. Dividing by GCD (10) gives 37:31.
+106,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 22] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 210 | 90 | 6% | 40
+Beta | 380 | 90 | 6% | 15
+Gamma | 380 | 150 | 6% | 25
+Delta | 410 | 270 | 2% | 50","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",40.5%,45.0%,42.0%,43.5%,43.2%,D,"Total Loans = ₹600 Cr, Total Deposits = ₹1380 Cr. Ratio = (600/1380)×100 = 43.5%."
+107,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 22] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 210 | 90 | 6% | 40
+Beta | 380 | 90 | 6% | 15
+Gamma | 380 | 150 | 6% | 25
+Delta | 410 | 270 | 2% | 50",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹23.70 Cr,₹27.20 Cr,₹25.20 Cr,₹26.70 Cr,₹23.20 Cr,C,NPA = Loans × NPA%: 5.40 + 5.40 + 9.00 + 5.40 = ₹25.20 Cr.
+108,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 22] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 210 | 90 | 6% | 40
+Beta | 380 | 90 | 6% | 15
+Gamma | 380 | 150 | 6% | 25
+Delta | 410 | 270 | 2% | 50",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹196.00 Cr,₹195.00 Cr,₹198.00 Cr,₹192.00 Cr,₹195.25 Cr,B,"Avg Deposits = 1380/4 = 345.00, Avg Loans = 600/4 = 150.00. Difference = ₹195.00 Cr."
+109,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 22] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 210 | 90 | 6% | 40
+Beta | 380 | 90 | 6% | 15
+Gamma | 380 | 150 | 6% | 25
+Delta | 410 | 270 | 2% | 50",What percentage of total Revenue is contributed by the highest-revenue branch (Delta)?,37.5%,40.0%,38.5%,39.5%,35.5%,C,Total Revenue = ₹130 Cr. Delta share = (50/130)×100 = 38.5%.
+110,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 22] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Alpha | 210 | 90 | 6% | 40
+Beta | 380 | 90 | 6% | 15
+Gamma | 380 | 150 | 6% | 25
+Delta | 410 | 270 | 2% | 50",Find the simplified ratio of combined Deposits of Alpha & Beta to combined Loans of Gamma & Delta.,61:41,59:42,58:44,60:42,59:43,B,(210+380) : (150+270) = 590:420. Dividing by GCD (10) gives 59:42.
+111,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 23] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 130 | 270 | 5% | 25
+Unit B | 120 | 150 | 2% | 60
+Unit C | 370 | 300 | 4% | 60
+Unit D | 300 | 280 | 4% | 20","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",110.7%,108.7%,105.7%,107.7%,109.2%,B,"Total Loans = ₹1000 Cr, Total Deposits = ₹920 Cr. Ratio = (1000/920)×100 = 108.7%."
+112,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 23] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 130 | 270 | 5% | 25
+Unit B | 120 | 150 | 2% | 60
+Unit C | 370 | 300 | 4% | 60
+Unit D | 300 | 280 | 4% | 20",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹40.20 Cr,₹38.20 Cr,₹42.70 Cr,₹40.70 Cr,₹39.70 Cr,E,NPA = Loans × NPA%: 13.50 + 3.00 + 12.00 + 11.20 = ₹39.70 Cr.
+113,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 23] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 130 | 270 | 5% | 25
+Unit B | 120 | 150 | 2% | 60
+Unit C | 370 | 300 | 4% | 60
+Unit D | 300 | 280 | 4% | 20",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹-18.50 Cr,₹-20.00 Cr,₹-21.00 Cr,₹-23.00 Cr,₹-21.50 Cr,B,"Avg Deposits = 920/4 = 230.00, Avg Loans = 1000/4 = 250.00. Difference = ₹-20.00 Cr."
+114,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 23] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 130 | 270 | 5% | 25
+Unit B | 120 | 150 | 2% | 60
+Unit C | 370 | 300 | 4% | 60
+Unit D | 300 | 280 | 4% | 20",What percentage of total Revenue is contributed by the highest-revenue branch (Unit B)?,33.4%,36.4%,37.9%,37.4%,34.9%,B,Total Revenue = ₹165 Cr. Unit B share = (60/165)×100 = 36.4%.
+115,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 23] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Unit A | 130 | 270 | 5% | 25
+Unit B | 120 | 150 | 2% | 60
+Unit C | 370 | 300 | 4% | 60
+Unit D | 300 | 280 | 4% | 20",Find the simplified ratio of combined Deposits of Unit A & Unit B to combined Loans of Unit C & Unit D.,24:60,26:58,25:58,25:59,27:57,C,(130+120) : (300+280) = 250:580. Dividing by GCD (10) gives 25:58.
+116,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 24] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 260 | 230 | 4% | 40
+Mumbai | 320 | 210 | 2% | 55
+Pune | 160 | 280 | 2% | 60
+Kochi | 410 | 90 | 5% | 50","What is the overall Credit-Deposit ratio (Total Loans ÷ Total Deposits × 100), rounded to 1 decimal place?",69.9%,70.2%,70.4%,70.7%,69.4%,C,"Total Loans = ₹810 Cr, Total Deposits = ₹1150 Cr. Ratio = (810/1150)×100 = 70.4%."
+117,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 24] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 260 | 230 | 4% | 40
+Mumbai | 320 | 210 | 2% | 55
+Pune | 160 | 280 | 2% | 60
+Kochi | 410 | 90 | 5% | 50",What is the total Non-Performing Assets (NPA) amount (in ₹ Cr) across all four branches combined?,₹24.50 Cr,₹23.50 Cr,₹21.50 Cr,₹24.00 Cr,₹25.50 Cr,B,NPA = Loans × NPA%: 9.20 + 4.20 + 5.60 + 4.50 = ₹23.50 Cr.
+118,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 24] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 260 | 230 | 4% | 40
+Mumbai | 320 | 210 | 2% | 55
+Pune | 160 | 280 | 2% | 60
+Kochi | 410 | 90 | 5% | 50",What is the difference between the average Deposits and average Loans per branch (in ₹ Cr)?,₹84.00 Cr,₹85.00 Cr,₹86.00 Cr,₹84.50 Cr,₹85.50 Cr,B,"Avg Deposits = 1150/4 = 287.50, Avg Loans = 810/4 = 202.50. Difference = ₹85.00 Cr."
+119,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 24] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 260 | 230 | 4% | 40
+Mumbai | 320 | 210 | 2% | 55
+Pune | 160 | 280 | 2% | 60
+Kochi | 410 | 90 | 5% | 50",What percentage of total Revenue is contributed by the highest-revenue branch (Pune)?,30.3%,29.6%,26.3%,30.8%,29.3%,E,Total Revenue = ₹205 Cr. Pune share = (60/205)×100 = 29.3%.
+120,wr-quant-data-interpretation,Data Interpretation (Banking Tables),Hard,"[DI Set 24] Study the banking table below:
+Branch | Deposits (₹Cr) | Loans (₹Cr) | NPA (%) | Revenue (₹Cr)
+Delhi | 260 | 230 | 4% | 40
+Mumbai | 320 | 210 | 2% | 55
+Pune | 160 | 280 | 2% | 60
+Kochi | 410 | 90 | 5% | 50",Find the simplified ratio of combined Deposits of Delhi & Mumbai to combined Loans of Pune & Kochi.,58:37,57:39,58:38,59:37,37:58,A,(260+320) : (280+90) = 580:370. Dividing by GCD (10) gives 58:37.

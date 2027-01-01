@@ -1,0 +1,990 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Brushes is Pencils.
+• Only a few Pencils are Markers.
+• No Brushes is Markers.
+
+Conclusions:
+I. All Markers are Pencils.
+II. Some Markers are not Pencils.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+2,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Claims are not Policies.
+• Only a few Policies are Annuities.
+• Only a few Annuities are Claims.
+
+Conclusions:
+I. Some Annuities not being Claims is a possibility.
+II. No Claims being Annuities is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+3,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Indices are Stocks.
+• Some Stocks are Warrants.
+• Some Warrants are not Shares.
+
+Conclusions:
+I. All Shares being Stocks is a possibility.
+II. Some Indices being Shares is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds.
+4,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Managers are not Tellers.
+• Only a few Tellers are Analysts.
+• Only a few Analysts are Managers.
+
+Conclusions:
+I. Some Managers are not Analysts.
+II. All Managers being Tellers is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+5,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Markers are Pencils.
+• All Pencils are Brushes.
+• No Brushes is Pens.
+• Only a few Markers are Brushes.
+
+Conclusions:
+I. No Pens is Markers.
+II. Some Markers are Pens.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+6,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Graphs are Logs.
+• Some Logs are not Charts.
+• No Charts is Tables.
+• Some Logs are Tables.
+
+Conclusions:
+I. All Graphs are Charts.
+II. Some Tables being Graphs is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+7,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Pencils are not Brushes.
+• No Brushes is Markers.
+• Only a few Pencils are Markers.
+
+Conclusions:
+I. Some Pencils are Brushes.
+II. No Pencils is Brushes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+8,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Gateways are Servers.
+• Some Servers are Nodes.
+• Some Nodes are Gateways.
+
+Conclusions:
+I. All Nodes are Servers.
+II. All Gateways being Nodes is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds.
+9,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Managers are Tellers.
+• Only a few Tellers are Clerks.
+• Some Clerks are Analysts.
+
+Conclusions:
+I. Some Managers not being Clerks is a possibility.
+II. No Tellers being Analysts is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+10,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Branches are Safes.
+• Some Safes are not Banks.
+• Only a few Banks are Vaults.
+• Only a few Branches are Vaults.
+
+Conclusions:
+I. Some Branches are not Banks.
+II. All Banks are Branches.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+11,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Jade are Opal.
+• Only a few Opal are Quartz.
+• Only Quartz are Topaz.
+
+Conclusions:
+I. All Jade are Quartz.
+II. Some Topaz are Opal.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+12,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Funds are Audits.
+• Some Audits are not Ledgers.
+• All Ledgers are Bonds.
+
+Conclusions:
+I. No Ledgers is Funds.
+II. Some Funds are Ledgers.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+13,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Quartz is Topaz.
+• Some Topaz are not Opal.
+• All Opal are Jade.
+
+Conclusions:
+I. Some Jade are Topaz.
+II. No Jade is Topaz.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair."
+14,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Premiums are Annuities.
+• Only a few Annuities are Claims.
+• Some Claims are Policies.
+
+Conclusions:
+I. Some Policies are not Annuities.
+II. Some Claims are not Premiums.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+15,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Dates are Plums.
+• Only a few Plums are Figs.
+• Some Figs are Pears.
+
+Conclusions:
+I. No Figs is Dates.
+II. Some Pears are Plums.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+16,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Mirrors are Lenses.
+• No Lenses is Prisms.
+• Some Prisms are not Frames.
+• Some Mirrors are not Frames.
+
+Conclusions:
+I. Some Mirrors being Prisms is a possibility.
+II. No Frames is Lenses.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+17,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Stocks are Indices.
+• Only a few Indices are Shares.
+• Only Shares are Warrants.
+• Some Warrants are not Stocks.
+
+Conclusions:
+I. Some Stocks being Shares is a possibility.
+II. Some Indices not being Warrants is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+18,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Banks are Vaults.
+• Some Vaults are Safes.
+• Some Safes are not Branches.
+
+Conclusions:
+I. No Banks is Safes.
+II. No Safes being Banks is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds.
+19,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Notes is Tokens.
+• Only a few Tokens are Cheques.
+• No Cheques is Coins.
+• Only a few Tokens are Coins.
+
+Conclusions:
+I. Some Cheques are Notes.
+II. No Cheques is Notes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+20,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Steel are Copper.
+• Only a few Copper are Brass.
+• No Brass is Bronze.
+
+Conclusions:
+I. Some Brass not being Steel is a possibility.
+II. No Steel being Brass is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+21,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Copper are Bronze.
+• No Bronze is Brass.
+• Some Brass are Steel.
+
+Conclusions:
+I. Some Steel not being Bronze is a possibility.
+II. All Brass being Copper is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+22,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Plums are Dates.
+• Only a few Dates are Pears.
+• Some Pears are not Figs.
+
+Conclusions:
+I. Some Figs being Plums is a possibility.
+II. Some Plums not being Pears is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+23,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Quartz is Jade.
+• Only a few Jade are Topaz.
+• Only a few Quartz are Topaz.
+
+Conclusions:
+I. No Quartz is Jade.
+II. Some Quartz are not Topaz.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+24,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Pens are Brushes.
+• All Brushes are Markers.
+• Only a few Markers are Pencils.
+• Only a few Pencils are Brushes.
+
+Conclusions:
+I. Some Pens not being Pencils is a possibility.
+II. Some Pens are Markers.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+25,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Branches are not Safes.
+• All Safes are Vaults.
+• Only a few Branches are Vaults.
+
+Conclusions:
+I. All Safes are Branches.
+II. Some Safes are not Branches.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+26,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Notes are Coins.
+• No Coins is Cheques.
+• Only a few Cheques are Tokens.
+• All Coins are Tokens.
+
+Conclusions:
+I. No Notes is Tokens.
+II. No Cheques is Notes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+27,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Frames are Mirrors.
+• All Mirrors are Lenses.
+• Only a few Lenses are Frames.
+
+Conclusions:
+I. All Lenses being Mirrors is a possibility.
+II. Some Lenses are not Frames.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+28,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Topaz are Jade.
+• Some Jade are Opal.
+• No Topaz is Opal.
+
+Conclusions:
+I. All Jade being Topaz is a possibility.
+II. Some Jade are Opal.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (possibility): Contradicted by the statements — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+29,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Diodes are Cables.
+• Only a few Cables are Coils.
+• All Coils are Diodes.
+
+Conclusions:
+I. No Coils is Cables.
+II. All Cables being Coils is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+30,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Servers are Routers.
+• Some Routers are Gateways.
+• All Gateways are Nodes.
+• Only a few Servers are Nodes.
+
+Conclusions:
+I. Some Nodes are not Routers.
+II. No Gateways is Servers.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+31,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Dates are Pears.
+• Only a few Pears are Figs.
+• Some Figs are not Plums.
+• Some Dates are not Plums.
+
+Conclusions:
+I. Some Pears are Plums.
+II. No Pears is Plums.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+32,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Pines is Oaks.
+• Only Oaks are Cedars.
+• Some Cedars are not Maples.
+
+Conclusions:
+I. No Oaks is Maples.
+II. Some Cedars being Pines is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+33,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Tokens are Notes.
+• Some Notes are Cheques.
+• Some Tokens are Cheques.
+
+Conclusions:
+I. No Cheques is Tokens.
+II. No Cheques is Notes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+34,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Vaults are Branches.
+• Only a few Branches are Banks.
+• Only a few Banks are Safes.
+
+Conclusions:
+I. Some Safes being Vaults is a possibility.
+II. No Vaults is Safes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+35,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Bonds are Funds.
+• Only a few Funds are Ledgers.
+• Some Ledgers are not Audits.
+
+Conclusions:
+I. All Ledgers being Bonds is a possibility.
+II. All Audits being Funds is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+36,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Routers is Gateways.
+• All Gateways are Servers.
+• All Servers are Nodes.
+
+Conclusions:
+I. Some Nodes being Gateways is a possibility.
+II. All Gateways being Nodes is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds.
+37,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Cables are Coils.
+• Some Coils are not Diodes.
+• Only a few Diodes are Relays.
+
+Conclusions:
+I. All Cables are Diodes.
+II. Some Cables are not Diodes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+38,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Graphs are Tables.
+• No Tables is Logs.
+• Some Logs are not Charts.
+
+Conclusions:
+I. Some Tables are not Charts.
+II. All Graphs are Charts.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+39,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Drafts are Loans.
+• Some Loans are not Credits.
+• Some Drafts are Credits.
+
+Conclusions:
+I. All Credits are Loans.
+II. All Credits being Drafts is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+40,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Debits are Credits.
+• Only a few Credits are Loans.
+• Only a few Debits are Loans.
+
+Conclusions:
+I. Some Debits are Loans.
+II. Some Credits are not Loans.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+41,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Warrants are not Stocks.
+• All Stocks are Shares.
+• Some Warrants are Shares.
+
+Conclusions:
+I. Some Stocks are not Warrants.
+II. No Stocks being Shares is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Contradicted by the statements — does not necessarily hold.
+42,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Opal are Jade.
+• Only a few Jade are Quartz.
+• Some Quartz are not Topaz.
+
+Conclusions:
+I. No Opal is Topaz.
+II. No Jade is Topaz.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+43,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Graphs are Logs.
+• No Logs is Tables.
+• Only a few Graphs are Tables.
+
+Conclusions:
+I. All Logs are Graphs.
+II. Some Logs are not Graphs.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+44,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Analysts are not Managers.
+• Some Managers are Clerks.
+• Only Clerks are Analysts.
+
+Conclusions:
+I. Some Clerks being Managers is a possibility.
+II. Some Managers not being Analysts is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+45,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Audits is Funds.
+• Some Funds are Bonds.
+• Some Audits are Bonds.
+
+Conclusions:
+I. All Audits are Bonds.
+II. Some Audits are not Funds.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): True in every valid Venn diagram — holds.
+46,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Bronze are Brass.
+• Only a few Brass are Copper.
+• Some Copper are not Bronze.
+
+Conclusions:
+I. All Brass are Copper.
+II. Some Brass are not Bronze.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+47,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Cheques are Coins.
+• All Coins are Notes.
+• Only a few Cheques are Notes.
+
+Conclusions:
+I. Some Cheques not being Coins is a possibility.
+II. No Notes is Coins.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+48,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Tellers are not Clerks.
+• Some Clerks are not Managers.
+• All Managers are Analysts.
+• No Analysts is Tellers.
+
+Conclusions:
+I. Some Analysts not being Clerks is a possibility.
+II. Some Tellers not being Managers is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds.
+49,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Pines are Cedars.
+• Some Cedars are Oaks.
+• Some Oaks are not Maples.
+• Some Maples are not Cedars.
+
+Conclusions:
+I. All Oaks are Pines.
+II. Some Oaks are not Pines.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair."
+50,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Servers are Nodes.
+• Only a few Nodes are Gateways.
+• Some Servers are not Gateways.
+
+Conclusions:
+I. Some Nodes are Gateways.
+II. Some Servers are Nodes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+51,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Graphs is Logs.
+• No Logs is Charts.
+• Only a few Graphs are Charts.
+
+Conclusions:
+I. Some Logs are Graphs.
+II. No Graphs is Charts.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+52,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Pens are Brushes.
+• Some Brushes are Markers.
+• Only a few Markers are Pens.
+
+Conclusions:
+I. Some Markers not being Pens is a possibility.
+II. Some Pens are not Brushes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+53,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Maples are not Pines.
+• Some Pines are not Oaks.
+• Only Maples are Oaks.
+
+Conclusions:
+I. Some Maples are Oaks.
+II. All Oaks are Maples.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+54,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Prisms are Frames.
+• No Frames is Lenses.
+• Some Lenses are Mirrors.
+
+Conclusions:
+I. All Mirrors are Prisms.
+II. All Prisms are Mirrors.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+55,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Indices are Stocks.
+• Only a few Stocks are Warrants.
+• All Warrants are Shares.
+• All Indices are Shares.
+
+Conclusions:
+I. All Indices are Warrants.
+II. Some Indices are not Warrants.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+56,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Coils is Relays.
+• No Relays is Cables.
+• Only a few Cables are Diodes.
+
+Conclusions:
+I. Some Relays not being Diodes is a possibility.
+II. Some Coils not being Cables is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+57,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Tables are Graphs.
+• Some Graphs are Charts.
+• Some Charts are Tables.
+
+Conclusions:
+I. Some Graphs are not Charts.
+II. Some Tables are Graphs.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+58,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Policies are Claims.
+• All Claims are Premiums.
+• Only a few Premiums are Policies.
+
+Conclusions:
+I. All Premiums are Claims.
+II. Some Policies being Claims is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+59,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Pines is Cedars.
+• Some Cedars are Maples.
+• No Maples is Pines.
+
+Conclusions:
+I. No Maples is Pines.
+II. Some Pines are Cedars.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+60,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Funds are Audits.
+• Only Audits are Ledgers.
+• No Ledgers is Bonds.
+
+Conclusions:
+I. All Bonds are Audits.
+II. No Bonds is Funds.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+61,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Brass are not Bronze.
+• Only a few Bronze are Copper.
+• Only a few Copper are Steel.
+• Only a few Bronze are Steel.
+
+Conclusions:
+I. Some Copper are Brass.
+II. No Copper is Brass.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+62,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Routers are not Nodes.
+• Only a few Nodes are Servers.
+• Some Servers are not Gateways.
+• All Nodes are Gateways.
+
+Conclusions:
+I. Some Gateways are Routers.
+II. No Routers is Gateways.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+63,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Nodes are Routers.
+• Only a few Routers are Servers.
+• Only a few Servers are Gateways.
+• No Routers is Gateways.
+
+Conclusions:
+I. Some Nodes are Gateways.
+II. Some Nodes not being Servers is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+64,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Branches are Banks.
+• Some Banks are not Vaults.
+• No Branches is Vaults.
+
+Conclusions:
+I. Some Vaults not being Banks is a possibility.
+II. No Branches being Banks is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+65,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Premiums are Claims.
+• Some Claims are Annuities.
+• All Annuities are Policies.
+• Only a few Annuities are Premiums.
+
+Conclusions:
+I. Some Policies are not Premiums.
+II. Some Policies are not Claims.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+66,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Routers are Servers.
+• Only a few Servers are Nodes.
+• Some Nodes are not Gateways.
+
+Conclusions:
+I. No Nodes is Routers.
+II. All Gateways being Servers is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+67,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Banks are Branches.
+• No Branches is Safes.
+• All Safes are Vaults.
+• Only a few Branches are Vaults.
+
+Conclusions:
+I. Some Vaults are Banks.
+II. No Vaults is Banks.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+68,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Cheques are Tokens.
+• Some Tokens are Notes.
+• Some Notes are Coins.
+
+Conclusions:
+I. All Coins are Cheques.
+II. All Cheques are Coins.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+69,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Relays are Coils.
+• No Coils is Cables.
+• No Cables is Relays.
+
+Conclusions:
+I. No Coils being Cables is a possibility.
+II. Some Relays being Coils is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds.
+70,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Nodes are Servers.
+• Some Servers are Gateways.
+• No Gateways is Routers.
+• Some Routers are not Nodes.
+
+Conclusions:
+I. Some Nodes are Gateways.
+II. Some Gateways are Nodes.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+71,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Policies is Annuities.
+• Some Annuities are not Premiums.
+• Only Policies are Premiums.
+
+Conclusions:
+I. Some Premiums are not Policies.
+II. All Premiums being Annuities is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+72,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Maples are Oaks.
+• Some Oaks are not Pines.
+• Only a few Maples are Pines.
+
+Conclusions:
+I. No Oaks being Pines is a possibility.
+II. Some Maples not being Pines is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+73,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Jade are Quartz.
+• Some Quartz are Topaz.
+• Only a few Topaz are Opal.
+
+Conclusions:
+I. Some Jade are Topaz.
+II. No Jade is Topaz.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+74,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Audits are Ledgers.
+• Some Ledgers are Bonds.
+• Some Bonds are Audits.
+
+Conclusions:
+I. Some Bonds are not Audits.
+II. All Audits are Ledgers.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+75,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Topaz are Opal.
+• Only a few Opal are Jade.
+• Some Jade are not Quartz.
+
+Conclusions:
+I. Some Topaz being Jade is a possibility.
+II. Some Jade being Topaz is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+76,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Steel are Copper.
+• Only Copper are Brass.
+• No Brass is Steel.
+
+Conclusions:
+I. Some Copper being Steel is a possibility.
+II. Some Brass not being Steel is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+77,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Pines are Oaks.
+• No Oaks is Maples.
+• Only a few Maples are Pines.
+
+Conclusions:
+I. No Pines is Oaks.
+II. All Pines are Maples.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+78,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Pines are Cedars.
+• No Cedars is Maples.
+• All Maples are Oaks.
+• No Pines is Oaks.
+
+Conclusions:
+I. Some Maples being Pines is a possibility.
+II. Some Oaks are Cedars.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (possibility): Contradicted by the statements — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+79,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Analysts are Clerks.
+• Some Clerks are Managers.
+• Only a few Managers are Tellers.
+
+Conclusions:
+I. Some Clerks are Tellers.
+II. No Clerks is Tellers.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+80,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Clerks are Analysts.
+• Only a few Analysts are Tellers.
+• Only a few Clerks are Tellers.
+
+Conclusions:
+I. All Clerks being Tellers is a possibility.
+II. Some Tellers are Analysts.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (possibility): Contradicted by the statements — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+81,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Vaults are Branches.
+• Some Branches are not Safes.
+• No Safes is Vaults.
+
+Conclusions:
+I. Some Vaults are not Branches.
+II. All Safes being Branches is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+82,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Oaks are Maples.
+• Only a few Maples are Pines.
+• No Pines is Cedars.
+
+Conclusions:
+I. All Maples being Cedars is a possibility.
+II. No Oaks is Cedars.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (possibility): Contradicted by the statements — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+83,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Topaz are Opal.
+• Some Opal are Jade.
+• Only a few Jade are Quartz.
+• Some Topaz are Jade.
+
+Conclusions:
+I. Some Opal being Quartz is a possibility.
+II. Some Topaz being Quartz is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+84,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Dates are Figs.
+• Some Figs are not Pears.
+• All Pears are Dates.
+
+Conclusions:
+I. All Figs are Pears.
+II. Some Dates are Figs.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+85,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Tokens are Coins.
+• Some Coins are not Cheques.
+• All Cheques are Notes.
+• Some Cheques are Tokens.
+
+Conclusions:
+I. All Notes are Coins.
+II. Some Notes are not Coins.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+86,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Funds are not Audits.
+• All Audits are Ledgers.
+• Only Ledgers are Funds.
+
+Conclusions:
+I. Some Ledgers are not Audits.
+II. No Audits is Ledgers.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+87,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Stocks is Warrants.
+• No Warrants is Shares.
+• Only a few Shares are Indices.
+• All Shares are Stocks.
+
+Conclusions:
+I. Some Stocks are not Indices.
+II. Some Indices are Warrants.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+88,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Prisms are Mirrors.
+• No Mirrors is Frames.
+• Only a few Prisms are Frames.
+
+Conclusions:
+I. No Frames is Mirrors.
+II. All Frames are Prisms.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+89,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Tellers is Managers.
+• Only a few Managers are Analysts.
+• Some Tellers are not Analysts.
+
+Conclusions:
+I. Some Analysts are Managers.
+II. Some Analysts being Tellers is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+90,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Bronze are Steel.
+• Some Steel are Copper.
+• Some Copper are Bronze.
+
+Conclusions:
+I. No Copper being Steel is a possibility.
+II. Some Steel not being Copper is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (possibility): Contradicted by the statements — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds.
+91,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Figs are not Plums.
+• No Plums is Dates.
+• Only a few Dates are Figs.
+
+Conclusions:
+I. Some Figs are Plums.
+II. No Figs is Plums.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+92,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Cables are Relays.
+• Some Relays are Diodes.
+• No Cables is Diodes.
+
+Conclusions:
+I. Some Cables are Relays.
+II. All Diodes being Cables is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+93,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Topaz are not Jade.
+• No Jade is Opal.
+• Only Topaz are Opal.
+
+Conclusions:
+I. Some Topaz are not Jade.
+II. No Jade is Opal.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+94,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Logs is Graphs.
+• All Graphs are Tables.
+• Only a few Tables are Charts.
+• Some Charts are Logs.
+
+Conclusions:
+I. Some Charts are Graphs.
+II. Some Tables are not Logs.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+95,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Drafts are Debits.
+• Only a few Debits are Loans.
+• Only a few Loans are Drafts.
+
+Conclusions:
+I. All Drafts being Debits is a possibility.
+II. No Loans being Drafts is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (possibility): Contradicted by the statements — does not necessarily hold. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+96,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Loans are Drafts.
+• Some Drafts are not Credits.
+• No Loans is Credits.
+
+Conclusions:
+I. All Drafts are Credits.
+II. Some Credits being Loans is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+97,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Quartz is Jade.
+• No Jade is Opal.
+• Only a few Opal are Topaz.
+
+Conclusions:
+I. Some Jade are Topaz.
+II. No Jade is Topaz.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+98,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Nodes are Gateways.
+• Only a few Gateways are Servers.
+• All Servers are Nodes.
+
+Conclusions:
+I. All Servers are Gateways.
+II. Some Gateways not being Servers is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+99,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Quartz are not Topaz.
+• Some Topaz are Opal.
+• Only a few Opal are Quartz.
+
+Conclusions:
+I. Some Quartz are not Opal.
+II. Some Topaz are not Opal.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+100,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Diodes is Coils.
+• All Coils are Relays.
+• Some Diodes are not Relays.
+
+Conclusions:
+I. No Relays being Diodes is a possibility.
+II. No Relays is Coils.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+101,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Gateways is Nodes.
+• No Nodes is Servers.
+• Some Servers are not Routers.
+
+Conclusions:
+I. Some Gateways being Servers is a possibility.
+II. Some Servers are not Gateways.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+102,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Oaks are not Cedars.
+• Only Cedars are Maples.
+• No Maples is Pines.
+
+Conclusions:
+I. Some Oaks not being Pines is a possibility.
+II. Some Pines being Oaks is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+103,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Claims are Premiums.
+• Some Premiums are not Policies.
+• No Policies is Annuities.
+
+Conclusions:
+I. All Annuities are Claims.
+II. Some Annuities are not Claims.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+104,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Relays is Cables.
+• Some Cables are not Coils.
+• All Coils are Diodes.
+• Only a few Diodes are Cables.
+
+Conclusions:
+I. All Relays being Coils is a possibility.
+II. Some Diodes are Relays.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+105,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Tellers are Clerks.
+• Some Clerks are not Managers.
+• No Managers is Tellers.
+
+Conclusions:
+I. Some Clerks being Managers is a possibility.
+II. All Managers are Clerks.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+106,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Managers are Clerks.
+• Only a few Clerks are Tellers.
+• Only a few Managers are Tellers.
+
+Conclusions:
+I. No Tellers is Clerks.
+II. All Tellers being Managers is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+107,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Diodes are Cables.
+• Some Cables are not Relays.
+• All Relays are Diodes.
+
+Conclusions:
+I. All Cables being Relays is a possibility.
+II. No Relays is Cables.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (possibility): Contradicted by the statements — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+108,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Copper are not Steel.
+• Some Steel are not Brass.
+• Some Brass are not Bronze.
+• No Bronze is Steel.
+
+Conclusions:
+I. Some Copper not being Bronze is a possibility.
+II. Some Bronze not being Copper is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds.
+109,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• No Pines is Oaks.
+• No Oaks is Cedars.
+• Some Cedars are not Maples.
+• Only a few Maples are Pines.
+
+Conclusions:
+I. Some Pines are Cedars.
+II. No Pines is Cedars.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+110,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Premiums are Annuities.
+• Only Annuities are Claims.
+• Some Claims are not Policies.
+• All Policies are Annuities.
+
+Conclusions:
+I. Some Claims not being Premiums is a possibility.
+II. Some Premiums are not Claims.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+111,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Mirrors are Lenses.
+• Some Lenses are not Frames.
+• No Mirrors is Frames.
+
+Conclusions:
+I. All Mirrors being Lenses is a possibility.
+II. No Mirrors is Frames.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): True in every valid Venn diagram — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+112,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Tables are Logs.
+• Only Logs are Charts.
+• Some Charts are not Tables.
+
+Conclusions:
+I. Some Logs are not Charts.
+II. Some Tables not being Charts is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+113,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Premiums are not Policies.
+• All Policies are Annuities.
+• All Annuities are Claims.
+
+Conclusions:
+I. No Claims being Premiums is a possibility.
+II. Some Annuities are not Premiums.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold.
+114,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Diodes are Cables.
+• Only a few Cables are Relays.
+• Some Relays are not Diodes.
+
+Conclusions:
+I. All Diodes being Cables is a possibility.
+II. Some Relays being Cables is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (possibility): Consistent with all valid Venn diagrams — holds. II (possibility): Consistent with all valid Venn diagrams — holds. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+115,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Figs are Pears.
+• Only a few Pears are Dates.
+• Some Dates are Plums.
+
+Conclusions:
+I. All Figs are Plums.
+II. Some Figs are not Plums.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,C,"I (definite): Individually inconclusive, forms a complementary pair. II (definite): Individually inconclusive, forms a complementary pair. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'."
+116,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Some Relays are not Diodes.
+• No Diodes is Coils.
+• All Relays are Coils.
+
+Conclusions:
+I. All Relays are Coils.
+II. All Coils being Relays is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,E,I (definite): True in every valid Venn diagram — holds. II (possibility): Consistent with all valid Venn diagrams — holds.
+117,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only a few Nodes are Gateways.
+• Only a few Gateways are Routers.
+• All Routers are Servers.
+• Some Routers are Nodes.
+
+Conclusions:
+I. All Nodes being Servers is a possibility.
+II. Some Gateways are not Servers.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (possibility): Consistent with all valid Venn diagrams — holds. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+118,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Copper are Brass.
+• Some Brass are not Steel.
+• Only a few Steel are Bronze.
+
+Conclusions:
+I. No Bronze is Brass.
+II. No Brass is Bronze.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,D,I (definite): Counter-diagram exists where it fails — does not necessarily hold. II (definite): Counter-diagram exists where it fails — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.
+119,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• Only Warrants are Indices.
+• Some Indices are not Stocks.
+• All Stocks are Warrants.
+
+Conclusions:
+I. Some Indices being Stocks is a possibility.
+II. Some Warrants are not Indices.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,B,I (possibility): Contradicted by the statements — does not necessarily hold. II (definite): True in every valid Venn diagram — holds. Note: 'Only A are B' restricts B exclusively inside A (no overlap with other sets).
+120,wr-reas-syllogisms,Syllogisms (Only a Few / Only / Possibility),Hard,,"Statements:
+• All Topaz are Quartz.
+• Only a few Quartz are Opal.
+• Some Opal are Topaz.
+
+Conclusions:
+I. Some Topaz are Quartz.
+II. No Topaz being Opal is a possibility.",Only I follows,Only II follows,Either I or II follows,Neither I nor II follows,Both I and II follow,A,I (definite): True in every valid Venn diagram — holds. II (possibility): Contradicted by the statements — does not necessarily hold. Note: 'Only a few A are B' means both 'Some A are B' and 'Some A are not B'.

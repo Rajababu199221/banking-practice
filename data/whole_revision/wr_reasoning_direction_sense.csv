@@ -1,0 +1,451 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 7 m straight, then turns right. Walks 9 m straight, then turns right. Walks 3 m straight, then turns right. Walks 12 m straight, then turns right. Walks 5 m straight, then turns right. Finally walks 8 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√106 m, South-West","√130 m, South-West","√164 m, South-West","√136 m, South-West","√146 m, South-West",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-5, -9). Shortest distance = √((-5)² + (-9)²) = √106 = √106 m. Direction from O to P is South-West."
+2,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A #(d) B means A is d m South of B; A @(d) B means A is d m North
+of B; A %(d) B means A is d m West of B.
+
+Given: U @(8) S, T @(14) U, R $(14) T, P $(15) R.
+
+Find the shortest distance and direction of P with respect to S.","√1508 m, North-East","√1573 m, North-East","√1325 m, North-East","√1640 m, North-East","√1445 m, North-East",C,"Setting S = (0, 0): S=(0, 0), U=(0, 8), T=(0, 22), R=(14, 22), P=(29, 22). Vector S→P = (29, 22), so shortest distance = √((29)² + (22)²) = √1325 m and direction is North-East."
+3,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 3 m straight, then turns left. Walks 9 m straight, then turns right. Walks 9 m straight, then turns right. Walks 11 m straight, then turns right. Walks 13 m straight, then turns left. Finally walks 4 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√89 m, North-East","√53 m, North-East","√37 m, North-East","√45 m, North-East","√65 m, North-East",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (1, 6). Shortest distance = √((1)² + (6)²) = √37 = √37 m. Direction from O to P is North-East."
+4,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A %(d) B means A is d m West of B; A $(d) B means A is d m East of
+B; A #(d) B means A is d m South of B.
+
+Given: Q @(12) U, R %(4) Q, S %(4) R, T $(4) S.
+
+Find the shortest distance and direction of T with respect to U.","√180 m, North-West","√208 m, North-West","√244 m, North-West","√193 m, North-West","√160 m, North-West",E,"Setting U = (0, 0): U=(0, 0), Q=(0, 12), R=(-4, 12), S=(-8, 12), T=(-4, 12). Vector U→T = (-4, 12), so shortest distance = √((-4)² + (12)²) = √160 m and direction is North-West."
+5,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 3 m straight, then turns right. Walks 10 m straight, then turns left. Walks 5 m straight, then turns left. Walks 12 m straight, then turns right. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","13 m, South-East","√137 m, South-East","√205 m, South-East","√153 m, South-East","√125 m, South-East",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (2, -11). Shortest distance = √((2)² + (-11)²) = √125 = √125 m. Direction from O to P is South-East."
+6,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A #(d) B means A is d m South of B; A %(d) B means A is d m West of
+B; A @(d) B means A is d m North of B.
+
+Given: U #(12) R, P #(14) U, T @(14) P, Q $(8) T.
+
+Find the shortest distance and direction of Q with respect to R.","√340 m, South-East","√265 m, South-East","√313 m, South-East","√208 m, South-East","√244 m, South-East",D,"Setting R = (0, 0): R=(0, 0), U=(0, -12), P=(0, -26), T=(0, -12), Q=(8, -12). Vector R→Q = (8, -12), so shortest distance = √((8)² + (-12)²) = √208 m and direction is South-East."
+7,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 10 m straight, then turns right. Walks 6 m straight, then turns left. Walks 14 m straight, then turns right. Walks 14 m straight, then turns left. Finally walks 5 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√1241 m, South-West","√1341 m, South-West","√1537 m, South-West","√1429 m, South-West","√1325 m, South-West",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-20, -29). Shortest distance = √((-20)² + (-29)²) = √1241 = √1241 m. Direction from O to P is South-West."
+8,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A $(d) B means A is d m East of B; A %(d) B means A is d m West of
+B; A @(d) B means A is d m North of B.
+
+Given: S #(9) P, R $(7) S, U %(8) R, Q %(7) U.
+
+Find the shortest distance and direction of Q with respect to P.","√181 m, South-West","√277 m, South-West","√250 m, South-West","√145 m, South-West","15 m, South-West",D,"Setting P = (0, 0): P=(0, 0), S=(0, -9), R=(7, -9), U=(-1, -9), Q=(-8, -9). Vector P→Q = (-8, -9), so shortest distance = √((-8)² + (-9)²) = √145 m and direction is South-West."
+9,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 6 m straight, then turns left. Walks 8 m straight, then turns left. Walks 12 m straight, then turns left. Walks 8 m straight, then turns right. Walks 10 m straight, then turns right. Finally walks 14 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√520 m, North-East","√452 m, North-East","√648 m, North-East","√514 m, North-East","√578 m, North-East",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (14, 16). Shortest distance = √((14)² + (16)²) = √452 = √452 m. Direction from O to P is North-East."
+10,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A @(d) B means A is d m North of B; A #(d) B means A is d m South
+of B; A $(d) B means A is d m East of B.
+
+Given: P @(8) T, U $(12) P, R $(6) U, Q @(5) R.
+
+Find the shortest distance and direction of Q with respect to T.","√653 m, North-East","√493 m, North-East","√569 m, North-East","√698 m, North-East","√745 m, North-East",B,"Setting T = (0, 0): T=(0, 0), P=(0, 8), U=(12, 8), R=(18, 8), Q=(18, 13). Vector T→Q = (18, 13), so shortest distance = √((18)² + (13)²) = √493 m and direction is North-East."
+11,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 14 m straight, then turns left. Walks 3 m straight, then turns right. Walks 11 m straight, then turns left. Walks 7 m straight, then turns left. Walks 8 m straight, then turns left. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√338 m, North-West","√388 m, North-West","√410 m, North-West","√482 m, North-West","√370 m, North-West",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-7, 17). Shortest distance = √((-7)² + (17)²) = √338 = √338 m. Direction from O to P is North-West."
+12,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A %(d) B means A is d m West of B; A #(d) B means A is d m South of
+B; A @(d) B means A is d m North of B.
+
+Given: T $(5) S, P @(10) T, Q %(8) P, U $(15) Q.
+
+Find the shortest distance and direction of U with respect to S.","√296 m, North-East","√244 m, North-East","√389 m, North-East","√325 m, North-East","√356 m, North-East",B,"Setting S = (0, 0): S=(0, 0), T=(5, 0), P=(5, 10), Q=(-3, 10), U=(12, 10). Vector S→U = (12, 10), so shortest distance = √((12)² + (10)²) = √244 m and direction is North-East."
+13,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 11 m straight, then turns left. Walks 6 m straight, then turns left. Walks 14 m straight, then turns right. Walks 5 m straight, then turns left. Walks 13 m straight, then turns left. Finally walks 6 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√349 m, South-East","√325 m, South-East","√305 m, South-East","√397 m, South-East","√281 m, South-East",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (16, -5). Shortest distance = √((16)² + (-5)²) = √281 = √281 m. Direction from O to P is South-East."
+14,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A #(d) B means A is d m South of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: U #(15) P, R @(7) U, T #(11) R, S $(14) T.
+
+Find the shortest distance and direction of S with respect to P.","√685 m, South-East","√722 m, South-East","√761 m, South-East","√557 m, South-East","√650 m, South-East",D,"Setting P = (0, 0): P=(0, 0), U=(0, -15), R=(0, -8), T=(0, -19), S=(14, -19). Vector P→S = (14, -19), so shortest distance = √((14)² + (-19)²) = √557 m and direction is South-East."
+15,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 8 m straight, then turns right. Walks 11 m straight, then turns left. Walks 11 m straight, then turns right. Walks 11 m straight, then turns right. Walks 11 m straight, then turns right. Finally walks 4 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√482 m, South-East","√424 m, South-East","√388 m, South-East","√442 m, South-East","√464 m, South-East",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (8, -18). Shortest distance = √((8)² + (-18)²) = √388 = √388 m. Direction from O to P is South-East."
+16,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A #(d) B means A is d m South of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: T @(7) P, S $(15) T, R $(13) S, U %(8) R.
+
+Find the shortest distance and direction of U with respect to P.","√449 m, North-East","√578 m, North-East","√725 m, North-East","25 m, North-East","√533 m, North-East",A,"Setting P = (0, 0): P=(0, 0), T=(0, 7), S=(15, 7), R=(28, 7), U=(20, 7). Vector P→U = (20, 7), so shortest distance = √((20)² + (7)²) = √449 m and direction is North-East."
+17,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 14 m straight, then turns right. Walks 10 m straight, then turns left. Walks 5 m straight, then turns right. Walks 7 m straight, then turns left. Finally walks 14 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√1378 m, North-West","√1450 m, North-West","√1620 m, North-West","√1514 m, North-West","√1730 m, North-West",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-33, 17). Shortest distance = √((-33)² + (17)²) = √1378 = √1378 m. Direction from O to P is North-West."
+18,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A $(d) B means A is d m East of B; A @(d) B means A is d m North
+of B; A %(d) B means A is d m West of B.
+
+Given: S %(10) P, U #(4) S, Q #(9) U, R @(10) Q.
+
+Find the shortest distance and direction of R with respect to P.","√234 m, South-West","√153 m, South-West","√109 m, South-West","√205 m, South-West","√178 m, South-West",C,"Setting P = (0, 0): P=(0, 0), S=(-10, 0), U=(-10, -4), Q=(-10, -13), R=(-10, -3). Vector P→R = (-10, -3), so shortest distance = √((-10)² + (-3)²) = √109 m and direction is South-West."
+19,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 9 m straight, then turns left. Walks 3 m straight, then turns left. Walks 12 m straight, then turns right. Walks 11 m straight, then turns right. Finally walks 11 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√370 m, North-West","√296 m, North-West","√320 m, North-West","√260 m, North-West","√306 m, North-West",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-14, 8). Shortest distance = √((-14)² + (8)²) = √260 = √260 m. Direction from O to P is North-West."
+20,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A $(d) B means A is d m East of B; A @(d) B means A is d m North of
+B; A #(d) B means A is d m South of B.
+
+Given: P #(5) U, T $(10) P, Q %(9) T, R #(11) Q.
+
+Find the shortest distance and direction of R with respect to U.","√272 m, South-East","√257 m, South-East","√281 m, South-East","√292 m, South-East","√305 m, South-East",B,"Setting U = (0, 0): U=(0, 0), P=(0, -5), T=(10, -5), Q=(1, -5), R=(1, -16). Vector U→R = (1, -16), so shortest distance = √((1)² + (-16)²) = √257 m and direction is South-East."
+21,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 5 m straight, then turns right. Walks 9 m straight, then turns left. Walks 14 m straight, then turns left. Walks 6 m straight, then turns left. Walks 7 m straight, then turns left. Finally walks 5 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√208 m, North-East","√290 m, North-East","√340 m, North-East","√244 m, North-East","√250 m, North-East",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (8, 12). Shortest distance = √((8)² + (12)²) = √208 = √208 m. Direction from O to P is North-East."
+22,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A $(d) B means A is d m East of B; A %(d) B means A is d m West of
+B; A #(d) B means A is d m South of B.
+
+Given: T #(10) P, Q #(5) T, R @(8) Q, S $(15) R.
+
+Find the shortest distance and direction of S with respect to P.","√490 m, South-East","√274 m, South-East","√338 m, South-East","√410 m, South-East","√373 m, South-East",B,"Setting P = (0, 0): P=(0, 0), T=(0, -10), Q=(0, -15), R=(0, -7), S=(15, -7). Vector P→S = (15, -7), so shortest distance = √((15)² + (-7)²) = √274 m and direction is South-East."
+23,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 14 m straight, then turns right. Walks 10 m straight, then turns right. Walks 7 m straight, then turns right. Walks 3 m straight, then turns right. Walks 9 m straight, then turns left. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√292 m, South-East","√272 m, South-East","√314 m, South-East","√386 m, South-East","√340 m, South-East",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (16, -4). Shortest distance = √((16)² + (-4)²) = √272 = √272 m. Direction from O to P is South-East."
+24,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A $(d) B means A is d m East of B; A %(d) B means A is d m West of
+B; A @(d) B means A is d m North of B.
+
+Given: S @(14) U, T @(10) S, Q $(5) T, R %(9) Q.
+
+Find the shortest distance and direction of R with respect to U.","√592 m, North-West","√612 m, North-West","√640 m, North-West","√657 m, North-West","25 m, North-West",A,"Setting U = (0, 0): U=(0, 0), S=(0, 14), T=(0, 24), Q=(5, 24), R=(-4, 24). Vector U→R = (-4, 24), so shortest distance = √((-4)² + (24)²) = √592 m and direction is North-West."
+25,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 11 m straight, then turns right. Walks 14 m straight, then turns left. Walks 8 m straight, then turns left. Walks 11 m straight, then turns left. Finally walks 9 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√193 m, North-East","√157 m, North-East","√137 m, North-East","√109 m, North-East","√125 m, North-East",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (3, 10). Shortest distance = √((3)² + (10)²) = √109 = √109 m. Direction from O to P is North-East."
+26,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A #(d) B means A is d m South of B; A @(d) B means A is d m North
+of B; A %(d) B means A is d m West of B.
+
+Given: S @(8) Q, P #(4) S, U %(5) P, T $(15) U.
+
+Find the shortest distance and direction of T with respect to Q.","√212 m, North-East","√185 m, North-East","√116 m, North-East","√272 m, North-East","√160 m, North-East",C,"Setting Q = (0, 0): Q=(0, 0), S=(0, 8), P=(0, 4), U=(-5, 4), T=(10, 4). Vector Q→T = (10, 4), so shortest distance = √((10)² + (4)²) = √116 m and direction is North-East."
+27,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 7 m straight, then turns left. Walks 13 m straight, then turns left. Walks 14 m straight, then turns left. Walks 4 m straight, then turns right. Walks 13 m straight, then turns right. Finally walks 7 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√656 m, North-East","√884 m, North-East","√802 m, North-East","√730 m, North-East","√740 m, North-East",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (16, 20). Shortest distance = √((16)² + (20)²) = √656 = √656 m. Direction from O to P is North-East."
+28,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A %(d) B means A is d m West of B; A $(d) B means A is d m East of
+B; A @(d) B means A is d m North of B.
+
+Given: S #(7) U, Q $(10) S, P #(6) Q, R %(9) P.
+
+Find the shortest distance and direction of R with respect to U.","√178 m, South-East","√185 m, South-East","√170 m, South-East","√205 m, South-East","√218 m, South-East",C,"Setting U = (0, 0): U=(0, 0), S=(0, -7), Q=(10, -7), P=(10, -13), R=(1, -13). Vector U→R = (1, -13), so shortest distance = √((1)² + (-13)²) = √170 m and direction is South-East."
+29,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 7 m straight, then turns right. Walks 6 m straight, then turns right. Walks 6 m straight, then turns right. Walks 13 m straight, then turns right. Finally walks 9 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√193 m, South-West","√277 m, South-West","√233 m, South-West","√185 m, South-West","√149 m, South-West",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-10, -7). Shortest distance = √((-10)² + (-7)²) = √149 = √149 m. Direction from O to P is South-West."
+30,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A @(d) B means A is d m North of B; A $(d) B means A is d m East
+of B; A %(d) B means A is d m West of B.
+
+Given: P @(13) Q, S #(15) P, U %(8) S, R #(12) U.
+
+Find the shortest distance and direction of R with respect to Q.","√365 m, South-West","√260 m, South-West","√296 m, South-West","√392 m, South-West","√340 m, South-West",B,"Setting Q = (0, 0): Q=(0, 0), P=(0, 13), S=(0, -2), U=(-8, -2), R=(-8, -14). Vector Q→R = (-8, -14), so shortest distance = √((-8)² + (-14)²) = √260 m and direction is South-West."
+31,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 13 m straight, then turns left. Walks 3 m straight, then turns left. Walks 7 m straight, then turns left. Walks 12 m straight, then turns right. Walks 11 m straight, then turns right. Finally walks 12 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√80 m, South-East","√50 m, South-East","√52 m, South-East","√58 m, South-East","√34 m, South-East",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (5, -3). Shortest distance = √((5)² + (-3)²) = √34 = √34 m. Direction from O to P is South-East."
+32,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A @(d) B means A is d m North of B; A %(d) B means A is d m West
+of B; A $(d) B means A is d m East of B.
+
+Given: R @(5) U, S $(7) R, T $(4) S, Q $(13) T.
+
+Find the shortest distance and direction of Q with respect to U.","√809 m, North-East","√754 m, North-East","√701 m, North-East","√866 m, North-East","√601 m, North-East",E,"Setting U = (0, 0): U=(0, 0), R=(0, 5), S=(7, 5), T=(11, 5), Q=(24, 5). Vector U→Q = (24, 5), so shortest distance = √((24)² + (5)²) = √601 m and direction is North-East."
+33,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 4 m straight, then turns left. Walks 11 m straight, then turns right. Walks 3 m straight, then turns right. Walks 12 m straight, then turns left. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√205 m, North-West","√173 m, North-West","√145 m, North-West","√101 m, North-West","√125 m, North-West",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-10, 1). Shortest distance = √((-10)² + (1)²) = √101 = √101 m. Direction from O to P is North-West."
+34,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A %(d) B means A is d m West of B; A @(d) B means A is d m North of
+B; A #(d) B means A is d m South of B.
+
+Given: R $(10) P, U @(5) R, Q @(14) U, S #(4) Q.
+
+Find the shortest distance and direction of S with respect to P.","√394 m, North-East","√481 m, North-East","√325 m, North-East","√421 m, North-East","√450 m, North-East",C,"Setting P = (0, 0): P=(0, 0), R=(10, 0), U=(10, 5), Q=(10, 19), S=(10, 15). Vector P→S = (10, 15), so shortest distance = √((10)² + (15)²) = √325 m and direction is North-East."
+35,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 5 m straight, then turns left. Walks 12 m straight, then turns right. Walks 8 m straight, then turns right. Walks 3 m straight, then turns right. Finally walks 7 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√157 m, South-West","√117 m, South-West","√149 m, South-West","√181 m, South-West","√221 m, South-West",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-6, -9). Shortest distance = √((-6)² + (-9)²) = √117 = √117 m. Direction from O to P is South-West."
+36,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A $(d) B means A is d m East of B; A %(d) B means A is d m West of
+B; A @(d) B means A is d m North of B.
+
+Given: S $(12) Q, P %(11) S, U %(10) P, T @(10) U.
+
+Find the shortest distance and direction of T with respect to Q.","√244 m, North-West","√269 m, North-West","√181 m, North-West","√221 m, North-West","√325 m, North-West",C,"Setting Q = (0, 0): Q=(0, 0), S=(12, 0), P=(1, 0), U=(-9, 0), T=(-9, 10). Vector Q→T = (-9, 10), so shortest distance = √((-9)² + (10)²) = √181 m and direction is North-West."
+37,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 6 m straight, then turns left. Walks 14 m straight, then turns right. Walks 4 m straight, then turns right. Walks 13 m straight, then turns right. Finally walks 11 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√10 m, North-West","√2 m, North-West","√20 m, North-West","√34 m, North-West","√8 m, North-West",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-1, 1). Shortest distance = √((-1)² + (1)²) = √2 = √2 m. Direction from O to P is North-West."
+38,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A @(d) B means A is d m North of B; A %(d) B means A is d m West
+of B; A $(d) B means A is d m East of B.
+
+Given: Q @(9) P, R @(5) Q, T $(7) R, U @(9) T.
+
+Find the shortest distance and direction of U with respect to P.","√650 m, North-East","√629 m, North-East","√673 m, North-East","√698 m, North-East","√578 m, North-East",E,"Setting P = (0, 0): P=(0, 0), Q=(0, 9), R=(0, 14), T=(7, 14), U=(7, 23). Vector P→U = (7, 23), so shortest distance = √((7)² + (23)²) = √578 m and direction is North-East."
+39,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 4 m straight, then turns right. Walks 4 m straight, then turns left. Walks 8 m straight, then turns left. Walks 10 m straight, then turns right. Walks 7 m straight, then turns left. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√500 m, South-West","√650 m, South-West","√584 m, South-West","√482 m, South-West","√442 m, South-West",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-19, -9). Shortest distance = √((-19)² + (-9)²) = √442 = √442 m. Direction from O to P is South-West."
+40,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A %(d) B means A is d m West of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: R @(13) U, P #(8) R, T @(7) P, Q %(4) T.
+
+Find the shortest distance and direction of Q with respect to U.","√244 m, North-West","√180 m, North-West","√193 m, North-West","√160 m, North-West","√208 m, North-West",D,"Setting U = (0, 0): U=(0, 0), R=(0, 13), P=(0, 5), T=(0, 12), Q=(-4, 12). Vector U→Q = (-4, 12), so shortest distance = √((-4)² + (12)²) = √160 m and direction is North-West."
+41,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 8 m straight, then turns left. Walks 12 m straight, then turns right. Walks 8 m straight, then turns right. Walks 8 m straight, then turns left. Walks 13 m straight, then turns right. Finally walks 5 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√842 m, South-East","√850 m, South-East","√1028 m, South-East","√1098 m, South-East","√904 m, South-East",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (29, -1). Shortest distance = √((29)² + (-1)²) = √842 = √842 m. Direction from O to P is South-East."
+42,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A $(d) B means A is d m East of B; A #(d) B means A is d m South of
+B; A @(d) B means A is d m North of B.
+
+Given: Q @(10) S, U $(13) Q, P @(11) U, T @(10) P.
+
+Find the shortest distance and direction of T with respect to S.","√1250 m, North-East","√1322 m, North-East","√1217 m, North-East","√1186 m, North-East","√1130 m, North-East",E,"Setting S = (0, 0): S=(0, 0), Q=(0, 10), U=(13, 10), P=(13, 21), T=(13, 31). Vector S→T = (13, 31), so shortest distance = √((13)² + (31)²) = √1130 m and direction is North-East."
+43,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 13 m straight, then turns left. Walks 9 m straight, then turns right. Walks 11 m straight, then turns right. Walks 7 m straight, then turns left. Finally walks 11 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√1321 m, North-West","√1405 m, North-West","√1305 m, North-West","√1241 m, North-West","√1229 m, North-West",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-2, 35). Shortest distance = √((-2)² + (35)²) = √1229 = √1229 m. Direction from O to P is North-West."
+44,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A #(d) B means A is d m South of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: R %(8) T, S #(8) R, P @(5) S, Q #(7) P.
+
+Find the shortest distance and direction of Q with respect to T.","√164 m, South-West","√221 m, South-West","√296 m, South-West","√244 m, South-West","√200 m, South-West",A,"Setting T = (0, 0): T=(0, 0), R=(-8, 0), S=(-8, -8), P=(-8, -3), Q=(-8, -10). Vector T→Q = (-8, -10), so shortest distance = √((-8)² + (-10)²) = √164 m and direction is South-West."
+45,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 4 m straight, then turns right. Walks 6 m straight, then turns right. Walks 5 m straight, then turns right. Walks 10 m straight, then turns right. Finally walks 11 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√116 m, South-East","√146 m, South-East","√160 m, South-East","√136 m, South-East","√208 m, South-East",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (4, -10). Shortest distance = √((4)² + (-10)²) = √116 = √116 m. Direction from O to P is South-East."
+46,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A @(d) B means A is d m North of B; A #(d) B means A is d m South
+of B; A $(d) B means A is d m East of B.
+
+Given: R #(12) T, Q %(15) R, U @(13) Q, P $(15) U.
+
+Find the shortest distance and direction of P with respect to T.","√17 m, North","√26 m, North","√5 m, North","1 m, North","√10 m, North",D,"Setting T = (0, 0): T=(0, 0), R=(0, -12), Q=(-15, -12), U=(-15, 1), P=(0, 1). Vector T→P = (0, 1), so shortest distance = √((0)² + (1)²) = 1 m and direction is North."
+47,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 5 m straight, then turns right. Walks 4 m straight, then turns right. Walks 12 m straight, then turns left. Walks 3 m straight, then turns right. Finally walks 5 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√193 m, South-West","15 m, South-West","√233 m, South-West","17 m, South-West","√245 m, South-West",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-12, -7). Shortest distance = √((-12)² + (-7)²) = √193 = √193 m. Direction from O to P is South-West."
+48,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A $(d) B means A is d m East of B; A #(d) B means A is d m South of
+B; A @(d) B means A is d m North of B.
+
+Given: R $(13) P, Q @(4) R, T @(5) Q, U $(12) T.
+
+Find the shortest distance and direction of U with respect to P.","√706 m, North-East","√922 m, North-East","√810 m, North-East","√981 m, North-East","√865 m, North-East",A,"Setting P = (0, 0): P=(0, 0), R=(13, 0), Q=(13, 4), T=(13, 9), U=(25, 9). Vector P→U = (25, 9), so shortest distance = √((25)² + (9)²) = √706 m and direction is North-East."
+49,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 14 m straight, then turns left. Walks 3 m straight, then turns left. Walks 6 m straight, then turns left. Walks 12 m straight, then turns right. Finally walks 8 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√85 m, North","√137 m, North","√109 m, North","9 m, North","11 m, North",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (0, 9). Shortest distance = √((0)² + (9)²) = √81 = 9 m. Direction from O to P is North."
+50,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A $(d) B means A is d m East of B; A %(d) B means A is d m West of
+B; A #(d) B means A is d m South of B.
+
+Given: P %(13) U, T @(8) P, S @(6) T, Q %(8) S.
+
+Find the shortest distance and direction of Q with respect to U.","√637 m, North-West","√872 m, North-West","√821 m, North-West","√725 m, North-West","√772 m, North-West",A,"Setting U = (0, 0): U=(0, 0), P=(-13, 0), T=(-13, 8), S=(-13, 14), Q=(-21, 14). Vector U→Q = (-21, 14), so shortest distance = √((-21)² + (14)²) = √637 m and direction is North-West."
+51,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 5 m straight, then turns right. Walks 10 m straight, then turns right. Walks 12 m straight, then turns right. Walks 9 m straight, then turns left. Walks 7 m straight, then turns left. Finally walks 14 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√485 m, North-West","√549 m, North-West","√617 m, North-West","√481 m, North-West","√421 m, North-West",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-15, 14). Shortest distance = √((-15)² + (14)²) = √421 = √421 m. Direction from O to P is North-West."
+52,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A @(d) B means A is d m North of B; A $(d) B means A is d m East
+of B; A %(d) B means A is d m West of B.
+
+Given: R %(13) T, P #(12) R, U %(8) P, Q %(10) U.
+
+Find the shortest distance and direction of Q with respect to T.","37 m, South-West","√1513 m, South-West","√1105 m, South-West","√1440 m, South-West","√1300 m, South-West",C,"Setting T = (0, 0): T=(0, 0), R=(-13, 0), P=(-13, -12), U=(-21, -12), Q=(-31, -12). Vector T→Q = (-31, -12), so shortest distance = √((-31)² + (-12)²) = √1105 m and direction is South-West."
+53,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 6 m straight, then turns right. Walks 7 m straight, then turns left. Walks 3 m straight, then turns right. Walks 6 m straight, then turns left. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√485 m, North-East","√365 m, North-East","√425 m, North-East","√369 m, North-East","√313 m, North-East",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (13, 12). Shortest distance = √((13)² + (12)²) = √313 = √313 m. Direction from O to P is North-East."
+54,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A %(d) B means A is d m West of B; A #(d) B means A is d m South of
+B; A @(d) B means A is d m North of B.
+
+Given: T #(7) U, R #(6) T, P #(4) R, Q %(14) P.
+
+Find the shortest distance and direction of Q with respect to U.","√485 m, South-West","√578 m, South-West","√613 m, South-West","√545 m, South-West","√650 m, South-West",A,"Setting U = (0, 0): U=(0, 0), T=(0, -7), R=(0, -13), P=(0, -17), Q=(-14, -17). Vector U→Q = (-14, -17), so shortest distance = √((-14)² + (-17)²) = √485 m and direction is South-West."
+55,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 10 m straight, then turns right. Walks 7 m straight, then turns right. Walks 8 m straight, then turns right. Walks 4 m straight, then turns right. Finally walks 14 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√305 m, South-East","√425 m, South-East","√333 m, South-East","√281 m, South-East","√265 m, South-East",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (16, -3). Shortest distance = √((16)² + (-3)²) = √265 = √265 m. Direction from O to P is South-East."
+56,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A @(d) B means A is d m North of B; A $(d) B means A is d m East of
+B; A #(d) B means A is d m South of B.
+
+Given: R $(9) T, Q #(9) R, S $(10) Q, P #(10) S.
+
+Find the shortest distance and direction of P with respect to T.","√937 m, South-East","√845 m, South-East","√890 m, South-East","√986 m, South-East","√722 m, South-East",E,"Setting T = (0, 0): T=(0, 0), R=(9, 0), Q=(9, -9), S=(19, -9), P=(19, -19). Vector T→P = (19, -19), so shortest distance = √((19)² + (-19)²) = √722 m and direction is South-East."
+57,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 7 m straight, then turns right. Walks 10 m straight, then turns left. Walks 14 m straight, then turns right. Walks 8 m straight, then turns right. Walks 11 m straight, then turns left. Finally walks 7 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√797 m, North-East","√985 m, North-East","√905 m, North-East","√769 m, North-East","√725 m, North-East",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (25, 10). Shortest distance = √((25)² + (10)²) = √725 = √725 m. Direction from O to P is North-East."
+58,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A $(d) B means A is d m East of B; A %(d) B means A is d m West of
+B; A #(d) B means A is d m South of B.
+
+Given: P $(10) U, Q %(8) P, R %(14) Q, T $(10) R.
+
+Find the shortest distance and direction of T with respect to U.","2 m, West","4 m, West","7 m, West","5 m, West","6 m, West",A,"Setting U = (0, 0): U=(0, 0), P=(10, 0), Q=(2, 0), R=(-12, 0), T=(-2, 0). Vector U→T = (-2, 0), so shortest distance = √((-2)² + (0)²) = 2 m and direction is West."
+59,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 14 m straight, then turns left. Walks 5 m straight, then turns left. Walks 5 m straight, then turns left. Walks 6 m straight, then turns right. Finally walks 7 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√29 m, North-West","√17 m, North-West","√45 m, North-West","√13 m, North-West","√5 m, North-West",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-2, 1). Shortest distance = √((-2)² + (1)²) = √5 = √5 m. Direction from O to P is North-West."
+60,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A $(d) B means A is d m East of B; A @(d) B means A is d m North of
+B; A #(d) B means A is d m South of B.
+
+Given: R #(7) Q, P $(13) R, S $(8) P, U %(7) S.
+
+Find the shortest distance and direction of U with respect to Q.","√338 m, South-East","√305 m, South-East","√245 m, South-East","√373 m, South-East","√410 m, South-East",C,"Setting Q = (0, 0): Q=(0, 0), R=(0, -7), P=(13, -7), S=(21, -7), U=(14, -7). Vector Q→U = (14, -7), so shortest distance = √((14)² + (-7)²) = √245 m and direction is South-East."
+61,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 5 m straight, then turns left. Walks 3 m straight, then turns left. Walks 9 m straight, then turns left. Walks 3 m straight, then turns left. Walks 4 m straight, then turns left. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√37 m, West","5 m, West","√13 m, West","3 m, West","√17 m, West",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-3, 0). Shortest distance = √((-3)² + (0)²) = √9 = 3 m. Direction from O to P is West."
+62,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A @(d) B means A is d m North of B; A %(d) B means A is d m West of
+B; A #(d) B means A is d m South of B.
+
+Given: S %(8) R, P $(6) S, U #(5) P, Q $(8) U.
+
+Find the shortest distance and direction of Q with respect to R.","√106 m, South-East","√61 m, South-East","√89 m, South-East","√146 m, South-East","13 m, South-East",B,"Setting R = (0, 0): R=(0, 0), S=(-8, 0), P=(-2, 0), U=(-2, -5), Q=(6, -5). Vector R→Q = (6, -5), so shortest distance = √((6)² + (-5)²) = √61 m and direction is South-East."
+63,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 5 m straight, then turns left. Walks 7 m straight, then turns left. Walks 14 m straight, then turns right. Walks 10 m straight, then turns right. Walks 5 m straight, then turns left. Finally walks 9 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√936 m, South-West","√866 m, South-West","√692 m, South-West","√754 m, South-West","√712 m, South-West",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-26, -4). Shortest distance = √((-26)² + (-4)²) = √692 = √692 m. Direction from O to P is South-West."
+64,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A $(d) B means A is d m East of B; A #(d) B means A is d m South of
+B; A @(d) B means A is d m North of B.
+
+Given: R #(14) S, T %(5) R, Q %(12) T, P #(10) Q.
+
+Find the shortest distance and direction of P with respect to S.","√1060 m, South-West","√937 m, South-West","√1105 m, South-West","√865 m, South-West","√976 m, South-West",D,"Setting S = (0, 0): S=(0, 0), R=(0, -14), T=(-5, -14), Q=(-17, -14), P=(-17, -24). Vector S→P = (-17, -24), so shortest distance = √((-17)² + (-24)²) = √865 m and direction is South-West."
+65,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 10 m straight, then turns left. Walks 14 m straight, then turns left. Walks 9 m straight, then turns right. Walks 12 m straight, then turns left. Finally walks 13 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√1010 m, South-West","√820 m, South-West","√928 m, South-West","√872 m, South-West","√1096 m, South-West",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-26, -12). Shortest distance = √((-26)² + (-12)²) = √820 = √820 m. Direction from O to P is South-West."
+66,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A @(d) B means A is d m North of B; A #(d) B means A is d m South
+of B; A %(d) B means A is d m West of B.
+
+Given: R $(11) Q, S @(11) R, T %(5) S, U %(10) T.
+
+Find the shortest distance and direction of U with respect to Q.","√221 m, North-West","√202 m, North-West","√157 m, North-West","√137 m, North-West","√185 m, North-West",D,"Setting Q = (0, 0): Q=(0, 0), R=(11, 0), S=(11, 11), T=(6, 11), U=(-4, 11). Vector Q→U = (-4, 11), so shortest distance = √((-4)² + (11)²) = √137 m and direction is North-West."
+67,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 5 m straight, then turns right. Walks 7 m straight, then turns left. Walks 13 m straight, then turns left. Walks 5 m straight, then turns right. Walks 3 m straight, then turns left. Finally walks 9 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√578 m, North-West","√650 m, North-West","√490 m, North-West","√522 m, North-West","√584 m, North-West",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-7, 21). Shortest distance = √((-7)² + (21)²) = √490 = √490 m. Direction from O to P is North-West."
+68,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A %(d) B means A is d m West of B; A @(d) B means A is d m North of
+B; A #(d) B means A is d m South of B.
+
+Given: P #(5) T, U $(14) P, S %(4) U, Q @(8) S.
+
+Find the shortest distance and direction of Q with respect to T.","√234 m, North-East","√109 m, North-East","√265 m, North-East","√205 m, North-East","√178 m, North-East",B,"Setting T = (0, 0): T=(0, 0), P=(0, -5), U=(14, -5), S=(10, -5), Q=(10, 3). Vector T→Q = (10, 3), so shortest distance = √((10)² + (3)²) = √109 m and direction is North-East."
+69,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 10 m straight, then turns right. Walks 12 m straight, then turns left. Walks 9 m straight, then turns left. Walks 8 m straight, then turns right. Finally walks 11 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√936 m, South-West","√1088 m, South-West","√916 m, South-West","√1010 m, South-West","√986 m, South-West",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-4, -30). Shortest distance = √((-4)² + (-30)²) = √916 = √916 m. Direction from O to P is South-West."
+70,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A $(d) B means A is d m East of B; A %(d) B means A is d m West of
+B; A #(d) B means A is d m South of B.
+
+Given: U $(8) R, P @(7) U, T @(11) P, S #(4) T.
+
+Find the shortest distance and direction of S with respect to R.","√296 m, North-East","√340 m, North-East","√260 m, North-East","√392 m, North-East","√365 m, North-East",C,"Setting R = (0, 0): R=(0, 0), U=(8, 0), P=(8, 7), T=(8, 18), S=(8, 14). Vector R→S = (8, 14), so shortest distance = √((8)² + (14)²) = √260 m and direction is North-East."
+71,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 8 m straight, then turns right. Walks 4 m straight, then turns left. Walks 14 m straight, then turns right. Walks 8 m straight, then turns right. Finally walks 12 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√296 m, North-West","√392 m, North-West","√290 m, North-West","√244 m, North-West","√288 m, North-West",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-10, 12). Shortest distance = √((-10)² + (12)²) = √244 = √244 m. Direction from O to P is North-West."
+72,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A %(d) B means A is d m West of B; A #(d) B means A is d m South
+of B; A $(d) B means A is d m East of B.
+
+Given: T #(11) U, Q %(7) T, R %(15) Q, P $(5) R.
+
+Find the shortest distance and direction of P with respect to U.","√521 m, South-West","√650 m, South-West","√410 m, South-West","√482 m, South-West","√562 m, South-West",C,"Setting U = (0, 0): U=(0, 0), T=(0, -11), Q=(-7, -11), R=(-22, -11), P=(-17, -11). Vector U→P = (-17, -11), so shortest distance = √((-17)² + (-11)²) = √410 m and direction is South-West."
+73,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 3 m straight, then turns right. Walks 10 m straight, then turns left. Walks 9 m straight, then turns left. Walks 12 m straight, then turns right. Finally walks 14 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√916 m, North-East","√850 m, North-East","√788 m, North-East","√680 m, North-East","√692 m, North-East",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (26, 2). Shortest distance = √((26)² + (2)²) = √680 = √680 m. Direction from O to P is North-East."
+74,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A %(d) B means A is d m West of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: U @(14) T, S #(6) U, R @(10) S, Q $(15) R.
+
+Find the shortest distance and direction of Q with respect to T.","√724 m, North-East","√685 m, North-East","√648 m, North-East","√549 m, North-East","√613 m, North-East",D,"Setting T = (0, 0): T=(0, 0), U=(0, 14), S=(0, 8), R=(0, 18), Q=(15, 18). Vector T→Q = (15, 18), so shortest distance = √((15)² + (18)²) = √549 m and direction is North-East."
+75,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 11 m straight, then turns right. Walks 4 m straight, then turns left. Walks 8 m straight, then turns left. Walks 7 m straight, then turns right. Walks 13 m straight, then turns left. Finally walks 10 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√1285 m, South-East","√1193 m, South-East","√1249 m, South-East","√1325 m, South-East","√1345 m, South-East",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (13, -32). Shortest distance = √((13)² + (-32)²) = √1193 = √1193 m. Direction from O to P is South-East."
+76,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A $(d) B means A is d m East of B; A @(d) B means A is d m North
+of B; A %(d) B means A is d m West of B.
+
+Given: Q @(14) P, T #(12) Q, S $(5) T, U %(10) S.
+
+Find the shortest distance and direction of U with respect to P.","√68 m, North-West","√85 m, North-West","√53 m, North-West","√104 m, North-West","√29 m, North-West",E,"Setting P = (0, 0): P=(0, 0), Q=(0, 14), T=(0, 2), S=(5, 2), U=(-5, 2). Vector P→U = (-5, 2), so shortest distance = √((-5)² + (2)²) = √29 m and direction is North-West."
+77,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 3 m straight, then turns right. Walks 10 m straight, then turns right. Walks 8 m straight, then turns left. Walks 9 m straight, then turns right. Finally walks 11 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√685 m, South-West","√761 m, South-West","√617 m, South-West","29 m, South-West","√697 m, South-West",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-16, -19). Shortest distance = √((-16)² + (-19)²) = √617 = √617 m. Direction from O to P is South-West."
+78,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A @(d) B means A is d m North of B; A #(d) B means A is d m South
+of B; A $(d) B means A is d m East of B.
+
+Given: P %(13) U, T %(13) P, R %(15) T, Q @(15) R.
+
+Find the shortest distance and direction of Q with respect to U.","√2161 m, North-West","√2250 m, North-West","√1906 m, North-West","√2074 m, North-West","√2434 m, North-West",C,"Setting U = (0, 0): U=(0, 0), P=(-13, 0), T=(-26, 0), R=(-41, 0), Q=(-41, 15). Vector U→Q = (-41, 15), so shortest distance = √((-41)² + (15)²) = √1906 m and direction is North-West."
+79,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 8 m straight, then turns right. Walks 10 m straight, then turns left. Walks 9 m straight, then turns right. Walks 4 m straight, then turns left. Finally walks 10 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√1037 m, North-West","√1217 m, North-West","√1009 m, North-West","√925 m, North-West","√1125 m, North-West",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-27, 14). Shortest distance = √((-27)² + (14)²) = √925 = √925 m. Direction from O to P is North-West."
+80,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A $(d) B means A is d m East of B; A @(d) B means A is d m North
+of B; A %(d) B means A is d m West of B.
+
+Given: P $(14) Q, T #(8) P, U @(12) T, S #(4) U.
+
+Find the shortest distance and direction of S with respect to Q.","17 m, East","14 m, East","18 m, East","16 m, East","19 m, East",B,"Setting Q = (0, 0): Q=(0, 0), P=(14, 0), T=(14, -8), U=(14, 4), S=(14, 0). Vector Q→S = (14, 0), so shortest distance = √((14)² + (0)²) = 14 m and direction is East."
+81,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 10 m straight, then turns right. Walks 3 m straight, then turns right. Walks 7 m straight, then turns right. Walks 6 m straight, then turns right. Finally walks 10 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√212 m, North-East","√234 m, North-East","√314 m, North-East","√272 m, North-East","√178 m, North-East",E,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (13, 3). Shortest distance = √((13)² + (3)²) = √178 = √178 m. Direction from O to P is North-East."
+82,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A #(d) B means A is d m South of B; A @(d) B means A is d m North
+of B; A %(d) B means A is d m West of B.
+
+Given: P @(5) R, Q @(15) P, S @(4) Q, U #(6) S.
+
+Find the shortest distance and direction of U with respect to R.","√349 m, North","√333 m, North","√328 m, North","√360 m, North","18 m, North",E,"Setting R = (0, 0): R=(0, 0), P=(0, 5), Q=(0, 20), S=(0, 24), U=(0, 18). Vector R→U = (0, 18), so shortest distance = √((0)² + (18)²) = 18 m and direction is North."
+83,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 12 m straight, then turns left. Walks 10 m straight, then turns left. Walks 8 m straight, then turns right. Walks 3 m straight, then turns right. Finally walks 9 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√514 m, North-West","√452 m, North-West","√392 m, North-West","√338 m, North-West","√394 m, North-West",D,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-13, 13). Shortest distance = √((-13)² + (13)²) = √338 = √338 m. Direction from O to P is North-West."
+84,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A #(d) B means A is d m South of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: Q %(9) P, S %(10) Q, R %(5) S, U $(11) R.
+
+Find the shortest distance and direction of U with respect to P.","19 m, West","16 m, West","13 m, West","15 m, West","17 m, West",C,"Setting P = (0, 0): P=(0, 0), Q=(-9, 0), S=(-19, 0), R=(-24, 0), U=(-13, 0). Vector P→U = (-13, 0), so shortest distance = √((-13)² + (0)²) = 13 m and direction is West."
+85,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 4 m straight, then turns right. Walks 12 m straight, then turns right. Walks 9 m straight, then turns right. Walks 7 m straight, then turns left. Finally walks 9 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√245 m, North-East","√221 m, North-East","√261 m, North-East","√325 m, North-East","√281 m, North-East",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (14, 5). Shortest distance = √((14)² + (5)²) = √221 = √221 m. Direction from O to P is North-East."
+86,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A %(d) B means A is d m West of B; A @(d) B means A is d m North of
+B; A #(d) B means A is d m South of B.
+
+Given: U %(12) P, Q $(13) U, T #(4) Q, S #(9) T.
+
+Find the shortest distance and direction of S with respect to P.","√178 m, South-East","√205 m, South-East","√170 m, South-East","√185 m, South-East","√218 m, South-East",C,"Setting P = (0, 0): P=(0, 0), U=(-12, 0), Q=(1, 0), T=(1, -4), S=(1, -13). Vector P→S = (1, -13), so shortest distance = √((1)² + (-13)²) = √170 m and direction is South-East."
+87,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 4 m straight, then turns left. Walks 4 m straight, then turns right. Walks 4 m straight, then turns right. Walks 6 m straight, then turns right. Walks 9 m straight, then turns right. Finally walks 14 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√197 m, South-East","√153 m, South-East","√145 m, South-East","√221 m, South-East","√185 m, South-East",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (1, -12). Shortest distance = √((1)² + (-12)²) = √145 = √145 m. Direction from O to P is South-East."
+88,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A #(d) B means A is d m South of B; A %(d) B means A is d m West
+of B; A $(d) B means A is d m East of B.
+
+Given: P #(13) S, Q %(14) P, U %(5) Q, T @(7) U.
+
+Find the shortest distance and direction of T with respect to S.","√520 m, South-West","√397 m, South-West","√661 m, South-West","√477 m, South-West","√612 m, South-West",B,"Setting S = (0, 0): S=(0, 0), P=(0, -13), Q=(-14, -13), U=(-19, -13), T=(-19, -6). Vector S→T = (-19, -6), so shortest distance = √((-19)² + (-6)²) = √397 m and direction is South-West."
+89,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 3 m straight, then turns left. Walks 3 m straight, then turns left. Walks 10 m straight, then turns right. Walks 6 m straight, then turns right. Walks 7 m straight, then turns left. Finally walks 11 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√580 m, West","20 m, West","√442 m, West","√404 m, West","22 m, West",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-20, 0). Shortest distance = √((-20)² + (0)²) = √400 = 20 m. Direction from O to P is West."
+90,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A $(d) B means A is d m East of B; A @(d) B means A is d m North of B; A #(d) B means A is d m South
+of B; A %(d) B means A is d m West of B.
+
+Given: P #(14) U, Q #(13) P, R #(13) Q, T $(13) R.
+
+Find the shortest distance and direction of T with respect to U.","√1961 m, South-East","√1924 m, South-East","√1769 m, South-East","√1825 m, South-East","√1856 m, South-East",C,"Setting U = (0, 0): U=(0, 0), P=(0, -14), Q=(0, -27), R=(0, -40), T=(13, -40). Vector U→T = (13, -40), so shortest distance = √((13)² + (-40)²) = √1769 m and direction is South-East."
+91,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing East. Walks 7 m straight, then turns left. Walks 11 m straight, then turns right. Walks 12 m straight, then turns left. Walks 4 m straight, then turns left. Walks 3 m straight, then turns left. Finally walks 6 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√461 m, North-East","√521 m, North-East","√337 m, North-East","√389 m, North-East","√405 m, North-East",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (16, 9). Shortest distance = √((16)² + (9)²) = √337 = √337 m. Direction from O to P is North-East."
+92,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A %(d) B means A is d m West of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: P %(10) R, Q #(11) P, T #(9) Q, U #(7) T.
+
+Find the shortest distance and direction of U with respect to R.","√829 m, South-West","√925 m, South-West","√985 m, South-West","√873 m, South-West","√954 m, South-West",A,"Setting R = (0, 0): R=(0, 0), P=(-10, 0), Q=(-10, -11), T=(-10, -20), U=(-10, -27). Vector R→U = (-10, -27), so shortest distance = √((-10)² + (-27)²) = √829 m and direction is South-West."
+93,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 14 m straight, then turns left. Walks 5 m straight, then turns right. Walks 8 m straight, then turns left. Walks 14 m straight, then turns left. Walks 7 m straight, then turns left. Finally walks 10 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√356 m, North-West","20 m, North-West","√306 m, North-West","√346 m, North-West","√370 m, North-West",C,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-9, 15). Shortest distance = √((-9)² + (15)²) = √306 = √306 m. Direction from O to P is North-West."
+94,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A $(d) B means A is d m East of B; A #(d) B means A is d m South
+of B; A %(d) B means A is d m West of B.
+
+Given: Q #(7) S, U $(7) Q, P #(5) U, R %(13) P.
+
+Find the shortest distance and direction of R with respect to S.","√244 m, South-West","√208 m, South-West","√288 m, South-West","15 m, South-West","√180 m, South-West",E,"Setting S = (0, 0): S=(0, 0), Q=(0, -7), U=(7, -7), P=(7, -12), R=(-6, -12). Vector S→R = (-6, -12), so shortest distance = √((-6)² + (-12)²) = √180 m and direction is South-West."
+95,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing West. Walks 6 m straight, then turns right. Walks 5 m straight, then turns left. Walks 6 m straight, then turns right. Walks 8 m straight, then turns left. Walks 6 m straight, then turns left. Finally walks 5 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√522 m, North-West","√388 m, North-West","√464 m, North-West","√584 m, North-West","√442 m, North-West",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (-18, 8). Shortest distance = √((-18)² + (8)²) = √388 = √388 m. Direction from O to P is North-West."
+96,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A #(d) B means A is d m South of B; A %(d) B means A is d m West of B; A @(d) B means A is d m North
+of B; A $(d) B means A is d m East of B.
+
+Given: S #(11) Q, R $(8) S, P $(8) R, T #(12) P.
+
+Find the shortest distance and direction of T with respect to Q.","√970 m, South-East","√785 m, South-East","√1013 m, South-East","√890 m, South-East","√929 m, South-East",B,"Setting Q = (0, 0): Q=(0, 0), S=(0, -11), R=(8, -11), P=(16, -11), T=(16, -23). Vector Q→T = (16, -23), so shortest distance = √((16)² + (-23)²) = √785 m and direction is South-East."
+97,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing North. Walks 13 m straight, then turns right. Walks 7 m straight, then turns right. Walks 13 m straight, then turns left. Walks 7 m straight, then turns right. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√305 m, South-East","√205 m, South-East","√265 m, South-East","√221 m, South-East","√241 m, South-East",B,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (14, -3). Shortest distance = √((14)² + (-3)²) = √205 = √205 m. Direction from O to P is South-East."
+98,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A %(d) B means A is d m West of B; A $(d) B means A is d m East of B; A #(d) B means A is d m South of
+B; A @(d) B means A is d m North of B.
+
+Given: U $(4) T, Q %(7) U, S %(6) Q, R %(7) S.
+
+Find the shortest distance and direction of R with respect to T.","16 m, West","22 m, West","20 m, West","21 m, West","19 m, West",A,"Setting T = (0, 0): T=(0, 0), U=(4, 0), Q=(-3, 0), S=(-9, 0), R=(-16, 0). Vector T→R = (-16, 0), so shortest distance = √((-16)² + (0)²) = 16 m and direction is West."
+99,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"A person starts at Point O facing South. Walks 10 m straight, then turns left. Walks 12 m straight, then turns right. Walks 14 m straight, then turns left. Walks 5 m straight, then turns right. Walks 7 m straight, then turns right. Finally walks 3 m straight to reach Point P.
+
+What is the shortest distance and direction of Point P with respect to Point O?","√1157 m, South-East","√1285 m, South-East","√1249 m, South-East","√1217 m, South-East","√1313 m, South-East",A,"Taking Point O as (0, 0) with East = +x, North = +y, final position P = (14, -31). Shortest distance = √((14)² + (-31)²) = √1157 = √1157 m. Direction from O to P is South-East."
+100,wr-reas-direction-sense,Direction Sense & Coded Directions,Hard,,"Directions: A @(d) B means A is d m North of B; A %(d) B means A is d m West of B; A #(d) B means A is d m South
+of B; A $(d) B means A is d m East of B.
+
+Given: Q $(15) T, R $(13) Q, U $(4) R, S @(11) U.
+
+Find the shortest distance and direction of S with respect to T.","√1346 m, North-East","√1417 m, North-East","√1145 m, North-East","√1565 m, North-East","√1490 m, North-East",C,"Setting T = (0, 0): T=(0, 0), Q=(15, 0), R=(28, 0), U=(32, 0), S=(32, 11). Vector T→S = (32, 11), so shortest distance = √((32)² + (11)²) = √1145 m and direction is North-East."

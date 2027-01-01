@@ -1,0 +1,601 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = Y is father of X; X & Y = Y is mother of X; X * Y = Y is brother of X; X @ Y = Y is sister of X; X $ Y
+= Y is husband of X; X # Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: E $ J , R & E , J % T , P @ R
+
+How is T related to P?",Grandson,Paternal Uncle,Father-in-law,Maternal Grandfather,Paternal Grandfather,E,"T(+) is father of J(+); J(+) is husband of E(-); E(-) is mother of R(-), sister of P. So J is father of P, making T Paternal Grandfather of P."
+2,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X % Y = X is mother of Y; X # Y = X is brother of Y; X $ Y = X is sister of Y; X & Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: N % M $ D * P # U
+
+How is M related to U?",Grandmother,Mother,Sister-in-law,Paternal Aunt,Maternal Aunt,D,M(-) is sister of D(+); D(+) is father of P(+) who is brother of U. Therefore M is the sister of U's father — Paternal Aunt.
+3,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = X is father of Y; X * Y = X is mother of Y; X $ Y = X is brother of Y; X % Y = X is sister of Y; X # Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: U @ T , S % F , F # C , T * S
+
+How is U related to F?",Father-in-law,Paternal Grandfather,Maternal Uncle,Brother-in-law,Maternal Grandfather,E,"U(+) is father of T(-); T(-) is mother of S(-), who is sister of F(+). Thus T is mother of F, making U Maternal Grandfather of F."
+4,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = Y is father of X; X * Y = Y is mother of X; X $ Y = Y is brother of X; X # Y = Y is sister of X; X + Y
+= Y is husband of X; X @ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: S $ N , F $ G , R & S , N * F
+
+How is G related to N?",Maternal Uncle,Nephew,Paternal Uncle,Brother-in-law,Father,A,"G(+) is brother of F(-), who is mother of N(+). Therefore G is N's Maternal Uncle."
+5,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X & Y = X is mother of Y; X # Y = X is brother of Y; X @ Y = X is sister of Y; X + Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: G # V , Q $ G , R @ J , V * R
+
+How is Q related to V?",Daughter-in-law,Mother-in-law,Aunt,Sister-in-law,Cousin,D,"Q(-) is wife of G(+), and G(+) is brother of V(+). Hence Q is V's Sister-in-law."
+6,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X % Y = X is mother of Y; X $ Y = X is brother of Y; X & Y = X is sister of Y; X * Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: N * A & C % F $ J
+
+How is N related to C?",Son-in-law,Father-in-law,Maternal Uncle,Cousin,Brother-in-law,E,"N(+) is husband of A(-), who is sister of C(-). Hence N is C's Brother-in-law."
+7,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X # Y = Y is mother of X; X % Y = Y is brother of X; X * Y = Y is sister of X; X & Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: J # A , A % L , R $ C , L + R
+
+How is C related to L?",Paternal Uncle,Father-in-law,Brother-in-law,Maternal Grandfather,Grandfather,B,"C(+) is father of R(-), and R(-) is wife of L(+). Therefore C is L's Father-in-law."
+8,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X @ Y = X is mother of Y; X & Y = X is brother of Y; X $ Y = X is sister of Y; X % Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: A @ J % L $ K + S
+
+How is A related to L?",Maternal Aunt,Paternal Grandmother,Mother-in-law,Aunt,Sister-in-law,C,"A(-) is mother of J(+), and J(+) is husband of L(-). Therefore A is L's Mother-in-law."
+9,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X $ Y = X is mother of Y; X # Y = X is brother of Y; X @ Y = X is sister of Y; X & Y
+= X is husband of Y; X % Y = X is wife of Y.
+
+Expression: B $ U , K & B , N + K , U @ J
+
+How is N related to J?",Grandson,Paternal Uncle,Paternal Grandfather,Maternal Grandfather,Father-in-law,C,"N(+) is father of K(+); K(+) is husband of B(-); B(-) is mother of U(-), sister of J. So K is father of J, making N Paternal Grandfather of J."
+10,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = Y is father of X; X @ Y = Y is mother of X; X $ Y = Y is brother of X; X # Y = Y is sister of X; X & Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: L # T , T @ F , J % L , P $ J
+
+How is T related to P?",Paternal Aunt,Mother,Maternal Aunt,Sister-in-law,Grandmother,A,T(-) is sister of L(+); L(+) is father of J(+) who is brother of P. Therefore T is the sister of P's father — Paternal Aunt.
+11,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X & Y = X is mother of Y; X $ Y = X is brother of Y; X # Y = X is sister of Y; X @ Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: R @ M , L * N , H # R , N & H
+
+How is L related to R?",Maternal Grandfather,Maternal Uncle,Brother-in-law,Father-in-law,Paternal Grandfather,A,"L(+) is father of N(-); N(-) is mother of H(-), who is sister of R(+). Thus N is mother of R, making L Maternal Grandfather of R."
+12,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X & Y = X is mother of Y; X $ Y = X is brother of Y; X + Y = X is sister of Y; X % Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: P $ S & N $ A # E
+
+How is P related to N?",Nephew,Father,Maternal Uncle,Paternal Uncle,Brother-in-law,C,"P(+) is brother of S(-), who is mother of N(+). Therefore P is N's Maternal Uncle."
+13,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X @ Y = Y is mother of X; X * Y = Y is brother of X; X % Y = Y is sister of X; X + Y
+= Y is husband of X; X & Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: B % A , F * J , J & P , A $ F
+
+How is P related to F?",Aunt,Cousin,Daughter-in-law,Sister-in-law,Mother-in-law,D,"P(-) is wife of J(+), and J(+) is brother of F(+). Hence P is F's Sister-in-law."
+14,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X + Y = X is mother of Y; X @ Y = X is brother of Y; X % Y = X is sister of Y; X * Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: T * J % P + F @ Q
+
+How is T related to P?",Maternal Uncle,Father-in-law,Son-in-law,Brother-in-law,Cousin,D,"T(+) is husband of J(-), who is sister of P(-). Hence T is P's Brother-in-law."
+15,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X + Y = X is mother of Y; X * Y = X is brother of Y; X $ Y = X is sister of Y; X @ Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: B * T , P % S , T + Q , S & B
+
+How is P related to B?",Brother-in-law,Paternal Uncle,Maternal Grandfather,Grandfather,Father-in-law,E,"P(+) is father of S(-), and S(-) is wife of B(+). Therefore P is B's Father-in-law."
+16,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = Y is father of X; X @ Y = Y is mother of X; X & Y = Y is brother of X; X % Y = Y is sister of X; X +
+Y = Y is husband of X; X $ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: C @ A , S + C , J % S , F # J
+
+How is A related to S?",Sister-in-law,Aunt,Mother-in-law,Maternal Aunt,Paternal Grandmother,C,"A(-) is mother of C(+), and C(+) is husband of S(-). Therefore A is S's Mother-in-law."
+17,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X % Y = X is mother of Y; X $ Y = X is brother of Y; X + Y = X is sister of Y; X # Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: K + H , T * N , F % K , N # F
+
+How is T related to H?",Grandson,Maternal Grandfather,Paternal Uncle,Father-in-law,Paternal Grandfather,E,"T(+) is father of N(+); N(+) is husband of F(-); F(-) is mother of K(-), sister of H. So N is father of H, making T Paternal Grandfather of H."
+18,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X # Y = X is mother of Y; X & Y = X is brother of Y; X $ Y = X is sister of Y; X + Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: D # A $ U % R & J
+
+How is A related to J?",Maternal Aunt,Paternal Aunt,Mother,Sister-in-law,Grandmother,B,A(-) is sister of U(+); U(+) is father of R(+) who is brother of J. Therefore A is the sister of J's father — Paternal Aunt.
+19,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X # Y = Y is mother of X; X @ Y = Y is brother of X; X % Y = Y is sister of X; X * Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: Q % M , R $ F , M # R , L * Q
+
+How is F related to Q?",Brother-in-law,Father-in-law,Maternal Uncle,Paternal Grandfather,Maternal Grandfather,E,"F(+) is father of R(-); R(-) is mother of M(-), who is sister of Q(+). Thus R is mother of Q, making F Maternal Grandfather of Q."
+20,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X * Y = X is mother of Y; X # Y = X is brother of Y; X @ Y = X is sister of Y; X % Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: S # M * T # D & V
+
+How is S related to T?",Nephew,Paternal Uncle,Maternal Uncle,Brother-in-law,Father,C,"S(+) is brother of M(-), who is mother of T(+). Therefore S is T's Maternal Uncle."
+21,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X & Y = X is mother of Y; X $ Y = X is brother of Y; X % Y = X is sister of Y; X @ Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: B % J , A + B , Q $ A , V * Q
+
+How is V related to A?",Mother-in-law,Cousin,Sister-in-law,Aunt,Daughter-in-law,C,"V(-) is wife of Q(+), and Q(+) is brother of A(+). Hence V is A's Sister-in-law."
+22,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X # Y = Y is mother of X; X % Y = Y is brother of X; X * Y = Y is sister of X; X @ Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: N % H , V @ R , H # S , S * V
+
+How is R related to S?",Cousin,Maternal Uncle,Brother-in-law,Father-in-law,Son-in-law,C,"R(+) is husband of V(-), who is sister of S(-). Hence R is S's Brother-in-law."
+23,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = X is father of Y; X @ Y = X is mother of Y; X * Y = X is brother of Y; X + Y = X is sister of Y; X & Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: C # D , D * K , U $ C , K @ N
+
+How is U related to D?",Brother-in-law,Grandfather,Paternal Uncle,Maternal Grandfather,Father-in-law,E,"U(+) is father of C(-), and C(-) is wife of D(+). Therefore U is D's Father-in-law."
+24,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X * Y = X is mother of Y; X + Y = X is brother of Y; X # Y = X is sister of Y; X & Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: E * Q & L # K % D
+
+How is E related to L?",Sister-in-law,Mother-in-law,Paternal Grandmother,Maternal Aunt,Aunt,B,"E(-) is mother of Q(+), and Q(+) is husband of L(-). Therefore E is L's Mother-in-law."
+25,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = Y is father of X; X % Y = Y is mother of X; X + Y = Y is brother of X; X @ Y = Y is sister of X; X #
+Y = Y is husband of X; X * Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: A % S , S # F , H @ A , F & D
+
+How is D related to H?",Maternal Grandfather,Grandson,Paternal Uncle,Paternal Grandfather,Father-in-law,D,"D(+) is father of F(+); F(+) is husband of S(-); S(-) is mother of A(-), sister of H. So F is father of H, making D Paternal Grandfather of H."
+26,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X # Y = X is mother of Y; X + Y = X is brother of Y; X & Y = X is sister of Y; X % Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: K # B & M * U + P
+
+How is B related to P?",Mother,Sister-in-law,Paternal Aunt,Grandmother,Maternal Aunt,C,B(-) is sister of M(+); M(+) is father of U(+) who is brother of P. Therefore B is the sister of P's father — Paternal Aunt.
+27,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X & Y = X is mother of Y; X * Y = X is brother of Y; X % Y = X is sister of Y; X $ Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: B $ M , Q & L , C # Q , L % B
+
+How is C related to B?",Maternal Grandfather,Paternal Grandfather,Maternal Uncle,Brother-in-law,Father-in-law,A,"C(+) is father of Q(-); Q(-) is mother of L(-), who is sister of B(+). Thus Q is mother of B, making C Maternal Grandfather of B."
+28,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = Y is father of X; X % Y = Y is mother of X; X # Y = Y is brother of X; X $ Y = Y is sister of X; X + Y
+= Y is husband of X; X @ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: F # H , Q # J , V * Q , J % F
+
+How is H related to J?",Maternal Uncle,Paternal Uncle,Nephew,Brother-in-law,Father,A,"H(+) is brother of F(-), who is mother of J(+). Therefore H is J's Maternal Uncle."
+29,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X @ Y = X is mother of Y; X $ Y = X is brother of Y; X # Y = X is sister of Y; X % Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: L # F , S $ V , V + L , H & S
+
+How is H related to V?",Aunt,Cousin,Daughter-in-law,Mother-in-law,Sister-in-law,E,"H(-) is wife of S(+), and S(+) is brother of V(+). Hence H is V's Sister-in-law."
+30,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X & Y = X is mother of Y; X * Y = X is brother of Y; X # Y = X is sister of Y; X $ Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: H $ M # J & U * N
+
+How is H related to J?",Father-in-law,Cousin,Brother-in-law,Maternal Uncle,Son-in-law,C,"H(+) is husband of M(-), who is sister of J(-). Hence H is J's Brother-in-law."
+31,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = Y is father of X; X % Y = Y is mother of X; X * Y = Y is brother of X; X # Y = Y is sister of X; X $ Y
+= Y is husband of X; X @ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: K @ M , A * K , M & B , D % A
+
+How is B related to K?",Brother-in-law,Grandfather,Father-in-law,Paternal Uncle,Maternal Grandfather,C,"B(+) is father of M(-), and M(-) is wife of K(+). Therefore B is K's Father-in-law."
+32,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = X is father of Y; X # Y = X is mother of Y; X $ Y = X is brother of Y; X % Y = X is sister of Y; X & Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: C # R & H % S @ N
+
+How is C related to H?",Paternal Grandmother,Aunt,Maternal Aunt,Mother-in-law,Sister-in-law,D,"C(-) is mother of R(+), and R(+) is husband of H(-). Therefore C is H's Mother-in-law."
+33,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X + Y = X is mother of Y; X % Y = X is brother of Y; X @ Y = X is sister of Y; X $ Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: V $ J , D # V , J + C , C @ H
+
+How is D related to H?",Grandson,Maternal Grandfather,Paternal Grandfather,Paternal Uncle,Father-in-law,C,"D(+) is father of V(+); V(+) is husband of J(-); J(-) is mother of C(-), sister of H. So V is father of H, making D Paternal Grandfather of H."
+34,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = Y is father of X; X & Y = Y is mother of X; X * Y = Y is brother of X; X # Y = Y is sister of X; X $ Y
+= Y is husband of X; X % Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: D # P , H + D , P & L , N * H
+
+How is P related to N?",Grandmother,Paternal Aunt,Mother,Sister-in-law,Maternal Aunt,B,P(-) is sister of D(+); D(+) is father of H(+) who is brother of N. Therefore P is the sister of N's father — Paternal Aunt.
+35,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X @ Y = X is mother of Y; X + Y = X is brother of Y; X * Y = X is sister of Y; X # Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: R * S , J % C , S # V , C @ R
+
+How is J related to S?",Maternal Grandfather,Father-in-law,Maternal Uncle,Paternal Grandfather,Brother-in-law,A,"J(+) is father of C(-); C(-) is mother of R(-), who is sister of S(+). Thus C is mother of S, making J Maternal Grandfather of S."
+36,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X % Y = X is mother of Y; X + Y = X is brother of Y; X $ Y = X is sister of Y; X @ Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: H + F % G + K # Q
+
+How is H related to G?",Paternal Uncle,Maternal Uncle,Father,Nephew,Brother-in-law,B,"H(+) is brother of F(-), who is mother of G(+). Therefore H is G's Maternal Uncle."
+37,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = Y is father of X; X # Y = Y is mother of X; X & Y = Y is brother of X; X * Y = Y is sister of X; X + Y
+= Y is husband of X; X $ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: J @ F , S * J , F & U , U $ R
+
+How is R related to F?",Sister-in-law,Mother-in-law,Cousin,Daughter-in-law,Aunt,A,"R(-) is wife of U(+), and U(+) is brother of F(+). Hence R is F's Sister-in-law."
+38,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X @ Y = X is mother of Y; X # Y = X is brother of Y; X % Y = X is sister of Y; X +
+Y = X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: C + H % V @ L # G
+
+How is C related to V?",Father-in-law,Brother-in-law,Cousin,Son-in-law,Maternal Uncle,B,"C(+) is husband of H(-), who is sister of V(-). Hence C is V's Brother-in-law."
+39,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X $ Y = X is mother of Y; X % Y = X is brother of Y; X @ Y = X is sister of Y; X * Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: V $ D , T % V , C & T , Q + C
+
+How is Q related to T?",Maternal Grandfather,Brother-in-law,Grandfather,Father-in-law,Paternal Uncle,D,"Q(+) is father of C(-), and C(-) is wife of T(+). Therefore Q is T's Father-in-law."
+40,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = Y is father of X; X + Y = Y is mother of X; X $ Y = Y is brother of X; X & Y = Y is sister of X; X @ Y
+= Y is husband of X; X # Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: T @ J , E % F , J + V , F & T
+
+How is V related to T?",Paternal Grandmother,Sister-in-law,Maternal Aunt,Aunt,Mother-in-law,E,"V(-) is mother of J(+), and J(+) is husband of T(-). Therefore V is T's Mother-in-law."
+41,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = X is father of Y; X % Y = X is mother of Y; X @ Y = X is brother of Y; X + Y = X is sister of Y; X & Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: J + M , T % J , U & T , E $ U
+
+How is E related to M?",Grandson,Paternal Grandfather,Paternal Uncle,Father-in-law,Maternal Grandfather,B,"E(+) is father of U(+); U(+) is husband of T(-); T(-) is mother of J(-), sister of M. So U is father of M, making E Paternal Grandfather of M."
+42,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X % Y = X is mother of Y; X @ Y = X is brother of Y; X & Y = X is sister of Y; X # Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: T % R & M * U @ V
+
+How is R related to V?",Paternal Aunt,Maternal Aunt,Sister-in-law,Grandmother,Mother,A,R(-) is sister of M(+); M(+) is father of U(+) who is brother of V. Therefore R is the sister of V's father — Paternal Aunt.
+43,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X + Y = Y is mother of X; X % Y = Y is brother of X; X @ Y = Y is sister of X; X & Y
+= Y is husband of X; X # Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: A @ M , E $ G , M + E , F & A
+
+How is G related to A?",Father-in-law,Brother-in-law,Paternal Grandfather,Maternal Grandfather,Maternal Uncle,D,"G(+) is father of E(-); E(-) is mother of M(-), who is sister of A(+). Thus E is mother of A, making G Maternal Grandfather of A."
+44,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = X is father of Y; X + Y = X is mother of Y; X % Y = X is brother of Y; X $ Y = X is sister of Y; X & Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: F % A + P % J @ N
+
+How is F related to P?",Father,Paternal Uncle,Nephew,Brother-in-law,Maternal Uncle,E,"F(+) is brother of A(-), who is mother of P(+). Therefore F is P's Maternal Uncle."
+45,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X @ Y = X is mother of Y; X # Y = X is brother of Y; X % Y = X is sister of Y; X &
+Y = X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: J + S , V $ U , S % B , U # J
+
+How is V related to J?",Daughter-in-law,Aunt,Cousin,Mother-in-law,Sister-in-law,E,"V(-) is wife of U(+), and U(+) is brother of J(+). Hence V is J's Sister-in-law."
+46,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = Y is father of X; X + Y = Y is mother of X; X % Y = Y is brother of X; X $ Y = Y is sister of X; X # Y
+= Y is husband of X; X @ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: D % E , S # V , E + A , A $ S
+
+How is V related to A?",Brother-in-law,Father-in-law,Cousin,Maternal Uncle,Son-in-law,A,"V(+) is husband of S(-), who is sister of A(-). Hence V is A's Brother-in-law."
+47,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X # Y = X is mother of Y; X & Y = X is brother of Y; X + Y = X is sister of Y; X % Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: V @ M , B # Q , M & B , A * V
+
+How is A related to M?",Brother-in-law,Grandfather,Paternal Uncle,Father-in-law,Maternal Grandfather,D,"A(+) is father of V(-), and V(-) is wife of M(+). Therefore A is M's Father-in-law."
+48,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X # Y = X is mother of Y; X & Y = X is brother of Y; X % Y = X is sister of Y; X @
+Y = X is husband of Y; X * Y = X is wife of Y.
+
+Expression: N # F @ G % B + E
+
+How is N related to G?",Aunt,Paternal Grandmother,Mother-in-law,Sister-in-law,Maternal Aunt,C,"N(-) is mother of F(+), and F(+) is husband of G(-). Therefore N is G's Mother-in-law."
+49,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = Y is father of X; X @ Y = Y is mother of X; X $ Y = Y is brother of X; X # Y = Y is sister of X; X & Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: U @ E , T % S , F # U , E & T
+
+How is S related to F?",Grandson,Paternal Uncle,Paternal Grandfather,Father-in-law,Maternal Grandfather,C,"S(+) is father of T(+); T(+) is husband of E(-); E(-) is mother of U(-), sister of F. So T is father of F, making S Paternal Grandfather of F."
+50,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = X is father of Y; X # Y = X is mother of Y; X % Y = X is brother of Y; X * Y = X is sister of Y; X $ Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: L # N * R @ T % C
+
+How is N related to C?",Grandmother,Paternal Aunt,Mother,Sister-in-law,Maternal Aunt,B,N(-) is sister of R(+); R(+) is father of T(+) who is brother of C. Therefore N is the sister of C's father — Paternal Aunt.
+51,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = X is father of Y; X * Y = X is mother of Y; X # Y = X is brother of Y; X % Y = X is sister of Y; X & Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: S * N , H & V , G $ S , N % H
+
+How is G related to H?",Paternal Grandfather,Father-in-law,Maternal Uncle,Brother-in-law,Maternal Grandfather,E,"G(+) is father of S(-); S(-) is mother of N(-), who is sister of H(+). Thus S is mother of H, making G Maternal Grandfather of H."
+52,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X + Y = Y is mother of X; X @ Y = Y is brother of X; X % Y = Y is sister of X; X & Y
+= Y is husband of X; X * Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: S @ R , M $ N , N @ L , L + S
+
+How is R related to L?",Brother-in-law,Maternal Uncle,Paternal Uncle,Father,Nephew,B,"R(+) is brother of S(-), who is mother of L(+). Therefore R is L's Maternal Uncle."
+53,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X * Y = X is mother of Y; X + Y = X is brother of Y; X # Y = X is sister of Y; X & Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: M # N , L $ K , K + Q , Q % M
+
+How is L related to Q?",Sister-in-law,Cousin,Daughter-in-law,Aunt,Mother-in-law,A,"L(-) is wife of K(+), and K(+) is brother of Q(+). Hence L is Q's Sister-in-law."
+54,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X & Y = X is mother of Y; X # Y = X is brother of Y; X * Y = X is sister of Y; X + Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: F + M * U & G # V
+
+How is F related to U?",Father-in-law,Cousin,Brother-in-law,Son-in-law,Maternal Uncle,C,"F(+) is husband of M(-), who is sister of U(-). Hence F is U's Brother-in-law."
+55,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = Y is father of X; X @ Y = Y is mother of X; X & Y = Y is brother of X; X * Y = Y is sister of X; X $ Y
+= Y is husband of X; X % Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: N % E , J @ D , D & N , E + G
+
+How is G related to N?",Brother-in-law,Maternal Grandfather,Father-in-law,Grandfather,Paternal Uncle,C,"G(+) is father of E(-), and E(-) is wife of N(+). Therefore G is N's Father-in-law."
+56,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X $ Y = X is mother of Y; X # Y = X is brother of Y; X % Y = X is sister of Y; X @ Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: L $ A @ H % E & N
+
+How is L related to H?",Aunt,Mother-in-law,Maternal Aunt,Sister-in-law,Paternal Grandmother,B,"L(-) is mother of A(+), and A(+) is husband of H(-). Therefore L is H's Mother-in-law."
+57,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = X is father of Y; X $ Y = X is mother of Y; X & Y = X is brother of Y; X * Y = X is sister of Y; X % Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: T % E , E $ F , G @ T , F * V
+
+How is G related to V?",Grandson,Paternal Grandfather,Paternal Uncle,Father-in-law,Maternal Grandfather,B,"G(+) is father of T(+); T(+) is husband of E(-); E(-) is mother of F(-), sister of V. So T is father of V, making G Paternal Grandfather of V."
+58,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = Y is father of X; X & Y = Y is mother of X; X % Y = Y is brother of X; X @ Y = Y is sister of X; X $ Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: C @ F , K % A , A * C , F & H
+
+How is F related to K?",Sister-in-law,Paternal Aunt,Maternal Aunt,Grandmother,Mother,B,F(-) is sister of C(+); C(+) is father of A(+) who is brother of K. Therefore F is the sister of K's father — Paternal Aunt.
+59,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X + Y = X is mother of Y; X & Y = X is brother of Y; X # Y = X is sister of Y; X % Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: L % B , H + Q , Q # L , C * H
+
+How is C related to L?",Father-in-law,Brother-in-law,Paternal Grandfather,Maternal Uncle,Maternal Grandfather,E,"C(+) is father of H(-); H(-) is mother of Q(-), who is sister of L(+). Thus H is mother of L, making C Maternal Grandfather of L."
+60,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X # Y = X is mother of Y; X * Y = X is brother of Y; X + Y = X is sister of Y; X $ Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: B * A # E * K % H
+
+How is B related to E?",Nephew,Maternal Uncle,Father,Paternal Uncle,Brother-in-law,B,"B(+) is brother of A(-), who is mother of E(+). Therefore B is E's Maternal Uncle."
+61,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = Y is father of X; X * Y = Y is mother of X; X # Y = Y is brother of X; X & Y = Y is sister of X; X @ Y
+= Y is husband of X; X $ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: T & R , F $ B , R % J , J # F
+
+How is B related to J?",Aunt,Mother-in-law,Cousin,Sister-in-law,Daughter-in-law,D,"B(-) is wife of F(+), and F(+) is brother of J(+). Hence B is J's Sister-in-law."
+62,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X + Y = X is mother of Y; X $ Y = X is brother of Y; X # Y = X is sister of Y; X * Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: H * D # B + G $ E
+
+How is H related to B?",Son-in-law,Father-in-law,Cousin,Brother-in-law,Maternal Uncle,D,"H(+) is husband of D(-), who is sister of B(-). Hence H is B's Brother-in-law."
+63,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = X is father of Y; X & Y = X is mother of Y; X + Y = X is brother of Y; X * Y = X is sister of Y; X # Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: B @ U , A & F , D + A , U $ D
+
+How is B related to D?",Maternal Grandfather,Grandfather,Paternal Uncle,Brother-in-law,Father-in-law,E,"B(+) is father of U(-), and U(-) is wife of D(+). Therefore B is D's Father-in-law."
+64,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X * Y = Y is mother of X; X % Y = Y is brother of X; X # Y = Y is sister of X; X & Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: U $ M , P & L , L * D , M # P
+
+How is D related to P?",Paternal Grandmother,Sister-in-law,Maternal Aunt,Aunt,Mother-in-law,E,"D(-) is mother of L(+), and L(+) is husband of P(-). Therefore D is P's Mother-in-law."
+65,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X % Y = X is mother of Y; X * Y = X is brother of Y; X + Y = X is sister of Y; X & Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: D + C , G & E , E % D , L # G
+
+How is L related to C?",Paternal Grandfather,Maternal Grandfather,Grandson,Paternal Uncle,Father-in-law,A,"L(+) is father of G(+); G(+) is husband of E(-); E(-) is mother of D(-), sister of C. So G is father of C, making L Paternal Grandfather of C."
+66,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X @ Y = X is mother of Y; X # Y = X is brother of Y; X % Y = X is sister of Y; X $ Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: L @ R % H * A # Q
+
+How is R related to Q?",Mother,Grandmother,Paternal Aunt,Maternal Aunt,Sister-in-law,C,R(-) is sister of H(+); H(+) is father of A(+) who is brother of Q. Therefore R is the sister of Q's father — Paternal Aunt.
+67,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = Y is father of X; X & Y = Y is mother of X; X + Y = Y is brother of X; X $ Y = Y is sister of X; X % Y
+= Y is husband of X; X # Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: M @ E , C $ P , P & M , J % C
+
+How is E related to C?",Brother-in-law,Maternal Grandfather,Father-in-law,Maternal Uncle,Paternal Grandfather,B,"E(+) is father of M(-); M(-) is mother of P(-), who is sister of C(+). Thus M is mother of C, making E Maternal Grandfather of C."
+68,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X * Y = X is mother of Y; X # Y = X is brother of Y; X @ Y = X is sister of Y; X + Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: H # L * D # U % Q
+
+How is H related to D?",Nephew,Brother-in-law,Maternal Uncle,Paternal Uncle,Father,C,"H(+) is brother of L(-), who is mother of D(+). Therefore H is D's Maternal Uncle."
+69,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X * Y = X is mother of Y; X % Y = X is brother of Y; X & Y = X is sister of Y; X $ Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: B # L , A & E , Q + A , L % Q
+
+How is B related to Q?",Mother-in-law,Cousin,Sister-in-law,Aunt,Daughter-in-law,C,"B(-) is wife of L(+), and L(+) is brother of Q(+). Hence B is Q's Sister-in-law."
+70,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = Y is father of X; X & Y = Y is mother of X; X # Y = Y is brother of X; X % Y = Y is sister of X; X @ Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: S # U , L % P , U & L , P @ F
+
+How is F related to L?",Son-in-law,Father-in-law,Brother-in-law,Maternal Uncle,Cousin,C,"F(+) is husband of P(-), who is sister of L(-). Hence F is L's Brother-in-law."
+71,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X @ Y = X is mother of Y; X $ Y = X is brother of Y; X # Y = X is sister of Y; X & Y
+= X is husband of Y; X % Y = X is wife of Y.
+
+Expression: M + V , G $ C , C @ H , V % G
+
+How is M related to G?",Paternal Uncle,Father-in-law,Brother-in-law,Maternal Grandfather,Grandfather,B,"M(+) is father of V(-), and V(-) is wife of G(+). Therefore M is G's Father-in-law."
+72,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = X is father of Y; X % Y = X is mother of Y; X + Y = X is brother of Y; X * Y = X is sister of Y; X # Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: G % B # T * E $ C
+
+How is G related to T?",Aunt,Sister-in-law,Mother-in-law,Paternal Grandmother,Maternal Aunt,C,"G(-) is mother of B(+), and B(+) is husband of T(-). Therefore G is T's Mother-in-law."
+73,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = Y is father of X; X # Y = Y is mother of X; X $ Y = Y is brother of X; X * Y = Y is sister of X; X @ Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: K # N , F * K , N @ C , C & G
+
+How is G related to F?",Paternal Uncle,Maternal Grandfather,Paternal Grandfather,Grandson,Father-in-law,C,"G(+) is father of C(+); C(+) is husband of N(-); N(-) is mother of K(-), sister of F. So C is father of F, making G Paternal Grandfather of F."
+74,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X & Y = X is mother of Y; X % Y = X is brother of Y; X * Y = X is sister of Y; X $ Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: T & J * K # R % S
+
+How is J related to S?",Grandmother,Paternal Aunt,Maternal Aunt,Mother,Sister-in-law,B,J(-) is sister of K(+); K(+) is father of R(+) who is brother of S. Therefore J is the sister of S's father — Paternal Aunt.
+75,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = X is father of Y; X + Y = X is mother of Y; X * Y = X is brother of Y; X % Y = X is sister of Y; X @ Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: P + M , E @ Q , C $ P , M % E
+
+How is C related to E?",Brother-in-law,Maternal Grandfather,Paternal Grandfather,Maternal Uncle,Father-in-law,B,"C(+) is father of P(-); P(-) is mother of M(-), who is sister of E(+). Thus P is mother of E, making C Maternal Grandfather of E."
+76,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X % Y = Y is mother of X; X & Y = Y is brother of X; X * Y = Y is sister of X; X # Y
+= Y is husband of X; X @ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: M % J , R $ D , J & P , D & M
+
+How is P related to M?",Father,Maternal Uncle,Paternal Uncle,Brother-in-law,Nephew,B,"P(+) is brother of J(-), who is mother of M(+). Therefore P is M's Maternal Uncle."
+77,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X @ Y = X is father of Y; X * Y = X is mother of Y; X $ Y = X is brother of Y; X % Y = X is sister of Y; X + Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: N % J , V # P , P $ C , C @ N
+
+How is V related to C?",Daughter-in-law,Sister-in-law,Aunt,Cousin,Mother-in-law,B,"V(-) is wife of P(+), and P(+) is brother of C(+). Hence V is C's Sister-in-law."
+78,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X $ Y = X is mother of Y; X @ Y = X is brother of Y; X * Y = X is sister of Y; X & Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: V & P * R $ F @ L
+
+How is V related to R?",Maternal Uncle,Cousin,Son-in-law,Brother-in-law,Father-in-law,D,"V(+) is husband of P(-), who is sister of R(-). Hence V is R's Brother-in-law."
+79,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X # Y = Y is mother of X; X @ Y = Y is brother of X; X & Y = Y is sister of X; X % Y
+= Y is husband of X; X * Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: K $ A , V @ N , N * K , H # V
+
+How is A related to N?",Brother-in-law,Maternal Grandfather,Paternal Uncle,Grandfather,Father-in-law,E,"A(+) is father of K(-), and K(-) is wife of N(+). Therefore A is N's Father-in-law."
+80,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X $ Y = X is mother of Y; X # Y = X is brother of Y; X * Y = X is sister of Y; X @ Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: L $ P @ F * A & Q
+
+How is L related to F?",Sister-in-law,Aunt,Mother-in-law,Maternal Aunt,Paternal Grandmother,C,"L(-) is mother of P(+), and P(+) is husband of F(-). Therefore L is F's Mother-in-law."
+81,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X + Y = X is mother of Y; X @ Y = X is brother of Y; X * Y = X is sister of Y; X # Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: S * V , H # Q , N % H , Q + S
+
+How is N related to V?",Grandson,Maternal Grandfather,Paternal Uncle,Paternal Grandfather,Father-in-law,D,"N(+) is father of H(+); H(+) is husband of Q(-); Q(-) is mother of S(-), sister of V. So H is father of V, making N Paternal Grandfather of V."
+82,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = Y is father of X; X @ Y = Y is mother of X; X + Y = Y is brother of X; X $ Y = Y is sister of X; X # Y
+= Y is husband of X; X % Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: F * K , S @ L , R + F , K $ S
+
+How is S related to R?",Mother,Sister-in-law,Maternal Aunt,Paternal Aunt,Grandmother,D,S(-) is sister of K(+); K(+) is father of F(+) who is brother of R. Therefore S is the sister of R's father — Paternal Aunt.
+83,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = X is father of Y; X # Y = X is mother of Y; X $ Y = X is brother of Y; X @ Y = X is sister of Y; X + Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: N % D , D # U , U @ M , M + V
+
+How is N related to M?",Maternal Uncle,Paternal Grandfather,Father-in-law,Brother-in-law,Maternal Grandfather,E,"N(+) is father of D(-); D(-) is mother of U(-), who is sister of M(+). Thus D is mother of M, making N Maternal Grandfather of M."
+84,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X * Y = X is mother of Y; X # Y = X is brother of Y; X @ Y = X is sister of Y; X % Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: E # Q * B # K & F
+
+How is E related to B?",Maternal Uncle,Father,Paternal Uncle,Brother-in-law,Nephew,A,"E(+) is brother of Q(-), who is mother of B(+). Therefore E is B's Maternal Uncle."
+85,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = Y is father of X; X @ Y = Y is mother of X; X & Y = Y is brother of X; X * Y = Y is sister of X; X # Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: P $ G , R + F , B * P , G & R
+
+How is F related to G?",Daughter-in-law,Mother-in-law,Cousin,Aunt,Sister-in-law,E,"F(-) is wife of R(+), and R(+) is brother of G(+). Hence F is G's Sister-in-law."
+86,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X @ Y = X is mother of Y; X $ Y = X is brother of Y; X * Y = X is sister of Y; X + Y
+= X is husband of Y; X % Y = X is wife of Y.
+
+Expression: A + M * V @ K $ J
+
+How is A related to V?",Maternal Uncle,Cousin,Son-in-law,Father-in-law,Brother-in-law,E,"A(+) is husband of M(-), who is sister of V(-). Hence A is V's Brother-in-law."
+87,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X $ Y = X is mother of Y; X @ Y = X is brother of Y; X * Y = X is sister of Y; X % Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: H & R , R + J , J @ L , L $ G
+
+How is H related to J?",Grandfather,Brother-in-law,Paternal Uncle,Father-in-law,Maternal Grandfather,D,"H(+) is father of R(-), and R(-) is wife of J(+). Therefore H is J's Father-in-law."
+88,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = Y is father of X; X @ Y = Y is mother of X; X % Y = Y is brother of X; X & Y = Y is sister of X; X * Y
+= Y is husband of X; X $ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: U + G , M * B , B @ A , G & M
+
+How is A related to M?",Sister-in-law,Maternal Aunt,Mother-in-law,Aunt,Paternal Grandmother,C,"A(-) is mother of B(+), and B(+) is husband of M(-). Therefore A is M's Mother-in-law."
+89,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X & Y = X is mother of Y; X # Y = X is brother of Y; X % Y = X is sister of Y; X $ Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: C & S , E + J , J $ C , S % K
+
+How is E related to K?",Paternal Grandfather,Father-in-law,Grandson,Maternal Grandfather,Paternal Uncle,A,"E(+) is father of J(+); J(+) is husband of C(-); C(-) is mother of S(-), sister of K. So J is father of K, making E Paternal Grandfather of K."
+90,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X * Y = X is mother of Y; X @ Y = X is brother of Y; X % Y = X is sister of Y; X # Y
+= X is husband of Y; X $ Y = X is wife of Y.
+
+Expression: G * F % C & R @ V
+
+How is F related to V?",Paternal Aunt,Sister-in-law,Grandmother,Mother,Maternal Aunt,A,F(-) is sister of C(+); C(+) is father of R(+) who is brother of V. Therefore F is the sister of V's father — Paternal Aunt.
+91,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X % Y = Y is father of X; X + Y = Y is mother of X; X * Y = Y is brother of X; X @ Y = Y is sister of X; X & Y
+= Y is husband of X; X # Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: G @ M , J % Q , M + J , E & G
+
+How is Q related to G?",Brother-in-law,Paternal Grandfather,Maternal Grandfather,Maternal Uncle,Father-in-law,C,"Q(+) is father of J(-); J(-) is mother of M(-), who is sister of G(+). Thus J is mother of G, making Q Maternal Grandfather of G."
+92,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = X is father of Y; X $ Y = X is mother of Y; X + Y = X is brother of Y; X * Y = X is sister of Y; X # Y
+= X is husband of Y; X @ Y = X is wife of Y.
+
+Expression: D + Q $ L + H & J
+
+How is D related to L?",Brother-in-law,Nephew,Maternal Uncle,Father,Paternal Uncle,C,"D(+) is brother of Q(-), who is mother of L(+). Therefore D is L's Maternal Uncle."
+93,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X * Y = X is father of Y; X $ Y = X is mother of Y; X @ Y = X is brother of Y; X % Y = X is sister of Y; X # Y
+= X is husband of Y; X & Y = X is wife of Y.
+
+Expression: Q & N , N @ E , E * D , D % U
+
+How is Q related to E?",Aunt,Sister-in-law,Cousin,Daughter-in-law,Mother-in-law,B,"Q(-) is wife of N(+), and N(+) is brother of E(+). Hence Q is E's Sister-in-law."
+94,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X & Y = Y is father of X; X @ Y = Y is mother of X; X # Y = Y is brother of X; X * Y = Y is sister of X; X $ Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: H @ V , L # H , A $ J , V * A
+
+How is J related to V?",Cousin,Son-in-law,Brother-in-law,Maternal Uncle,Father-in-law,C,"J(+) is husband of A(-), who is sister of V(-). Hence J is V's Brother-in-law."
+95,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X @ Y = X is mother of Y; X $ Y = X is brother of Y; X % Y = X is sister of Y; X & Y
+= X is husband of Y; X # Y = X is wife of Y.
+
+Expression: H @ J , M # G , F + M , G $ H
+
+How is F related to G?",Grandfather,Father-in-law,Brother-in-law,Maternal Grandfather,Paternal Uncle,B,"F(+) is father of M(-), and M(-) is wife of G(+). Therefore F is G's Father-in-law."
+96,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X $ Y = X is father of Y; X & Y = X is mother of Y; X # Y = X is brother of Y; X * Y = X is sister of Y; X @ Y
+= X is husband of Y; X + Y = X is wife of Y.
+
+Expression: L & G @ B * T $ S
+
+How is L related to B?",Sister-in-law,Mother-in-law,Maternal Aunt,Paternal Grandmother,Aunt,B,"L(-) is mother of G(+), and G(+) is husband of B(-). Therefore L is B's Mother-in-law."
+97,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = Y is father of X; X % Y = Y is mother of X; X * Y = Y is brother of X; X # Y = Y is sister of X; X @ Y
+= Y is husband of X; X $ Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: P % V , A + T , V @ A , H # P
+
+How is T related to H?",Paternal Grandfather,Paternal Uncle,Father-in-law,Maternal Grandfather,Grandson,A,"T(+) is father of A(+); A(+) is husband of V(-); V(-) is mother of P(-), sister of H. So A is father of H, making T Paternal Grandfather of H."
+98,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = X is father of Y; X + Y = X is mother of Y; X @ Y = X is brother of Y; X $ Y = X is sister of Y; X % Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: T + Q $ D # N @ S
+
+How is Q related to S?",Grandmother,Mother,Sister-in-law,Paternal Aunt,Maternal Aunt,D,Q(-) is sister of D(+); D(+) is father of N(+) who is brother of S. Therefore Q is the sister of S's father — Paternal Aunt.
+99,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X + Y = X is father of Y; X @ Y = X is mother of Y; X & Y = X is brother of Y; X $ Y = X is sister of Y; X % Y
+= X is husband of Y; X * Y = X is wife of Y.
+
+Expression: D + M , L $ G , M @ L , G % P
+
+How is D related to G?",Father-in-law,Maternal Uncle,Maternal Grandfather,Paternal Grandfather,Brother-in-law,C,"D(+) is father of M(-); M(-) is mother of L(-), who is sister of G(+). Thus M is mother of G, making D Maternal Grandfather of G."
+100,wr-reas-coded-blood-relations,Coded Blood Relations,Hard,,"Directions: X # Y = Y is father of X; X & Y = Y is mother of X; X * Y = Y is brother of X; X % Y = Y is sister of X; X @ Y
+= Y is husband of X; X + Y = Y is wife of X. [Note: Reverse-order coding]
+
+Expression: D * L , Q * V , T # Q , V & D
+
+How is L related to V?",Paternal Uncle,Father,Nephew,Maternal Uncle,Brother-in-law,D,"L(+) is brother of D(-), who is mother of V(+). Therefore L is V's Maternal Uncle."

@@ -1,0 +1,451 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 17 4 9
+Row II: 8 11 15
+
+What is the absolute difference between the resultants of Row I and Row II?",17,13,6,21,10,B,"Row I: (17, 4) → 38; (38, 9) → 47. Row II: (8, 11) → 19; (19, 15) → 34. Final value = 13."
+2,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 10 15 6
+Row II: 18 12 19
+
+What is the sum of the resultants of Row I and Row II?",107,100,111,96,103,E,"Row I: (10, 15) → 25; (25, 6) → 56. Row II: (18, 12) → 9; (9, 19) → 47. Final value = 103."
+3,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 16 8 18
+Row II: 3 7 3
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",90,83,86,94,79,C,"Row I: (16, 8) → 11; (11, 18) → 40. Row II: (3, 7) → 17; (17, 3) → 23. Final value = 86."
+4,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 14 12 13
+Row II: 3 13 8
+
+What is the absolute difference between the resultants of Row I and Row II?",28,39,32,35,43,D,"Row I: (14, 12) → 5; (5, 13) → 31. Row II: (3, 13) → 29; (29, 8) → 66. Final value = 35."
+5,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 6 6 7
+Row II: 15 12 10
+
+What is the sum of the resultants of Row I and Row II?",60,56,45,49,52,E,"Row I: (6, 6) → 3; (3, 7) → 17. Row II: (15, 12) → 42; (42, 10) → 35. Final value = 52."
+6,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 11 7 17
+Row II: 13 17 17
+
+What is the sum of the resultants of Row I and Row II?",148,133,137,140,144,D,"Row I: (11, 7) → 25; (25, 17) → 59. Row II: (13, 17) → 47; (47, 17) → 81. Final value = 140."
+7,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 3 4 10
+Row II: 7 10 3
+
+What is the absolute difference between the resultants of Row I and Row II?",17,32,24,21,28,C,"Row I: (3, 4) → 10; (10, 10) → 3. Row II: (7, 10) → 24; (24, 3) → 27. Final value = 24."
+8,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 11 9 3
+Row II: 14 13 16
+
+What is the absolute difference between the resultants of Row I and Row II?",44,55,47,51,40,C,"Row I: (11, 9) → 20; (20, 3) → 23. Row II: (14, 13) → 27; (27, 16) → 70. Final value = 47."
+9,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 18 13 11
+Row II: 14 3 18
+
+What is the sum of the resultants of Row I and Row II?",98,102,113,105,109,D,"Row I: (18, 13) → 31; (31, 11) → 53. Row II: (14, 3) → 17; (17, 18) → 52. Final value = 105."
+10,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 8 13 8
+Row II: 4 9 13
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",125,132,136,121,128,E,"Row I: (8, 13) → 21; (21, 8) → 50. Row II: (4, 9) → 13; (13, 13) → 39. Final value = 128."
+11,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 13 12 7
+Row II: 10 19 17
+
+What is the sum of the resultants of Row I and Row II?",101,112,108,116,105,C,"Row I: (13, 12) → 38; (38, 7) → 45. Row II: (10, 19) → 29; (29, 17) → 63. Final value = 108."
+12,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 11 7 18
+Row II: 8 9 18
+
+What is the sum of the resultants of Row I and Row II?",113,124,128,117,120,E,"Row I: (11, 7) → 25; (25, 18) → 68. Row II: (8, 9) → 17; (17, 18) → 52. Final value = 120."
+13,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 4 8 16
+Row II: 17 9 12
+
+What is the sum of the resultants of Row I and Row II?",40,44,51,47,55,D,"Row I: (4, 8) → 7; (7, 16) → 30. Row II: (17, 9) → 26; (26, 12) → 17. Final value = 47."
+14,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 18 7 11
+Row II: 4 18 16
+
+What is the absolute difference between the resultants of Row I and Row II?",7,0,3,11,14,C,"Row I: (18, 7) → 25; (25, 11) → 47. Row II: (4, 18) → 17; (17, 16) → 50. Final value = 3."
+15,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 5 7 13
+Row II: 19 18 3
+
+What is the absolute difference between the resultants of Row I and Row II?",14,18,11,7,22,A,"Row I: (5, 7) → 19; (19, 13) → 45. Row II: (19, 18) → 56; (56, 3) → 59. Final value = 14."
+16,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 12 9 11
+Row II: 13 19 18
+
+What is the sum of the resultants of Row I and Row II?",163,171,160,156,167,A,"Row I: (12, 9) → 21; (21, 11) → 43. Row II: (13, 19) → 51; (51, 18) → 120. Final value = 163."
+17,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 5 7 3
+Row II: 9 4 6
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",56,63,71,67,60,B,"Row I: (5, 7) → 19; (19, 3) → 25. Row II: (9, 4) → 22; (22, 6) → 19. Final value = 63."
+18,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 9 17 8
+Row II: 12 17 9
+
+What is the sum of the resultants of Row I and Row II?",140,132,129,125,136,B,"Row I: (9, 17) → 43; (43, 8) → 94. Row II: (12, 17) → 29; (29, 9) → 38. Final value = 132."
+19,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 3 16 17
+Row II: 13 15 11
+
+What is the absolute difference between the resultants of Row I and Row II?",4,8,15,11,0,E,"Row I: (3, 16) → 22; (22, 17) → 39. Row II: (13, 15) → 28; (28, 11) → 39. Final value = 0."
+20,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 9 18 17
+Row II: 6 10 11
+
+What is the absolute difference between the resultants of Row I and Row II?",28,17,21,24,32,D,"Row I: (9, 18) → 36; (36, 17) → 53. Row II: (6, 10) → 7; (7, 11) → 29. Final value = 24."
+21,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 16 5 15
+Row II: 16 6 15
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",92,96,85,100,89,A,"Row I: (16, 5) → 21; (21, 15) → 36. Row II: (16, 6) → 13; (13, 15) → 28. Final value = 92."
+22,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 17 17 5
+Row II: 10 3 4
+
+What is the absolute difference between the resultants of Row I and Row II?",31,28,39,35,24,A,"Row I: (17, 17) → 51; (51, 5) → 61. Row II: (10, 3) → 13; (13, 4) → 30. Final value = 31."
+23,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 13 12 17
+Row II: 7 13 3
+
+What is the sum of the resultants of Row I and Row II?",94,91,102,98,87,A,"Row I: (13, 12) → 38; (38, 17) → 55. Row II: (7, 13) → 33; (33, 3) → 39. Final value = 94."
+24,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 18 19 17
+Row II: 17 7 17
+
+What is the sum of the resultants of Row I and Row II?",136,144,133,129,140,A,"Row I: (18, 19) → 37; (37, 17) → 71. Row II: (17, 7) → 31; (31, 17) → 65. Final value = 136."
+25,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 12 10 19
+Row II: 16 16 9
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",60,75,71,64,67,E,"Row I: (12, 10) → 5; (5, 19) → 43. Row II: (16, 16) → 3; (3, 9) → 12. Final value = 67."
+26,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 18 4 9
+Row II: 8 6 5
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",64,60,56,53,49,C,"Row I: (18, 4) → 17; (17, 9) → 26. Row II: (8, 6) → 5; (5, 5) → 15. Final value = 56."
+27,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 6 6 7
+Row II: 6 13 17
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",131,127,116,123,120,D,"Row I: (6, 6) → 3; (3, 7) → 17. Row II: (6, 13) → 19; (19, 17) → 53. Final value = 123."
+28,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 12 11 15
+Row II: 9 18 15
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",140,148,144,137,133,A,"Row I: (12, 11) → 23; (23, 15) → 38. Row II: (9, 18) → 36; (36, 15) → 51. Final value = 140."
+29,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 10 14 12
+Row II: 15 7 18
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",178,182,186,175,171,A,"Row I: (10, 14) → 7; (7, 12) → 26. Row II: (15, 7) → 29; (29, 18) → 76. Final value = 178."
+30,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 3 19 4
+Row II: 8 4 7
+
+What is the sum of the resultants of Row I and Row II?",104,115,107,111,100,C,"Row I: (3, 19) → 41; (41, 4) → 86. Row II: (8, 4) → 7; (7, 7) → 21. Final value = 107."
+31,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 14 7 9
+Row II: 6 3 15
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",82,75,78,86,71,C,"Row I: (14, 7) → 21; (21, 9) → 30. Row II: (6, 3) → 9; (9, 15) → 24. Final value = 78."
+32,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 4 5 7
+Row II: 17 19 9
+
+What is the absolute difference between the resultants of Row I and Row II?",49,34,45,38,41,E,"Row I: (4, 5) → 9; (9, 7) → 23. Row II: (17, 19) → 55; (55, 9) → 64. Final value = 41."
+33,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 6 10 4
+Row II: 13 8 13
+
+What is the absolute difference between the resultants of Row I and Row II?",33,37,26,22,29,E,"Row I: (6, 10) → 7; (7, 4) → 18. Row II: (13, 8) → 34; (34, 13) → 47. Final value = 29."
+34,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 10 3 5
+Row II: 13 5 11
+
+What is the absolute difference between the resultants of Row I and Row II?",26,30,15,22,19,D,"Row I: (10, 3) → 13; (13, 5) → 23. Row II: (13, 5) → 23; (23, 11) → 45. Final value = 22."
+35,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 19 4 15
+Row II: 12 11 15
+
+What is the sum of the resultants of Row I and Row II?",92,99,88,103,95,E,"Row I: (19, 4) → 42; (42, 15) → 57. Row II: (12, 11) → 23; (23, 15) → 38. Final value = 95."
+36,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 6 5 6
+Row II: 9 8 17
+
+What is the absolute difference between the resultants of Row I and Row II?",19,8,12,15,23,D,"Row I: (6, 5) → 11; (11, 6) → 28. Row II: (9, 8) → 26; (26, 17) → 43. Final value = 15."
+37,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 6 14 11
+Row II: 14 11 18
+
+What is the absolute difference between the resultants of Row I and Row II?",39,32,28,35,43,D,"Row I: (6, 14) → 11; (11, 11) → 33. Row II: (14, 11) → 25; (25, 18) → 68. Final value = 35."
+38,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 4 3 6
+Row II: 17 13 7
+
+What is the absolute difference between the resultants of Row I and Row II?",45,41,34,37,30,D,"Row I: (4, 3) → 7; (7, 6) → 20. Row II: (17, 13) → 43; (43, 7) → 57. Final value = 37."
+39,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 16 17 11
+Row II: 16 8 11
+
+What is the absolute difference between the resultants of Row I and Row II?",19,26,15,22,30,D,"Row I: (16, 17) → 33; (33, 11) → 55. Row II: (16, 8) → 11; (11, 11) → 33. Final value = 22."
+40,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 14 14 11
+Row II: 15 19 15
+
+What is the sum of the resultants of Row I and Row II?",86,90,101,97,93,E,"Row I: (14, 14) → 3; (3, 11) → 25. Row II: (15, 19) → 53; (53, 15) → 68. Final value = 93."
+41,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 11 17 18
+Row II: 8 9 18
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",209,216,212,205,220,C,"Row I: (11, 17) → 45; (45, 18) → 108. Row II: (8, 9) → 17; (17, 18) → 52. Final value = 212."
+42,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 19 7 15
+Row II: 3 5 17
+
+What is the absolute difference between the resultants of Row I and Row II?",12,16,5,9,1,E,"Row I: (19, 7) → 33; (33, 15) → 48. Row II: (3, 5) → 13; (13, 17) → 47. Final value = 1."
+43,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 19 9 6
+Row II: 3 17 5
+
+What is the absolute difference between the resultants of Row I and Row II?",15,19,26,22,30,D,"Row I: (19, 9) → 28; (28, 6) → 25. Row II: (3, 17) → 37; (37, 5) → 47. Final value = 22."
+44,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 10 17 16
+Row II: 3 10 3
+
+What is the sum of the resultants of Row I and Row II?",86,93,89,82,97,C,"Row I: (10, 17) → 27; (27, 16) → 70. Row II: (3, 10) → 16; (16, 3) → 19. Final value = 89."
+45,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 10 6 5
+Row II: 3 9 10
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",31,20,35,27,24,D,"Row I: (10, 6) → 7; (7, 5) → 17. Row II: (3, 9) → 12; (12, 10) → 5. Final value = 27."
+46,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 5 11 6
+Row II: 10 16 14
+
+What is the absolute difference between the resultants of Row I and Row II?",21,25,36,28,32,D,"Row I: (5, 11) → 27; (27, 6) → 60. Row II: (10, 16) → 9; (9, 14) → 32. Final value = 28."
+47,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 16 10 7
+Row II: 18 4 6
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",111,100,103,96,107,C,"Row I: (16, 10) → 9; (9, 7) → 23. Row II: (18, 4) → 17; (17, 6) → 40. Final value = 103."
+48,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 15 10 13
+Row II: 4 18 9
+
+What is the absolute difference between the resultants of Row I and Row II?",24,31,27,35,20,C,"Row I: (15, 10) → 40; (40, 13) → 53. Row II: (4, 18) → 17; (17, 9) → 26. Final value = 27."
+49,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 8 19 17
+Row II: 19 3 17
+
+What is the absolute difference between the resultants of Row I and Row II?",6,2,10,13,17,B,"Row I: (8, 19) → 27; (27, 17) → 61. Row II: (19, 3) → 25; (25, 17) → 59. Final value = 2."
+50,wr-reas-3row-resultant,3-Row Number Resultant (Mains),Hard,,"Directions (Left-to-right operations): (i) If an odd number is followed by a prime number, add twice the prime to the
+odd number. (ii) If an even number is followed by an even number, take their absolute difference and add 3. (iii) If
+an odd number is followed by an even number, add twice the odd number to the even number. (iv) Otherwise, add
+the two numbers.
+
+Row I: 14 3 11
+Row II: 11 14 15
+
+What is (Resultant of Row I) + 2 × (Resultant of Row II)?",149,134,138,145,141,E,"Row I: (14, 3) → 17; (17, 11) → 39. Row II: (11, 14) → 36; (36, 15) → 51. Final value = 141."

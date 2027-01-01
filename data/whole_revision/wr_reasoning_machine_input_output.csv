@@ -1,0 +1,301 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Option_E,Correct_Answer,Explanation
+1,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 1] Input: flow view unit 33 debt 71 pair 22 62 38 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",83,flow,debt,PAIR,62,B,Step III: 26 36 19 flow debt 71 62 PAIR UNIT VIEW. Counting 4th from the left gives 'flow'.
+2,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 1] Input: flow view unit 33 debt 71 pair 22 62 38 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",19,debt,PAIR,UNIT,VIEW,C,Step IV: 26 36 19 31 debt 71 FLOW PAIR UNIT VIEW. Counting 3rd from the right gives 'PAIR'.
+3,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 1] Input: flow view unit 33 debt 71 pair 22 62 38 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",67,58,64,60,62,E,"Step V: 26 36 19 31 74 DEBT FLOW PAIR UNIT VIEW. 1st = 26, 2nd = 36; sum = 62."
+4,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 1] Input: flow view unit 33 debt 71 pair 22 62 38 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",48,49,54,51,46,A,"In Step V, 1st number = 26 and 5th number = 74. |74 - 26| = 48."
+5,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 1] Input: flow view unit 33 debt 71 pair 22 62 38 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'UNIT' from the left end in Step II?",11th from left,8th from left,10th from left,7th from left,9th from left,E,Step II: 26 36 flow debt 71 pair 62 38 UNIT VIEW. 'UNIT' is at index 9 (9th from left).
+6,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 2] Input: 37 yield sign 16 debt 58 link mint 52 80 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",debt,20,YIELD,MINT,SIGN,A,Step III: 20 40 26 debt 58 link 80 MINT SIGN YIELD. Counting 4th from the left gives 'debt'.
+7,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 2] Input: 37 yield sign 16 debt 58 link mint 52 80 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",MINT,26,29,40,LINK,A,Step IV: 20 40 26 29 debt 80 LINK MINT SIGN YIELD. Counting 3rd from the right gives 'MINT'.
+8,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 2] Input: 37 yield sign 16 debt 58 link mint 52 80 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",62,58,56,65,60,E,"Step V: 20 40 26 29 40 DEBT LINK MINT SIGN YIELD. 1st = 20, 2nd = 40; sum = 60."
+9,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 2] Input: 37 yield sign 16 debt 58 link mint 52 80 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",21,26,20,18,23,C,"In Step V, 1st number = 20 and 5th number = 40. |40 - 20| = 20."
+10,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 2] Input: 37 yield sign 16 debt 58 link mint 52 80 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'SIGN' from the left end in Step II?",11th from left,7th from left,10th from left,9th from left,8th from left,D,Step II: 20 40 debt 58 link mint 52 80 SIGN YIELD. 'SIGN' is at index 9 (9th from left).
+11,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 3] Input: gold gain join 46 44 26 27 48 task sign Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",22,TASK,SIGN,46,gold,E,Step III: 30 30 22 gold gain 46 48 JOIN SIGN TASK. Counting 4th from the left gives 'gold'.
+12,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 3] Input: gold gain join 46 44 26 27 48 task sign Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",30,BANK,SAFE,JOIN,22,D,Step IV: 30 30 22 23 gain 48 GOLD JOIN SIGN TASK. Counting 3rd from the right gives 'JOIN'.
+13,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 3] Input: gold gain join 46 44 26 27 48 task sign Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",58,60,65,56,62,B,"Step V: 30 30 22 23 24 GAIN GOLD JOIN SIGN TASK. 1st = 30, 2nd = 30; sum = 60."
+14,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 3] Input: gold gain join 46 44 26 27 48 task sign Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",9,4,6,12,7,C,"In Step V, 1st number = 30 and 5th number = 24. |24 - 30| = 6."
+15,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 3] Input: gold gain join 46 44 26 27 48 task sign Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'SIGN' from the left end in Step II?",9th from left,11th from left,7th from left,8th from left,10th from left,A,Step II: 30 30 gold gain join 46 44 48 SIGN TASK. 'SIGN' is at index 9 (9th from left).
+16,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 4] Input: 84 54 wage flow work 29 91 yield 34 volt Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",flow,WORK,32,84,YIELD,D,Step III: 32 17 27 84 flow 91 volt WAGE WORK YIELD. Counting 4th from the left gives '84'.
+17,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 4] Input: 84 54 wage flow work 29 91 yield 34 volt Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",27,91,42,17,WAGE,E,Step IV: 32 17 27 42 flow 91 VOLT WAGE WORK YIELD. Counting 3rd from the right gives 'WAGE'.
+18,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 4] Input: 84 54 wage flow work 29 91 yield 34 volt Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",49,47,45,51,54,A,"Step V: 32 17 27 42 94 FLOW VOLT WAGE WORK YIELD. 1st = 32, 2nd = 17; sum = 49."
+19,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 4] Input: 84 54 wage flow work 29 91 yield 34 volt Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",63,68,60,65,62,E,"In Step V, 1st number = 32 and 5th number = 94. |94 - 32| = 62."
+20,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 4] Input: 84 54 wage flow work 29 91 yield 34 volt Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'WORK' from the left end in Step II?",11th from left,7th from left,9th from left,10th from left,8th from left,C,Step II: 32 17 84 54 wage flow 91 volt WORK YIELD. 'WORK' is at index 9 (9th from left).
+21,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 5] Input: item 73 volt 65 78 31 task open sign 75 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",75,35,VOLT,open,item,E,Step III: 34 68 76 item 78 open 75 SIGN TASK VOLT. Counting 4th from the left gives 'item'.
+22,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 5] Input: item 73 volt 65 78 31 task open sign 75 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",BANK,OPEN,SIGN,TASK,78,C,Step IV: 34 68 76 78 item 78 OPEN SIGN TASK VOLT. Counting 3rd from the right gives 'SIGN'.
+23,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 5] Input: item 73 volt 65 78 31 task open sign 75 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",104,107,102,98,100,C,"Step V: 34 68 76 78 39 ITEM OPEN SIGN TASK VOLT. 1st = 34, 2nd = 68; sum = 102."
+24,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 5] Input: item 73 volt 65 78 31 task open sign 75 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",8,3,11,5,6,D,"In Step V, 1st number = 34 and 5th number = 39. |39 - 34| = 5."
+25,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 5] Input: item 73 volt 65 78 31 task open sign 75 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'TASK' from the left end in Step II?",11th from left,10th from left,7th from left,8th from left,9th from left,E,Step II: 34 68 item 73 78 open sign 75 TASK VOLT. 'TASK' is at index 9 (9th from left).
+26,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 6] Input: volt 29 loan gold 42 33 78 32 rule quit Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",78,loan,42,36,RULE,B,Step III: 32 16 36 loan gold 42 78 QUIT RULE VOLT. Counting 4th from the left gives 'loan'.
+27,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 6] Input: volt 29 loan gold 42 33 78 32 rule quit Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",gold,16,QUIT,78,RULE,C,Step IV: 32 16 36 21 gold 78 LOAN QUIT RULE VOLT. Counting 3rd from the right gives 'QUIT'.
+28,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 6] Input: volt 29 loan gold 42 33 78 32 rule quit Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",44,50,46,53,48,E,"Step V: 32 16 36 21 39 GOLD LOAN QUIT RULE VOLT. 1st = 32, 2nd = 16; sum = 48."
+29,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 6] Input: volt 29 loan gold 42 33 78 32 rule quit Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",8,13,7,5,10,C,"In Step V, 1st number = 32 and 5th number = 39. |39 - 32| = 7."
+30,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 6] Input: volt 29 loan gold 42 33 78 32 rule quit Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'RULE' from the left end in Step II?",10th from left,8th from left,7th from left,9th from left,11th from left,D,Step II: 32 16 loan gold 42 33 78 quit RULE VOLT. 'RULE' is at index 9 (9th from left).
+31,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 7] Input: 67 pair bank yield 90 58 link term 82 85 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",bank,YIELD,25,TERM,41,A,Step III: 29 70 41 bank 90 link 85 PAIR TERM YIELD. Counting 4th from the left gives 'bank'.
+32,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 7] Input: 67 pair bank yield 90 58 link term 82 85 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",88,90,LINK,PAIR,bank,D,Step IV: 29 70 41 88 bank 90 LINK PAIR TERM YIELD. Counting 3rd from the right gives 'PAIR'.
+33,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 7] Input: 67 pair bank yield 90 58 link term 82 85 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",101,97,95,104,99,E,"Step V: 29 70 41 88 45 BANK LINK PAIR TERM YIELD. 1st = 29, 2nd = 70; sum = 99."
+34,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 7] Input: 67 pair bank yield 90 58 link term 82 85 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",22,14,16,17,19,C,"In Step V, 1st number = 29 and 5th number = 45. |45 - 29| = 16."
+35,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 7] Input: 67 pair bank yield 90 58 link term 82 85 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'TERM' from the left end in Step II?",8th from left,10th from left,7th from left,9th from left,11th from left,D,Step II: 29 70 pair bank 90 link 82 85 TERM YIELD. 'TERM' is at index 9 (9th from left).
+36,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 8] Input: 38 quit 44 73 term mark sign 24 bank 48 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",28,22,11,73,bank,D,Step III: 28 19 22 73 mark bank 48 QUIT SIGN TERM. Counting 4th from the left gives '73'.
+37,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 8] Input: 38 quit 44 73 term mark sign 24 bank 48 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",24,QUIT,bank,19,MARK,B,Step IV: 28 19 22 24 73 bank MARK QUIT SIGN TERM. Counting 3rd from the right gives 'QUIT'.
+38,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 8] Input: 38 quit 44 73 term mark sign 24 bank 48 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",43,45,52,49,47,E,"Step V: 28 19 22 24 76 BANK MARK QUIT SIGN TERM. 1st = 28, 2nd = 19; sum = 47."
+39,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 8] Input: 38 quit 44 73 term mark sign 24 bank 48 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",54,48,49,51,46,B,"In Step V, 1st number = 28 and 5th number = 76. |76 - 28| = 48."
+40,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 8] Input: 38 quit 44 73 term mark sign 24 bank 48 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'SIGN' from the left end in Step II?",9th from left,7th from left,8th from left,11th from left,10th from left,A,Step II: 28 19 quit 44 73 mark bank 48 SIGN TERM. 'SIGN' is at index 9 (9th from left).
+41,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 9] Input: mint note audit 36 plan 80 37 unit 55 44 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",18,22,UNIT,audit,mint,E,Step III: 18 40 22 mint audit 80 55 NOTE PLAN UNIT. Counting 4th from the left gives 'mint'.
+42,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 9] Input: mint note audit 36 plan 80 37 unit 55 44 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",BANK,MINT,18,NOTE,audit,D,Step IV: 18 40 22 58 audit 80 MINT NOTE PLAN UNIT. Counting 3rd from the right gives 'NOTE'.
+43,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 9] Input: mint note audit 36 plan 80 37 unit 55 44 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",63,54,56,58,60,D,"Step V: 18 40 22 58 40 AUDIT MINT NOTE PLAN UNIT. 1st = 18, 2nd = 40; sum = 58."
+44,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 9] Input: mint note audit 36 plan 80 37 unit 55 44 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",28,22,23,25,20,B,"In Step V, 1st number = 18 and 5th number = 40. |40 - 18| = 22."
+45,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 9] Input: mint note audit 36 plan 80 37 unit 55 44 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'PLAN' from the left end in Step II?",9th from left,11th from left,7th from left,8th from left,10th from left,A,Step II: 18 40 mint note audit 80 55 44 PLAN UNIT. 'PLAN' is at index 9 (9th from left).
+46,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 10] Input: 23 81 pair gold 60 rate 82 41 bond term Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",44,PAIR,RATE,81,gold,D,Step III: 26 44 30 81 gold 82 bond PAIR RATE TERM. Counting 4th from the left gives '81'.
+47,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 10] Input: 23 81 pair gold 60 rate 82 41 bond term Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",26,TERM,82,PAIR,84,D,Step IV: 26 44 30 84 82 bond GOLD PAIR RATE TERM. Counting 3rd from the right gives 'PAIR'.
+48,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 10] Input: 23 81 pair gold 60 rate 82 41 bond term Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",72,66,75,70,68,D,"Step V: 26 44 30 84 41 BOND GOLD PAIR RATE TERM. 1st = 26, 2nd = 44; sum = 70."
+49,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 10] Input: 23 81 pair gold 60 rate 82 41 bond term Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",18,13,15,21,16,C,"In Step V, 1st number = 26 and 5th number = 41. |41 - 26| = 15."
+50,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 10] Input: 23 81 pair gold 60 rate 82 41 bond term Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'RATE' from the left end in Step II?",8th from left,9th from left,11th from left,7th from left,10th from left,B,Step II: 26 44 81 pair gold 60 82 bond RATE TERM. 'RATE' is at index 9 (9th from left).
+51,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 11] Input: 14 63 75 link volt flow rate 73 keep 55 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",58,73,VOLT,75,keep,D,Step III: 18 58 66 75 flow 73 keep LINK RATE VOLT. Counting 4th from the left gives '75'.
+52,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 11] Input: 14 63 75 link volt flow rate 73 keep 55 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",flow,LINK,BANK,RATE,VOLT,B,Step IV: 18 58 66 76 75 flow KEEP LINK RATE VOLT. Counting 3rd from the right gives 'LINK'.
+53,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 11] Input: 14 63 75 link volt flow rate 73 keep 55 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",74,76,78,72,81,B,"Step V: 18 58 66 76 78 FLOW KEEP LINK RATE VOLT. 1st = 18, 2nd = 58; sum = 76."
+54,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 11] Input: 14 63 75 link volt flow rate 73 keep 55 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",63,60,58,66,61,B,"In Step V, 1st number = 18 and 5th number = 78. |78 - 18| = 60."
+55,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 11] Input: 14 63 75 link volt flow rate 73 keep 55 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'RATE' from the left end in Step II?",10th from left,8th from left,9th from left,11th from left,7th from left,C,Step II: 18 58 63 75 link flow 73 keep RATE VOLT. 'RATE' is at index 9 (9th from left).
+56,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 12] Input: 27 view wage yield 39 mint 69 37 note 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",YIELD,note,VIEW,mint,69,D,Step III: 30 40 42 mint 69 note 86 VIEW WAGE YIELD. Counting 4th from the left gives 'mint'.
+57,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 12] Input: 27 view wage yield 39 mint 69 37 note 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",YIELD,30,42,VIEW,NOTE,D,Step IV: 30 40 42 72 mint 86 NOTE VIEW WAGE YIELD. Counting 3rd from the right gives 'VIEW'.
+58,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 12] Input: 27 view wage yield 39 mint 69 37 note 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",75,70,66,72,68,B,"Step V: 30 40 42 72 43 MINT NOTE VIEW WAGE YIELD. 1st = 30, 2nd = 40; sum = 70."
+59,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 12] Input: 27 view wage yield 39 mint 69 37 note 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",19,13,16,14,11,B,"In Step V, 1st number = 30 and 5th number = 43. |43 - 30| = 13."
+60,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 12] Input: 27 view wage yield 39 mint 69 37 note 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'WAGE' from the left end in Step II?",11th from left,8th from left,9th from left,7th from left,10th from left,C,Step II: 30 40 view 39 mint 69 note 86 WAGE YIELD. 'WAGE' is at index 9 (9th from left).
+61,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 13] Input: debt task 82 loan 68 26 desk 40 56 join Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",debt,desk,TASK,28,68,A,Step III: 30 20 28 debt 82 68 desk JOIN LOAN TASK. Counting 4th from the left gives 'debt'.
+62,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 13] Input: debt task 82 loan 68 26 desk 40 56 join Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",debt,34,BANK,30,JOIN,E,Step IV: 30 20 28 34 debt 82 DESK JOIN LOAN TASK. Counting 3rd from the right gives 'JOIN'.
+63,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 13] Input: debt task 82 loan 68 26 desk 40 56 join Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",52,55,50,48,46,C,"Step V: 30 20 28 34 41 DEBT DESK JOIN LOAN TASK. 1st = 30, 2nd = 20; sum = 50."
+64,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 13] Input: debt task 82 loan 68 26 desk 40 56 join Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",14,9,12,17,11,E,"In Step V, 1st number = 30 and 5th number = 41. |41 - 30| = 11."
+65,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 13] Input: debt task 82 loan 68 26 desk 40 56 join Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'LOAN' from the left end in Step II?",9th from left,11th from left,7th from left,8th from left,10th from left,A,Step II: 30 20 debt 82 68 desk 56 join LOAN TASK. 'LOAN' is at index 9 (9th from left).
+66,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 14] Input: quit unit 16 loan 31 68 95 zone 29 keep Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",95,keep,43,QUIT,loan,E,Step III: 20 32 34 loan 68 95 keep QUIT UNIT ZONE. Counting 4th from the left gives 'loan'.
+67,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 14] Input: quit unit 16 loan 31 68 95 zone 29 keep Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",ZONE,BANK,QUIT,95,keep,C,Step IV: 20 32 34 34 95 keep LOAN QUIT UNIT ZONE. Counting 3rd from the right gives 'QUIT'.
+68,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 14] Input: quit unit 16 loan 31 68 95 zone 29 keep Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",48,52,50,57,54,B,"Step V: 20 32 34 34 98 KEEP LOAN QUIT UNIT ZONE. 1st = 20, 2nd = 32; sum = 52."
+69,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 14] Input: quit unit 16 loan 31 68 95 zone 29 keep Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",76,79,78,81,84,C,"In Step V, 1st number = 20 and 5th number = 98. |98 - 20| = 78."
+70,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 14] Input: quit unit 16 loan 31 68 95 zone 29 keep Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'UNIT' from the left end in Step II?",11th from left,7th from left,9th from left,10th from left,8th from left,C,Step II: 20 32 quit loan 31 68 95 keep UNIT ZONE. 'UNIT' is at index 9 (9th from left).
+71,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 15] Input: 80 pair 89 bond 67 term 43 65 task gain Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",70,PAIR,TERM,80,gain,D,Step III: 46 68 70 80 89 bond gain PAIR TASK TERM. Counting 4th from the left gives '80'.
+72,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 15] Input: 80 pair 89 bond 67 term 43 65 task gain Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",89,PAIR,40,68,GAIN,B,Step IV: 46 68 70 40 89 bond GAIN PAIR TASK TERM. Counting 3rd from the right gives 'PAIR'.
+73,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 15] Input: 80 pair 89 bond 67 term 43 65 task gain Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",119,116,112,110,114,E,"Step V: 46 68 70 40 92 BOND GAIN PAIR TASK TERM. 1st = 46, 2nd = 68; sum = 114."
+74,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 15] Input: 80 pair 89 bond 67 term 43 65 task gain Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",47,44,49,52,46,E,"In Step V, 1st number = 46 and 5th number = 92. |92 - 46| = 46."
+75,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 15] Input: 80 pair 89 bond 67 term 43 65 task gain Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'TASK' from the left end in Step II?",11th from left,9th from left,8th from left,7th from left,10th from left,B,Step II: 46 68 80 pair 89 bond 67 gain TASK TERM. 'TASK' is at index 9 (9th from left).
+76,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 16] Input: bill gain bank flow 40 52 wage 38 70 56 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",19,58,56,70,bill,E,Step III: 19 20 26 bill bank 70 56 FLOW GAIN WAGE. Counting 4th from the left gives 'bill'.
+77,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 16] Input: bill gain bank flow 40 52 wage 38 70 56 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",70,GAIN,FLOW,20,BANK,C,Step IV: 19 20 26 28 bank 70 BILL FLOW GAIN WAGE. Counting 3rd from the right gives 'FLOW'.
+78,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 16] Input: bill gain bank flow 40 52 wage 38 70 56 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",39,44,37,41,35,A,"Step V: 19 20 26 28 35 BANK BILL FLOW GAIN WAGE. 1st = 19, 2nd = 20; sum = 39."
+79,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 16] Input: bill gain bank flow 40 52 wage 38 70 56 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",16,14,17,22,19,A,"In Step V, 1st number = 19 and 5th number = 35. |35 - 19| = 16."
+80,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 16] Input: bill gain bank flow 40 52 wage 38 70 56 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'GAIN' from the left end in Step II?",11th from left,8th from left,9th from left,7th from left,10th from left,C,Step II: 19 20 bill bank flow 52 70 56 GAIN WAGE. 'GAIN' is at index 9 (9th from left).
+81,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 17] Input: safe term 36 plan 67 debt quit 39 35 69 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",SAFE,debt,67,plan,42,D,Step III: 38 18 42 plan 67 debt 69 QUIT SAFE TERM. Counting 4th from the left gives 'plan'.
+82,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 17] Input: safe term 36 plan 67 debt quit 39 35 69 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",debt,PLAN,38,TERM,QUIT,E,Step IV: 38 18 42 70 debt 69 PLAN QUIT SAFE TERM. Counting 3rd from the right gives 'QUIT'.
+83,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 17] Input: safe term 36 plan 67 debt quit 39 35 69 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",54,56,58,61,52,B,"Step V: 38 18 42 70 72 DEBT PLAN QUIT SAFE TERM. 1st = 38, 2nd = 18; sum = 56."
+84,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 17] Input: safe term 36 plan 67 debt quit 39 35 69 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",40,32,37,34,35,D,"In Step V, 1st number = 38 and 5th number = 72. |72 - 38| = 34."
+85,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 17] Input: safe term 36 plan 67 debt quit 39 35 69 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'SAFE' from the left end in Step II?",9th from left,7th from left,11th from left,10th from left,8th from left,A,Step II: 38 18 plan 67 debt quit 39 69 SAFE TERM. 'SAFE' is at index 9 (9th from left).
+86,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 18] Input: mark 41 81 unit keep bill 48 loan 50 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",81,keep,86,bill,25,A,Step III: 44 24 25 81 keep bill 86 LOAN MARK UNIT. Counting 4th from the left gives '81'.
+87,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 18] Input: mark 41 81 unit keep bill 48 loan 50 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",LOAN,bill,UNIT,84,24,A,Step IV: 44 24 25 84 bill 86 KEEP LOAN MARK UNIT. Counting 3rd from the right gives 'LOAN'.
+88,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 18] Input: mark 41 81 unit keep bill 48 loan 50 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",64,73,68,66,70,C,"Step V: 44 24 25 84 43 BILL KEEP LOAN MARK UNIT. 1st = 44, 2nd = 24; sum = 68."
+89,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 18] Input: mark 41 81 unit keep bill 48 loan 50 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",4,2,1,7,0,C,"In Step V, 1st number = 44 and 5th number = 43. |43 - 44| = 1."
+90,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 18] Input: mark 41 81 unit keep bill 48 loan 50 86 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'MARK' from the left end in Step II?",7th from left,10th from left,9th from left,11th from left,8th from left,C,Step II: 44 24 81 keep bill loan 50 86 MARK UNIT. 'MARK' is at index 9 (9th from left).
+91,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 19] Input: cash 65 32 54 mark 14 zone volt flow 83 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",VOLT,65,18,16,cash,E,Step III: 18 16 27 cash 65 flow 83 MARK VOLT ZONE. Counting 4th from the left gives 'cash'.
+92,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 19] Input: cash 65 32 54 mark 14 zone volt flow 83 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",FLOW,VOLT,BANK,68,MARK,E,Step IV: 18 16 27 68 cash 83 FLOW MARK VOLT ZONE. Counting 3rd from the right gives 'MARK'.
+93,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 19] Input: cash 65 32 54 mark 14 zone volt flow 83 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",30,32,34,39,36,C,"Step V: 18 16 27 68 86 CASH FLOW MARK VOLT ZONE. 1st = 18, 2nd = 16; sum = 34."
+94,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 19] Input: cash 65 32 54 mark 14 zone volt flow 83 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",69,66,68,71,74,C,"In Step V, 1st number = 18 and 5th number = 86. |86 - 18| = 68."
+95,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 19] Input: cash 65 32 54 mark 14 zone volt flow 83 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'VOLT' from the left end in Step II?",9th from left,7th from left,11th from left,8th from left,10th from left,A,Step II: 18 16 cash 65 54 mark flow 83 VOLT ZONE. 'VOLT' is at index 9 (9th from left).
+96,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 20] Input: 57 link 80 keep sign 22 head loan 34 14 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 4th from the left end in Step III?",18,26,80,keep,57,E,Step III: 18 26 17 57 80 keep head LINK LOAN SIGN. Counting 4th from the left gives '57'.
+97,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 20] Input: 57 link 80 keep sign 22 head loan 34 14 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+Which element is 3rd from the right end in Step IV?",26,BANK,60,LINK,KEEP,D,Step IV: 18 26 17 60 80 head KEEP LINK LOAN SIGN. Counting 3rd from the right gives 'LINK'.
+98,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 20] Input: 57 link 80 keep sign 22 head loan 34 14 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the sum of the 1st and 2nd elements from the left end in the final step (Step V)?",42,40,49,46,44,E,"Step V: 18 26 17 60 40 HEAD KEEP LINK LOAN SIGN. 1st = 18, 2nd = 26; sum = 44."
+99,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 20] Input: 57 link 80 keep sign 22 head loan 34 14 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the absolute difference between the 1st and 5th numbers from the left in Step V?",28,22,20,23,25,B,"In Step V, 1st number = 18 and 5th number = 40. |40 - 18| = 22."
+100,wr-reas-machine-input-output,Machine Input-Output,Hard,,"[Machine Input-Output Set 20] Input: 57 link 80 keep sign 22 head loan 34 14 Rule: In each step, the smallest remaining number moves to the left end (odd → +3; even > 30 → ÷2; even ≤ 30 → +4), and the alphabetically last remaining word moves to the right end in UPPERCASE (all 5 steps complete the output).
+
+What is the position of 'LOAN' from the left end in Step II?",9th from left,8th from left,11th from left,10th from left,7th from left,A,Step II: 18 26 57 link 80 keep head 34 LOAN SIGN. 'LOAN' is at index 9 (9th from left). 7. Coding-Decoding (New Pattern & Conditional) (Q641–Q740 • 100 MCQs)
