@@ -36,6 +36,11 @@
   // Application State
   // ---------------------------------------------------------------------------
   const MAX_PRACTICE_MINUTES = 50;
+  const MAX_WHOLE_REVISION_MINUTES = 100;
+
+  function getMaxPracticeMinutes(subjectId) {
+    return subjectId === "whole-revision" ? MAX_WHOLE_REVISION_MINUTES : MAX_PRACTICE_MINUTES;
+  }
 
   const state = {
     layer: "dashboard", // 'dashboard' | 'subject' | 'mock-lobby' | 'quiz' | 'results'
@@ -47,17 +52,18 @@
     practicePrefs: {
       marksMode: "instant", // 'instant' | 'timed_out'
       timedEnabled: false,
-      timeLimitMinutes: 20  // 1..50 max
+      timeLimitMinutes: 20  // 1..50 regular practice, 1..100 Whole Revision
     },
     quiz: null,          // active quiz session object
     lastResult: null,    // last computed results object for Layer 4
     lastLaunchConfig: null // stored to power "Retake Test"
   };
 
-  function clampPracticeMinutes(val) {
+  function clampPracticeMinutes(val, maxMinutes) {
+    const limit = typeof maxMinutes === "number" && maxMinutes > 0 ? maxMinutes : MAX_PRACTICE_MINUTES;
     const n = parseInt(val, 10);
     if (isNaN(n) || n < 1) return 1;
-    return Math.min(MAX_PRACTICE_MINUTES, n);
+    return Math.min(limit, n);
   }
 
   function getSectionLabel(secId, fallback) {
@@ -318,7 +324,8 @@
     const prefs = customPrefs || state.practicePrefs;
     const marksMode = prefs.marksMode === "timed_out" ? "timed_out" : "instant";
     const timedEnabled = Boolean(prefs.timedEnabled);
-    const timeLimitMinutes = clampPracticeMinutes(prefs.timeLimitMinutes);
+    const maxMinutes = getMaxPracticeMinutes(subjectId);
+    const timeLimitMinutes = clampPracticeMinutes(prefs.timeLimitMinutes, maxMinutes);
     const durationSeconds = timedEnabled ? timeLimitMinutes * 60 : null;
 
     const launchConfig = {
@@ -934,9 +941,11 @@
       { id: "english", label: `English (${subj.topics.filter((t) => t.category === "english").length})` }
     ];
     const prefs = state.practicePrefs;
-    const presetMinutes = [10, 15, 20, 30, 50];
+    const maxMinutes = getMaxPracticeMinutes(subj.id);
+    const effectiveTimeMinutes = clampPracticeMinutes(prefs.timeLimitMinutes, maxMinutes);
+    const presetMinutes = isWholeRevision ? [15, 30, 50, 75, 100] : [10, 15, 20, 30, 50];
 
-    const activeModeSummary = `${prefs.marksMode === "instant" ? "Instant Marks" : "Timed-Out Marks"} · ${prefs.timedEnabled ? prefs.timeLimitMinutes + " min" : "Untimed"}`;
+    const activeModeSummary = `${prefs.marksMode === "instant" ? "Instant Marks" : "Timed-Out Marks"} · ${prefs.timedEnabled ? effectiveTimeMinutes + " min" : "Untimed"}`;
 
     const filteredTopics = subj.topics.filter((t) => {
       if (isWholeRevision) {
@@ -1048,7 +1057,7 @@
           <div class="setting-group">
             <div class="setting-label-row">
               <span class="setting-label">Practice Timer</span>
-              <span class="badge badge-navy tabular">Max: ${MAX_PRACTICE_MINUTES} min</span>
+              <span class="badge badge-navy tabular">Max: ${maxMinutes} min</span>
             </div>
             <div class="segmented-control" role="group" aria-label="Practice timer mode">
               <button type="button" class="seg-btn ${!prefs.timedEnabled ? "is-active" : ""}" data-timed-toggle="false" id="opt-timer-untimed">
@@ -1061,15 +1070,15 @@
             ${prefs.timedEnabled ? `
               <div class="timer-config-row">
                 ${presetMinutes.map((m) => `
-                  <button type="button" class="time-chip ${prefs.timeLimitMinutes === m ? "is-active" : ""}" data-time-preset="${m}">${m}m</button>
+                  <button type="button" class="time-chip ${effectiveTimeMinutes === m ? "is-active" : ""}" data-time-preset="${m}">${m}m</button>
                 `).join("")}
                 <label class="time-input-wrap" for="practice-time-input">
                   <span>Custom:</span>
-                  <input type="number" class="time-input tabular" id="practice-time-input" min="1" max="${MAX_PRACTICE_MINUTES}" value="${prefs.timeLimitMinutes}" aria-label="Practice time limit in minutes (1 to 50)" />
+                  <input type="number" class="time-input tabular" id="practice-time-input" min="1" max="${maxMinutes}" value="${effectiveTimeMinutes}" aria-label="Practice time limit in minutes (1 to ${maxMinutes})" />
                   <span>min</span>
                 </label>
               </div>
-            ` : `<p class="setting-hint">Stopwatch tracks your pace with no countdown cutoff. Switch to <strong>Timed Countdown</strong> to set a limit up to 50 minutes.</p>`}
+            ` : `<p class="setting-hint">Stopwatch tracks your pace with no countdown cutoff. Switch to <strong>Timed Countdown</strong> to set a limit up to ${maxMinutes} minutes.</p>`}
           </div>
         </section>
 
@@ -1100,7 +1109,7 @@
 
     rootEl.querySelectorAll("[data-time-preset]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.practicePrefs.timeLimitMinutes = clampPracticeMinutes(btn.dataset.timePreset);
+        state.practicePrefs.timeLimitMinutes = clampPracticeMinutes(btn.dataset.timePreset, maxMinutes);
         renderSubjectLayer();
       });
     });
@@ -1108,7 +1117,7 @@
     const timeInput = document.getElementById("practice-time-input");
     if (timeInput) {
       timeInput.addEventListener("change", () => {
-        state.practicePrefs.timeLimitMinutes = clampPracticeMinutes(timeInput.value);
+        state.practicePrefs.timeLimitMinutes = clampPracticeMinutes(timeInput.value, maxMinutes);
         renderSubjectLayer();
       });
     }
