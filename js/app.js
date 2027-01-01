@@ -375,9 +375,111 @@
     });
   }
 
+  /**
+   * Shuffles the options (A, B, C, D) of an MCQ while keeping correctIndex,
+   * positional meta-options ("All of these", "None of these", "Both A & B"),
+   * and option-letter references inside explanations 100% consistent.
+   */
+  function shuffleQuestionOptions(question) {
+    if (!question || !Array.isArray(question.options) || question.options.length < 2) {
+      return Object.assign({}, question);
+    }
+
+    const oldOptions = question.options.slice();
+    const count = oldOptions.length;
+    const indices = [];
+    for (let i = 0; i < count; i++) indices.push(i);
+
+    const lastText = String(oldOptions[count - 1] || "").trim();
+    const isMetaLast =
+      /^(all|none)\s+of\s+(the\s+)?(above|these)\.?$/i.test(lastText) ||
+      /^both\s*\(?[a-d]\)?\s*(?:&|and)\s*\(?[a-d]\)?\.?$/i.test(lastText) ||
+      /^either\s*\(?[a-d]\)?\s*or\s*\(?[a-d]\)?\.?$/i.test(lastText);
+
+    let newOrder;
+    if (isMetaLast && count > 2) {
+      newOrder = shuffleCopy(indices.slice(0, count - 1));
+      newOrder.push(count - 1);
+    } else {
+      newOrder = shuffleCopy(indices);
+    }
+
+    const oldToNew = new Array(count);
+    for (let newIdx = 0; newIdx < count; newIdx++) {
+      oldToNew[newOrder[newIdx]] = newIdx;
+    }
+
+    const mapLetter = (ch) => {
+      const upper = ch.toUpperCase();
+      const oldIdx = OPTION_LETTERS.indexOf(upper);
+      if (oldIdx === -1 || oldIdx >= count) return ch;
+      const mapped = OPTION_LETTERS[oldToNew[oldIdx]];
+      return ch === upper ? mapped : mapped.toLowerCase();
+    };
+
+    const newOptions = newOrder.map((oldIdx) => oldOptions[oldIdx]);
+    let updatedMetaPair = null;
+
+    if (isMetaLast) {
+      const origLast = newOptions[count - 1];
+      const remappedLast = origLast.replace(
+        /^(Both|Either)(\s*\(?)([A-Da-d])(\)?\s*(?:&|and|or)\s*\(?)([A-Da-d])(\)?\.?)$/i,
+        (_m, prefix, p1, l1, mid, l2, p2) => {
+          const pair = [mapLetter(l1), mapLetter(l2)].sort((a, b) =>
+            a.toUpperCase().localeCompare(b.toUpperCase())
+          );
+          return `${prefix}${p1}${pair[0]}${mid}${pair[1]}${p2}`;
+        }
+      );
+      if (remappedLast !== origLast) {
+        updatedMetaPair = { from: origLast, to: remappedLast };
+        newOptions[count - 1] = remappedLast;
+      }
+    }
+
+    const newCorrectIndex =
+      typeof question.correctIndex === "number" &&
+      question.correctIndex >= 0 &&
+      question.correctIndex < count
+        ? oldToNew[question.correctIndex]
+        : 0;
+
+    let explanation = question.explanation || "";
+    if (explanation) {
+      if (updatedMetaPair) {
+        explanation = explanation.split(updatedMetaPair.from).join(updatedMetaPair.to);
+      }
+      // Update "Option (B)", "option (b)", "Option B", "option C" (uppercase letter when unparenthesized to avoid English article "a")
+      explanation = explanation.replace(
+        /\b([Oo]ptions?\s*)(\(([A-Da-d])\)|([A-D])\b)/g,
+        (_m, prefix, _full, parenLetter, plainLetter) => {
+          if (parenLetter) return `${prefix}(${mapLetter(parenLetter)})`;
+          return `${prefix}${mapLetter(plainLetter)}`;
+        }
+      );
+      // Update active/passive & direct/indirect pattern: `is (A) "..."` / `yield (A) "..."`
+      explanation = explanation.replace(
+        /\b(is|yield|yields)\s*\(([A-D])\)(?=\s*")/g,
+        (_m, verb, letter) => `${verb} (${mapLetter(letter)})`
+      );
+      // Update "eliminates A and D" pattern
+      explanation = explanation.replace(
+        /\b(eliminates\s+)([A-D])(\s+and\s+)([A-D])\b/g,
+        (_m, p1, l1, p2, l2) => `${p1}${mapLetter(l1)}${p2}${mapLetter(l2)}`
+      );
+    }
+
+    return Object.assign({}, question, {
+      options: newOptions,
+      correctIndex: newCorrectIndex,
+      explanation
+    });
+  }
+
   function launchQuizSession(opts) {
     clearQuizTimer();
-    const count = opts.questions.length;
+    const preparedQuestions = opts.questions.map((q) => shuffleQuestionOptions(q));
+    const count = preparedQuestions.length;
     const isCountdown = opts.durationSeconds !== null && opts.durationSeconds > 0;
     state.lastLaunchConfig = opts.launchConfig;
     state.quiz = {
@@ -387,7 +489,7 @@
       title: opts.title,
       subjectId: opts.subjectId,
       topicKey: opts.topicKey,
-      questions: opts.questions,
+      questions: preparedQuestions,
       answers: new Array(count).fill(null),      // selected index (0..3) or null
       marked: new Array(count).fill(false),      // marked for review boolean
       currentIndex: 0,
