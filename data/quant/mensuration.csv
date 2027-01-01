@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,mensuration,Mensuration,Medium,,Area of square with side 12 cm:,48,144,169,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 144.
+2,mensuration,Mensuration,Medium,,Perimeter of rectangle 10 × 6:,16,32,60,120,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 32.
+3,mensuration,Mensuration,Medium,,"Area of triangle: base 10, height 8:",20,40,80,18,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+4,mensuration,Mensuration,Medium,,Volume of cube with side 5 cm:,25,125,150,75,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 125.
+5,mensuration,Mensuration,Medium,,Circumference formula for circle of radius r:,πr²,2πr,πd²,r²,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 2πr.
+6,mensuration,Mensuration,Medium,,Area of square side 9:,36,81,72,18,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 81.
+7,mensuration,Mensuration,Medium,,Area of rectangle 12 × 5:,34,60,120,17,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+8,mensuration,Mensuration,Medium,,Volume of cuboid 4 × 5 × 6:,60,120,150,240,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 120.
+9,mensuration,Mensuration,Medium,,Perimeter of square side 7:,14,28,49,21,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 28.
+10,mensuration,Mensuration,Medium,,Area of circle r = 7 (π = 22/7):,44,154,308,77,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 154.
+11,mensuration,Mensuration,Medium,,Area of square side 15:,60,225,150,30,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 225.
+12,mensuration,Mensuration,Medium,,Perimeter of rectangle 8 × 4:,12,24,32,64,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 24.
+13,mensuration,Mensuration,Medium,,Volume of cube side 4:,16,64,96,48,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 64.
+14,mensuration,Mensuration,Medium,,"Area of triangle base 12, height 6:",18,36,72,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 36.
+15,mensuration,Mensuration,Medium,,Total surface area of cube side a:,4a²,6a²,a³,12a,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 6a².
+16,mensuration,Mensuration,Medium,,Area of square side 20:,80,400,200,100,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 400.
+17,mensuration,Mensuration,Medium,,Area of rectangle 15 × 4:,38,60,120,19,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+18,mensuration,Mensuration,Medium,,Volume of cube side 3:,9,27,54,36,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 27.
+19,mensuration,Mensuration,Medium,,Perimeter of square side 11:,22,44,121,33,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 44.
+20,mensuration,Mensuration,Medium,,Volume of cuboid 2 × 3 × 10:,30,60,90,120,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+21,mensuration,Mensuration,Medium,,Area of square side 6:,24,36,12,72,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 36.
+22,mensuration,Mensuration,Medium,,Perimeter of rectangle 9 × 3:,12,24,27,54,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 24.
+23,mensuration,Mensuration,Medium,,"Area of triangle base 6, height 10:",16,30,60,20,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 30.
+24,mensuration,Mensuration,Medium,,Volume of cube side 2:,4,8,16,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 8.
+25,mensuration,Mensuration,Medium,,Area of square side 8:,32,64,16,128,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 64.
+26,mensuration,Mensuration,Medium,,Area of rectangle 14 × 5:,38,70,140,19,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 70.
+27,mensuration,Mensuration,Medium,,Perimeter of square side 10:,20,40,100,30,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+28,mensuration,Mensuration,Medium,,Volume of cuboid 5 × 5 × 5:,75,125,150,250,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 125.
+29,mensuration,Mensuration,Medium,,"Area of triangle base 14, height 4:",18,28,56,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 28.
+30,mensuration,Mensuration,Medium,,Area of square side 5:,20,25,10,50,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 25.
+31,mensuration,Mensuration,Medium,,Perimeter of rectangle 7 × 5:,12,24,35,70,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 24.
+32,mensuration,Mensuration,Medium,,Volume of cube side 6:,36,216,108,72,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 216.
+33,mensuration,Mensuration,Medium,,Area of square side 13:,52,169,26,130,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 169.
+34,mensuration,Mensuration,Medium,,Area of rectangle 16 × 2:,18,32,64,36,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 32.
+35,mensuration,Mensuration,Medium,,Perimeter of square side 9:,18,36,81,27,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 36.
+36,mensuration,Mensuration,Medium,,"Area of triangle base 8, height 8:",16,32,64,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 32.
+37,mensuration,Mensuration,Medium,,Volume of cuboid 3 × 4 × 5:,30,60,90,120,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+38,mensuration,Mensuration,Medium,,Area of square side 11:,44,121,22,110,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 121.
+39,mensuration,Mensuration,Medium,,Perimeter of rectangle 6 × 2:,8,16,12,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 16.
+40,mensuration,Mensuration,Medium,,Volume of cube side 1:,0,1,3,6,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 1.
+41,mensuration,Mensuration,Medium,,Area of square side 4:,8,16,12,32,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 16.
+42,mensuration,Mensuration,Medium,,Area of rectangle 11 × 3:,14,33,28,66,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 33.
+43,mensuration,Mensuration,Medium,,Perimeter of square side 12:,24,48,144,36,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 48.
+44,mensuration,Mensuration,Medium,,"Area of triangle base 10, height 4:",14,20,40,30,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 20.
+45,mensuration,Mensuration,Medium,,Volume of cuboid 2 × 4 × 5:,20,40,60,80,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+46,mensuration,Mensuration,Medium,,Area of square side 14:,56,196,28,98,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 196.
+47,mensuration,Mensuration,Medium,,Perimeter of rectangle 12 × 3:,15,30,36,72,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 30.
+48,mensuration,Mensuration,Medium,,Volume of cube side 7:,49,343,147,98,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 343.
+49,mensuration,Mensuration,Medium,,"Area of triangle base 16, height 5:",20,40,80,60,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+50,mensuration,Mensuration,Medium,,Area of square side 16:,64,256,128,32,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 256.

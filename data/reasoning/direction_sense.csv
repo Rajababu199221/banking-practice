@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,direction-sense,Direction Sense,Easy,"Walk 6 km North, then 8 km East. Shortest distance from start?",8 km,10 km,12 km,14 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 10 km.
+2,direction-sense,Direction Sense,Easy,"Facing East, turn 90° clockwise. Facing?",North,South,West,East,(b),Applying Direction Sense rules step-by-step leads to Option (B): South.
+3,direction-sense,Direction Sense,Easy,"Walk 10 km South, turn left, walk 10 km. Direction from start?",South-East,South-West,North-East,East,(a),Applying Direction Sense rules step-by-step leads to Option (A): South-East.
+4,direction-sense,Direction Sense,Easy,"Facing North-West, turn 135° clockwise. Facing?",East,South,West,South-East,(a),Applying Direction Sense rules step-by-step leads to Option (A): East.
+5,direction-sense,Direction Sense,Easy,"Walk 5 km E, 12 km N, 5 km W. Distance from start?",5 km,12 km,13 km,17 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 12 km.
+6,direction-sense,Direction Sense,Easy,"At sunrise facing North, your shadow falls to your:",Left,Right,Front,Back,(a),Applying Direction Sense rules step-by-step leads to Option (A): Left.
+7,direction-sense,Direction Sense,Easy,"Walk 9 km W, 12 km S. Shortest distance?",13 km,15 km,18 km,21 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 15 km.
+8,direction-sense,Direction Sense,Easy,"Facing South, turn 270° anti-clockwise. Facing?",East,West,North,South,(b),Applying Direction Sense rules step-by-step leads to Option (B): West.
+9,direction-sense,Direction Sense,Easy,"Walk 8 km N, 6 km E, 8 km S, 6 km W. Net displacement?",0 km,6 km,8 km,14 km,(a),Applying Direction Sense rules step-by-step leads to Option (A): 0 km.
+10,direction-sense,Direction Sense,Easy,"Facing South-East, turn 180°. Facing?",North-West,North-East,South-West,East,(a),Applying Direction Sense rules step-by-step leads to Option (A): North-West.
+11,direction-sense,Direction Sense,Easy,"Walk 15 km E, turn right, walk 20 km. Shortest distance?",20 km,25 km,30 km,35 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 25 km.
+12,direction-sense,Direction Sense,Easy,"At sunset facing South, your shadow is on your:",Left,Right,Front,Back,(a),Applying Direction Sense rules step-by-step leads to Option (A): Left.
+13,direction-sense,Direction Sense,Easy,"Walk 7 km N, 24 km W. Shortest distance?",24 km,25 km,26 km,31 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 25 km.
+14,direction-sense,Direction Sense,Easy,"Facing West, turn 45° clockwise then 90° anti-clockwise. Net turn?",45° CCW,45° CW,135° CCW,0°,(a),Applying Direction Sense rules step-by-step leads to Option (A): 45° CCW.
+15,direction-sense,Direction Sense,Easy,"Walk 12 km S, 5 km E. Shortest distance?",12 km,13 km,15 km,17 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 13 km.
+16,direction-sense,Direction Sense,Easy,Opposite of North-East is:,South-West,South-East,North-West,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): South-West.
+17,direction-sense,Direction Sense,Easy,"Walk 4 km N, 3 km E, 8 km N, 3 km W. Net North?",4 km,8 km,12 km,18 km,(c),Applying Direction Sense rules step-by-step leads to Option (C): 12 km.
+18,direction-sense,Direction Sense,Easy,Clockwise angle between North and South-East?,90°,135°,180°,225°,(b),Applying Direction Sense rules step-by-step leads to Option (B): 135°.
+19,direction-sense,Direction Sense,Easy,"Walk 20 km W, 15 km N, 20 km E. Distance from start?",15 km,20 km,35 km,55 km,(a),Applying Direction Sense rules step-by-step leads to Option (A): 15 km.
+20,direction-sense,Direction Sense,Easy,"Facing North, 4 consecutive right turns end facing:",North,South,East,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): North.
+21,direction-sense,Direction Sense,Easy,"Walk 16 km S, 12 km W. Shortest distance?",18 km,20 km,24 km,28 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 20 km.
+22,direction-sense,Direction Sense,Easy,Angle between East and West?,90°,135°,180°,360°,(c),Applying Direction Sense rules step-by-step leads to Option (C): 180°.
+23,direction-sense,Direction Sense,Easy,"Walk 3 km E, 4 km S. Shortest distance?",5 km,6 km,7 km,12 km,(a),Applying Direction Sense rules step-by-step leads to Option (A): 5 km.
+24,direction-sense,Direction Sense,Easy,"Facing South-West, 90° clockwise ends facing:",North-West,North-East,South-East,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): North-West.
+25,direction-sense,Direction Sense,Easy,"Walk 10 km N, 10 km S, 6 km E. Distance from start?",0 km,6 km,10 km,26 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 6 km.
+26,direction-sense,Direction Sense,Easy,"Facing East, 180° turn ends facing:",West,North,South,East,(a),Applying Direction Sense rules step-by-step leads to Option (A): West.
+27,direction-sense,Direction Sense,Easy,"Walk 18 km N, 24 km E. Shortest distance?",28 km,30 km,32 km,42 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 30 km.
+28,direction-sense,Direction Sense,Easy,"Facing North-East, 225° clockwise ends facing:",West,South,East,North,(a),Applying Direction Sense rules step-by-step leads to Option (A): West.
+29,direction-sense,Direction Sense,Easy,"Walk 9 km E, 9 km W, 5 km N. Distance from start?",5 km,9 km,14 km,23 km,(a),Applying Direction Sense rules step-by-step leads to Option (A): 5 km.
+30,direction-sense,Direction Sense,Easy,"Facing South, 90° anti-clockwise ends facing:",East,West,North,South,(a),Applying Direction Sense rules step-by-step leads to Option (A): East.
+31,direction-sense,Direction Sense,Easy,"Walk 24 km S, 7 km E. Shortest distance?",25 km,26 km,28 km,31 km,(a),Applying Direction Sense rules step-by-step leads to Option (A): 25 km.
+32,direction-sense,Direction Sense,Easy,"Facing North-West, 90° anti-clockwise ends facing:",South-West,South-East,North-East,East,(a),Applying Direction Sense rules step-by-step leads to Option (A): South-West.
+33,direction-sense,Direction Sense,Easy,"Walk 6 km W, 8 km S. Shortest distance?",9 km,10 km,12 km,14 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 10 km.
+34,direction-sense,Direction Sense,Easy,"Facing West, 270° clockwise ends facing:",North,South,East,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): North.
+35,direction-sense,Direction Sense,Easy,"Walk 12 km N, 16 km W. Shortest distance?",18 km,20 km,24 km,28 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 20 km.
+36,direction-sense,Direction Sense,Easy,Opposite of South-East is:,North-West,North-East,South-West,East,(a),Applying Direction Sense rules step-by-step leads to Option (A): North-West.
+37,direction-sense,Direction Sense,Easy,"Walk 5 km S, 5 km N, 12 km W. Distance from start?",5 km,12 km,17 km,22 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 12 km.
+38,direction-sense,Direction Sense,Easy,"Facing North, 135° anti-clockwise ends facing:",South-West,South-East,North-West,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): South-West.
+39,direction-sense,Direction Sense,Easy,"Walk 15 km E, 8 km N. Shortest distance?",16 km,17 km,20 km,23 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 17 km.
+40,direction-sense,Direction Sense,Easy,"Facing East, 45° clockwise ends facing:",South-East,North-East,South-West,North,(a),Applying Direction Sense rules step-by-step leads to Option (A): South-East.
+41,direction-sense,Direction Sense,Easy,"Walk 20 km N, 15 km E, 20 km S. Distance from start?",15 km,20 km,35 km,55 km,(a),Applying Direction Sense rules step-by-step leads to Option (A): 15 km.
+42,direction-sense,Direction Sense,Easy,"Facing South, 180° turn ends facing:",North,East,West,South,(a),Applying Direction Sense rules step-by-step leads to Option (A): North.
+43,direction-sense,Direction Sense,Easy,"Walk 8 km W, 15 km N. Shortest distance?",16 km,17 km,20 km,23 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 17 km.
+44,direction-sense,Direction Sense,Easy,"Facing North-East, 90° clockwise ends facing:",South-East,South-West,North-West,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): South-East.
+45,direction-sense,Direction Sense,Easy,"Walk 9 km S, 12 km E. Shortest distance?",13 km,15 km,18 km,21 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 15 km.
+46,direction-sense,Direction Sense,Easy,"Facing West, 90° clockwise ends facing:",North,South,East,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): North.
+47,direction-sense,Direction Sense,Easy,"Walk 16 km E, 12 km N. Shortest distance?",18 km,20 km,24 km,28 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 20 km.
+48,direction-sense,Direction Sense,Easy,"Facing South-West, 180° turn ends facing:",North-East,North-West,South-East,East,(a),Applying Direction Sense rules step-by-step leads to Option (A): North-East.
+49,direction-sense,Direction Sense,Easy,"Walk 7 km W, 24 km S. Shortest distance?",24 km,25 km,26 km,31 km,(b),Applying Direction Sense rules step-by-step leads to Option (B): 25 km.
+50,direction-sense,Direction Sense,Easy,"Facing North, 360° turn ends facing:",North,South,East,West,(a),Applying Direction Sense rules step-by-step leads to Option (A): North.

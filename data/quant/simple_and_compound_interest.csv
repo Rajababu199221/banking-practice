@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,si-ci,Simple & Compound Interest,Medium,,SI on ₹1000 at 10% p.a. for 2 yrs:,100,200,210,220,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 200.
+2,si-ci,Simple & Compound Interest,Medium,,CI on ₹1000 at 10% p.a. for 2 yrs:,200,210,220,250,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 210.
+3,si-ci,Simple & Compound Interest,Medium,,CI − SI for 2 yrs on ₹10000 at 10%:,50,100,150,200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 100.
+4,si-ci,Simple & Compound Interest,Medium,,Amount on ₹5000 at 8% SI for 3 yrs:,6000,6200,6400,6500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 6200.
+5,si-ci,Simple & Compound Interest,Medium,,Rate if SI = P in 5 yrs:,10%,20%,25%,50%,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 20%.
+6,si-ci,Simple & Compound Interest,Medium,,SI on ₹2000 at 5% for 4 yrs:,300,400,500,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 400.
+7,si-ci,Simple & Compound Interest,Medium,,CI on ₹2000 at 10% for 1 yr:,100,200,210,400,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 200.
+8,si-ci,Simple & Compound Interest,Medium,,Effective annual rate for 5% half-yearly:,10%,10.25%,10.5%,11%,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 10.25%.
+9,si-ci,Simple & Compound Interest,Medium,,SI on ₹4000 at 6% for 2 yrs:,420,480,520,560,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 480.
+10,si-ci,Simple & Compound Interest,Medium,,CI on ₹10000 at 20% for 1 yr:,1000,2000,2400,4000,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 2000.
+11,si-ci,Simple & Compound Interest,Medium,,SI on ₹3000 at 12% for 2 yrs:,620,720,820,900,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+12,si-ci,Simple & Compound Interest,Medium,,CI on ₹5000 at 10% for 2 yrs:,1000,1050,1100,1200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1050.
+13,si-ci,Simple & Compound Interest,Medium,,Time for sum to double at 10% SI:,5 yrs,10 yrs,15 yrs,20 yrs,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 10 yrs.
+14,si-ci,Simple & Compound Interest,Medium,,SI on ₹1500 at 8% for 5 yrs:,500,600,700,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 600.
+15,si-ci,Simple & Compound Interest,Medium,,Amount on ₹1000 at 10% CI for 2 yrs:,1100,1210,1220,1331,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1210.
+16,si-ci,Simple & Compound Interest,Medium,,SI on ₹6000 at 5% for 3 yrs:,800,900,1000,1200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+17,si-ci,Simple & Compound Interest,Medium,,Amount on ₹1000 at 10% CI for 3 yrs:,1210,1331,1300,1464,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1331.
+18,si-ci,Simple & Compound Interest,Medium,,SI on ₹8000 at 7.5% for 2 yrs:,1000,1200,1400,1600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1200.
+19,si-ci,Simple & Compound Interest,Medium,,SI on ₹2500 at 4% for 3 yrs:,250,300,350,400,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 300.
+20,si-ci,Simple & Compound Interest,Medium,,SI on ₹10000 at 9% for 1 yr:,800,900,1000,1100,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+21,si-ci,Simple & Compound Interest,Medium,,SI on ₹1200 at 10% for 2 yrs:,200,240,280,300,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 240.
+22,si-ci,Simple & Compound Interest,Medium,,SI on ₹3500 at 6% for 2 yrs:,400,420,440,460,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 420.
+23,si-ci,Simple & Compound Interest,Medium,,SI on ₹4500 at 10% for 2 yrs:,800,900,950,1000,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+24,si-ci,Simple & Compound Interest,Medium,,SI on ₹5500 at 8% for 2 yrs:,800,880,900,960,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 880.
+25,si-ci,Simple & Compound Interest,Medium,,SI on ₹7000 at 5% for 3 yrs:,950,1050,1100,1200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1050.
+26,si-ci,Simple & Compound Interest,Medium,,SI on ₹9000 at 4% for 2 yrs:,680,720,760,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+27,si-ci,Simple & Compound Interest,Medium,,SI on ₹10000 at 6% for 3 yrs:,1600,1800,2000,2200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1800.
+28,si-ci,Simple & Compound Interest,Medium,,SI on ₹2000 at 12% for 3 yrs:,620,720,820,920,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+29,si-ci,Simple & Compound Interest,Medium,,SI on ₹3000 at 7% for 2 yrs:,380,420,460,500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 420.
+30,si-ci,Simple & Compound Interest,Medium,,SI on ₹4000 at 9% for 2 yrs:,680,720,760,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+31,si-ci,Simple & Compound Interest,Medium,,SI on ₹5000 at 12% for 1 yr:,500,600,700,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 600.
+32,si-ci,Simple & Compound Interest,Medium,,SI on ₹6000 at 8% for 2 yrs:,860,960,1060,1160,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 960.
+33,si-ci,Simple & Compound Interest,Medium,,SI on ₹7000 at 10% for 2 yrs:,1200,1400,1600,1800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1400.
+34,si-ci,Simple & Compound Interest,Medium,,SI on ₹8000 at 5% for 4 yrs:,1400,1600,1800,2000,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1600.
+35,si-ci,Simple & Compound Interest,Medium,,SI on ₹9000 at 10% for 1 yr:,800,900,1000,1100,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+36,si-ci,Simple & Compound Interest,Medium,,SI on ₹10000 at 5% for 2 yrs:,800,1000,1200,1500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1000.
+37,si-ci,Simple & Compound Interest,Medium,,SI on ₹2500 at 8% for 2 yrs:,350,400,450,500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 400.
+38,si-ci,Simple & Compound Interest,Medium,,SI on ₹3500 at 10% for 2 yrs:,600,700,800,900,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 700.
+39,si-ci,Simple & Compound Interest,Medium,,SI on ₹4500 at 6% for 2 yrs:,500,540,580,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 540.
+40,si-ci,Simple & Compound Interest,Medium,,SI on ₹5500 at 10% for 2 yrs:,1000,1100,1200,1300,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1100.
+41,si-ci,Simple & Compound Interest,Medium,,SI on ₹6500 at 8% for 2 yrs:,940,1040,1140,1240,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1040.
+42,si-ci,Simple & Compound Interest,Medium,,SI on ₹7500 at 4% for 2 yrs:,500,600,700,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 600.
+43,si-ci,Simple & Compound Interest,Medium,,SI on ₹8500 at 6% for 2 yrs:,920,1020,1120,1220,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1020.
+44,si-ci,Simple & Compound Interest,Medium,,SI on ₹9500 at 10% for 2 yrs:,1800,1900,2000,2100,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1900.
+45,si-ci,Simple & Compound Interest,Medium,,SI on ₹1500 at 10% for 3 yrs:,400,450,500,550,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 450.
+46,si-ci,Simple & Compound Interest,Medium,,SI on ₹2200 at 5% for 2 yrs:,200,220,240,260,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 220.
+47,si-ci,Simple & Compound Interest,Medium,,SI on ₹3200 at 5% for 3 yrs:,420,480,540,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 480.
+48,si-ci,Simple & Compound Interest,Medium,,SI on ₹4200 at 5% for 2 yrs:,380,420,460,500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 420.
+49,si-ci,Simple & Compound Interest,Medium,,SI on ₹5200 at 5% for 2 yrs:,480,520,560,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 520.
+50,si-ci,Simple & Compound Interest,Medium,,SI on ₹6200 at 5% for 2 yrs:,580,620,660,700,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 620.

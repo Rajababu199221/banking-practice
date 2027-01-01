@@ -1,0 +1,1001 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,average,Average,Easy,,"Average of 10, 20, 30, 40, 50:",25,30,35,40,(b),Applying the standard Average formula/method to the given values yields Option (B): 30.
+2,average,Average,Easy,,Average of first 10 natural numbers:,5,5.5,6,6.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 5.5.
+3,average,Average,Easy,,Average of 5 numbers is 24. Sum?,100,110,120,130,(c),Applying the standard Average formula/method to the given values yields Option (C): 120.
+4,average,Average,Easy,,"Average of 4 even numbers: 2, 4, 6, 8:",4,5,6,7,(b),Applying the standard Average formula/method to the given values yields Option (B): 5.
+5,average,Average,Easy,,Average speed: 40 km/h and 60 km/h over equal distance:,50,48,52,45,(b),Applying the standard Average formula/method to the given values yields Option (B): 48.
+6,average,Average,Easy,,"Average of 12, 18, 24, 30:",19,21,22,24,(b),Applying the standard Average formula/method to the given values yields Option (B): 21.
+7,average,Average,Easy,,Average age of 4 boys is 15. Add 20-year-old. New avg?,15.5,16,16.5,17,(b),Applying the standard Average formula/method to the given values yields Option (B): 16.
+8,average,Average,Easy,,Average of first 5 odd numbers:,4,5,6,7,(b),Applying the standard Average formula/method to the given values yields Option (B): 5.
+9,average,Average,Easy,,"Average of 100, 200, 300:",150,200,250,300,(b),Applying the standard Average formula/method to the given values yields Option (B): 200.
+10,average,Average,Easy,,3 numbers avg 18. Two are 15 and 20. Third?,17,18,19,20,(c),Applying the standard Average formula/method to the given values yields Option (C): 19.
+11,average,Average,Easy,,"Average of 5, 10, 15, 20:",10,12.5,15,17.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 12.5.
+12,average,Average,Easy,,Average of first 20 natural numbers:,10,10.5,11,11.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 10.5.
+13,average,Average,Easy,,Average of 8 numbers is 15. Sum?,100,110,120,130,(c),Applying the standard Average formula/method to the given values yields Option (C): 120.
+14,average,Average,Easy,,"Average of 30, 40, 50, 60:",40,45,50,55,(b),Applying the standard Average formula/method to the given values yields Option (B): 45.
+15,average,Average,Easy,,"Average of 7, 14, 21, 28, 35:",18,21,24,28,(b),Applying the standard Average formula/method to the given values yields Option (B): 21.
+16,average,Average,Easy,,"Average of 2, 6, 10, 14:",6,8,10,12,(b),Applying the standard Average formula/method to the given values yields Option (B): 8.
+17,average,Average,Easy,,Average of 6 numbers is 20. Sum?,100,110,120,140,(c),Applying the standard Average formula/method to the given values yields Option (C): 120.
+18,average,Average,Easy,,Average of first 6 even numbers:,6,7,8,9,(b),Applying the standard Average formula/method to the given values yields Option (B): 7.
+19,average,Average,Easy,,"Average of 50, 60, 70:",55,60,65,70,(b),Applying the standard Average formula/method to the given values yields Option (B): 60.
+20,average,Average,Easy,,"Average of 9, 12, 15, 18:",12,13.5,14,15,(b),Applying the standard Average formula/method to the given values yields Option (B): 13.5.
+21,average,Average,Easy,,"Average of 1, 3, 5, 7, 9:",4,5,6,7,(b),Applying the standard Average formula/method to the given values yields Option (B): 5.
+22,average,Average,Easy,,Average of 4 numbers is 25. Sum?,80,90,100,120,(c),Applying the standard Average formula/method to the given values yields Option (C): 100.
+23,average,Average,Easy,,"Average of 20, 30, 40:",25,30,35,40,(b),Applying the standard Average formula/method to the given values yields Option (B): 30.
+24,average,Average,Easy,,Average of first 4 multiples of 5:,10,12.5,15,20,(b),Applying the standard Average formula/method to the given values yields Option (B): 12.5.
+25,average,Average,Easy,,"Average of 11, 13, 15, 17:",13,14,15,16,(b),Applying the standard Average formula/method to the given values yields Option (B): 14.
+26,average,Average,Easy,,Average of 10 numbers is 12. Sum?,100,110,120,140,(c),Applying the standard Average formula/method to the given values yields Option (C): 120.
+27,average,Average,Easy,,"Average of 100, 150, 200:",125,150,175,200,(b),Applying the standard Average formula/method to the given values yields Option (B): 150.
+28,average,Average,Easy,,Average of first 8 natural numbers:,4,4.5,5,5.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 4.5.
+29,average,Average,Easy,,"Average of 16, 20, 24:",18,20,22,24,(b),Applying the standard Average formula/method to the given values yields Option (B): 20.
+30,average,Average,Easy,,Average of 3 numbers is 40. Sum?,100,110,120,150,(c),Applying the standard Average formula/method to the given values yields Option (C): 120.
+31,average,Average,Easy,,"Average of 4, 8, 12, 16, 20:",10,12,14,16,(b),Applying the standard Average formula/method to the given values yields Option (B): 12.
+32,average,Average,Easy,,"Average of 25, 35, 45:",30,35,40,45,(b),Applying the standard Average formula/method to the given values yields Option (B): 35.
+33,average,Average,Easy,,Average of first 12 natural numbers:,6,6.5,7,7.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 6.5.
+34,average,Average,Easy,,Average of 7 numbers is 10. Sum?,60,70,80,90,(b),Applying the standard Average formula/method to the given values yields Option (B): 70.
+35,average,Average,Easy,,"Average of 60, 80, 100:",70,80,90,100,(b),Applying the standard Average formula/method to the given values yields Option (B): 80.
+36,average,Average,Easy,,"Average of 15, 25, 35, 45:",25,30,35,40,(b),Applying the standard Average formula/method to the given values yields Option (B): 30.
+37,average,Average,Easy,,Average of first 3 odd numbers:,2,3,4,5,(b),Applying the standard Average formula/method to the given values yields Option (B): 3.
+38,average,Average,Easy,,Average of 9 numbers is 20. Sum?,160,180,200,220,(b),Applying the standard Average formula/method to the given values yields Option (B): 180.
+39,average,Average,Easy,,"Average of 80, 90, 100:",85,90,95,100,(b),Applying the standard Average formula/method to the given values yields Option (B): 90.
+40,average,Average,Easy,,"Average of 2, 4, 6, 8, 10:",5,6,7,8,(b),Applying the standard Average formula/method to the given values yields Option (B): 6.
+41,average,Average,Easy,,"Average of 12, 16, 20:",14,16,18,20,(b),Applying the standard Average formula/method to the given values yields Option (B): 16.
+42,average,Average,Easy,,Average of 2 numbers is 50. Sum?,80,100,120,150,(b),Applying the standard Average formula/method to the given values yields Option (B): 100.
+43,average,Average,Easy,,"Average of 10, 15, 20, 25:",15,17.5,20,22.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 17.5.
+44,average,Average,Easy,,Average of first 6 natural numbers:,3,3.5,4,4.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 3.5.
+45,average,Average,Easy,,"Average of 40, 50, 60:",45,50,55,60,(b),Applying the standard Average formula/method to the given values yields Option (B): 50.
+46,average,Average,Easy,,Average of 5 numbers is 14. Sum?,60,70,80,90,(b),Applying the standard Average formula/method to the given values yields Option (B): 70.
+47,average,Average,Easy,,"Average of 3, 6, 9, 12:",6,7.5,8,9,(b),Applying the standard Average formula/method to the given values yields Option (B): 7.5.
+48,average,Average,Easy,,"Average of 70, 80, 90:",75,80,85,90,(b),Applying the standard Average formula/method to the given values yields Option (B): 80.
+49,average,Average,Easy,,Average of first 4 natural numbers:,2,2.5,3,3.5,(b),Applying the standard Average formula/method to the given values yields Option (B): 2.5.
+50,average,Average,Easy,,"Average of 11, 22, 33:",20,22,24,26,(b),Applying the standard Average formula/method to the given values yields Option (B): 22.
+51,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2023 deposits across all branches:,600,700,750,800,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 700.
+52,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2024 deposits across all branches:,780,840,860,900,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 840.
+53,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Deposit growth % in North (2023 to 2024):,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+54,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of West 2024 deposits to East 2024 deposits:,2:1,5:2,3:1,4:1,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 5:2.
+55,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average 2024 loans across 4 branches:,100,110,120,130,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 120.
+56,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2023 deposits:,120,150,180,200,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 150.
+57,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2024 loans:,60,80,100,120,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 80.
+58,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2024 loans:,400,440,480,520,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 480.
+59,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West minus East 2023 deposits:,100,150,200,250,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 200.
+60,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 loan-to-deposit ratio:,1/2,2/3,3/4,4/5,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 2/3.
+61,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average 2023 deposits:,150,175,200,225,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 175.
+62,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average 2024 deposits:,190,210,220,240,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 210.
+63,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Growth % in South deposits:,10%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+64,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Growth % in East deposits:,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+65,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Growth % in West deposits:,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+66,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Highest 2024 deposit branch:,North,West,South,East,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): West.
+67,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Lowest 2024 loan branch:,North,East,South,West,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): East.
+68,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio North:South 2024 loans:,3:2,4:3,2:1,5:4,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 4:3.
+69,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Sum of North & South 2023 deposits:,300,350,400,450,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 350.
+70,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Sum of East & West 2024 loans:,240,280,300,320,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 280.
+71,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Overall deposit growth 2023 to 2024:,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+72,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Overall 2024 loan-to-deposit ratio:,1/2,4/7,2/3,3/4,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 2/3.
+73,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2024 loans:,160,200,240,300,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 200.
+74,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2024 loans:,100,120,140,160,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 120.
+75,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 loans:,120,160,180,200,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 160.
+76,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2023 deposits:,80,100,120,150,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 100.
+77,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2023 deposits:,200,250,300,350,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 250.
+78,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2023 deposits:,180,200,220,240,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 200.
+79,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2024 deposits:,150,180,200,210,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 180.
+80,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2024 deposits:,100,120,140,150,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 120.
+81,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2024 deposits:,250,300,320,350,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 300.
+82,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 deposits:,200,240,260,280,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 240.
+83,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in North deposits:,30,40,50,60,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 40.
+84,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in South deposits:,20,30,40,50,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 30.
+85,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in East deposits:,10,20,25,30,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20.
+86,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in West deposits:,40,50,60,70,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 50.
+87,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total deposit increase 2023 to 2024:,120,140,150,160,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 140.
+88,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio East:North 2023 deposits:,1:3,1:2,2:3,3:4,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 1:2.
+89,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio South:West 2023 deposits:,2:5,3:5,1:2,4:5,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 3:5.
+90,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Sum of all 2023 & 2024 deposits:,1440,1540,1600,1640,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 1540.
+91,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average of North & South 2024 loans:,120,140,150,160,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 140.
+92,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average of East & West 2023 deposits:,150,175,200,225,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 175.
+93,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2024 deposits minus loans:,80,100,120,150,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 100.
+94,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 deposits minus loans:,60,80,100,120,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 80.
+95,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2024 deposits minus loans:,40,60,80,100,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 60.
+96,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2024 deposits minus loans:,20,40,60,80,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 40.
+97,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2024 deposits minus loans:,360,400,420,440,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 400.
+98,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of East to South 2024 loans:,1:2,2:3,3:4,3:5,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 2:3.
+99,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of South to North 2023 deposits:,2:3,3:4,4:5,5:6,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 3:4.
+100,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of North to West 2024 deposits:,3:4,4:5,5:6,2:3,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 4:5.
+101,mensuration,Mensuration,Medium,,Area of square with side 12 cm:,48,144,169,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 144.
+102,mensuration,Mensuration,Medium,,Perimeter of rectangle 10 × 6:,16,32,60,120,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 32.
+103,mensuration,Mensuration,Medium,,"Area of triangle: base 10, height 8:",20,40,80,18,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+104,mensuration,Mensuration,Medium,,Volume of cube with side 5 cm:,25,125,150,75,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 125.
+105,mensuration,Mensuration,Medium,,Circumference formula for circle of radius r:,πr²,2πr,πd²,r²,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 2πr.
+106,mensuration,Mensuration,Medium,,Area of square side 9:,36,81,72,18,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 81.
+107,mensuration,Mensuration,Medium,,Area of rectangle 12 × 5:,34,60,120,17,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+108,mensuration,Mensuration,Medium,,Volume of cuboid 4 × 5 × 6:,60,120,150,240,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 120.
+109,mensuration,Mensuration,Medium,,Perimeter of square side 7:,14,28,49,21,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 28.
+110,mensuration,Mensuration,Medium,,Area of circle r = 7 (π = 22/7):,44,154,308,77,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 154.
+111,mensuration,Mensuration,Medium,,Area of square side 15:,60,225,150,30,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 225.
+112,mensuration,Mensuration,Medium,,Perimeter of rectangle 8 × 4:,12,24,32,64,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 24.
+113,mensuration,Mensuration,Medium,,Volume of cube side 4:,16,64,96,48,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 64.
+114,mensuration,Mensuration,Medium,,"Area of triangle base 12, height 6:",18,36,72,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 36.
+115,mensuration,Mensuration,Medium,,Total surface area of cube side a:,4a²,6a²,a³,12a,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 6a².
+116,mensuration,Mensuration,Medium,,Area of square side 20:,80,400,200,100,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 400.
+117,mensuration,Mensuration,Medium,,Area of rectangle 15 × 4:,38,60,120,19,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+118,mensuration,Mensuration,Medium,,Volume of cube side 3:,9,27,54,36,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 27.
+119,mensuration,Mensuration,Medium,,Perimeter of square side 11:,22,44,121,33,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 44.
+120,mensuration,Mensuration,Medium,,Volume of cuboid 2 × 3 × 10:,30,60,90,120,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+121,mensuration,Mensuration,Medium,,Area of square side 6:,24,36,12,72,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 36.
+122,mensuration,Mensuration,Medium,,Perimeter of rectangle 9 × 3:,12,24,27,54,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 24.
+123,mensuration,Mensuration,Medium,,"Area of triangle base 6, height 10:",16,30,60,20,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 30.
+124,mensuration,Mensuration,Medium,,Volume of cube side 2:,4,8,16,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 8.
+125,mensuration,Mensuration,Medium,,Area of square side 8:,32,64,16,128,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 64.
+126,mensuration,Mensuration,Medium,,Area of rectangle 14 × 5:,38,70,140,19,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 70.
+127,mensuration,Mensuration,Medium,,Perimeter of square side 10:,20,40,100,30,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+128,mensuration,Mensuration,Medium,,Volume of cuboid 5 × 5 × 5:,75,125,150,250,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 125.
+129,mensuration,Mensuration,Medium,,"Area of triangle base 14, height 4:",18,28,56,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 28.
+130,mensuration,Mensuration,Medium,,Area of square side 5:,20,25,10,50,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 25.
+131,mensuration,Mensuration,Medium,,Perimeter of rectangle 7 × 5:,12,24,35,70,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 24.
+132,mensuration,Mensuration,Medium,,Volume of cube side 6:,36,216,108,72,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 216.
+133,mensuration,Mensuration,Medium,,Area of square side 13:,52,169,26,130,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 169.
+134,mensuration,Mensuration,Medium,,Area of rectangle 16 × 2:,18,32,64,36,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 32.
+135,mensuration,Mensuration,Medium,,Perimeter of square side 9:,18,36,81,27,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 36.
+136,mensuration,Mensuration,Medium,,"Area of triangle base 8, height 8:",16,32,64,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 32.
+137,mensuration,Mensuration,Medium,,Volume of cuboid 3 × 4 × 5:,30,60,90,120,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 60.
+138,mensuration,Mensuration,Medium,,Area of square side 11:,44,121,22,110,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 121.
+139,mensuration,Mensuration,Medium,,Perimeter of rectangle 6 × 2:,8,16,12,24,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 16.
+140,mensuration,Mensuration,Medium,,Volume of cube side 1:,0,1,3,6,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 1.
+141,mensuration,Mensuration,Medium,,Area of square side 4:,8,16,12,32,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 16.
+142,mensuration,Mensuration,Medium,,Area of rectangle 11 × 3:,14,33,28,66,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 33.
+143,mensuration,Mensuration,Medium,,Perimeter of square side 12:,24,48,144,36,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 48.
+144,mensuration,Mensuration,Medium,,"Area of triangle base 10, height 4:",14,20,40,30,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 20.
+145,mensuration,Mensuration,Medium,,Volume of cuboid 2 × 4 × 5:,20,40,60,80,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+146,mensuration,Mensuration,Medium,,Area of square side 14:,56,196,28,98,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 196.
+147,mensuration,Mensuration,Medium,,Perimeter of rectangle 12 × 3:,15,30,36,72,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 30.
+148,mensuration,Mensuration,Medium,,Volume of cube side 7:,49,343,147,98,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 343.
+149,mensuration,Mensuration,Medium,,"Area of triangle base 16, height 5:",20,40,80,60,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 40.
+150,mensuration,Mensuration,Medium,,Area of square side 16:,64,256,128,32,(b),Applying the standard Mensuration formula/method to the given values yields Option (B): 256.
+151,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹20/kg and ₹30/kg to get ₹24/kg. Ratio?,2:3,3:2,1:2,3:4,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 3:2.
+152,mixture-allegations,Mixture & Allegations,Medium,,60 L milk:water is 2:1. Water to add for 1:1?,10 L,20 L,30 L,40 L,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 20 L.
+153,mixture-allegations,Mixture & Allegations,Medium,,Alligation ratio for mean 50 from 40 and 70:,1:2,2:1,3:2,2:3,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 2:1.
+154,mixture-allegations,Mixture & Allegations,Medium,,40 L mixture has 10% water. Water quantity?,2 L,4 L,6 L,8 L,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 4 L.
+155,mixture-allegations,Mixture & Allegations,Medium,,Equal quantities of 20% and 40% acid mixed. Mean %?,25%,30%,35%,40%,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 30%.
+156,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹15/L and ₹25/L to get ₹18/L. Ratio?,7:3,3:7,2:3,3:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 7:3.
+157,mixture-allegations,Mixture & Allegations,Medium,,50 L alcohol:water is 3:2. Alcohol volume?,20 L,30 L,35 L,40 L,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 30 L.
+158,mixture-allegations,Mixture & Allegations,Medium,,Weighted average of 10 (wt 2) and 20 (wt 3):,14,15,16,17,(c),Applying the standard Mixture & Allegations formula/method to the given values yields Option (C): 16.
+159,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹12/kg and ₹18/kg to get ₹15/kg. Ratio?,1:1,1:2,2:1,2:3,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+160,mixture-allegations,Mixture & Allegations,Medium,,80 L solution has 25% salt. Salt weight?,15,20,25,30,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 20.
+161,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹40/kg and ₹60/kg to get ₹50/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+162,mixture-allegations,Mixture & Allegations,Medium,,30 L milk:water is 4:1. Milk volume?,20 L,24 L,25 L,26 L,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 24 L.
+163,mixture-allegations,Mixture & Allegations,Medium,,Mix 10% and 30% solutions equally. Resulting %?,15%,20%,25%,30%,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 20%.
+164,mixture-allegations,Mixture & Allegations,Medium,,Alligation ratio for mean 25 from 20 and 35:,1:2,2:1,3:2,2:3,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 2:1.
+165,mixture-allegations,Mixture & Allegations,Medium,,100 L mixture has 5% sugar. Sugar?,3,5,7,10,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 5.
+166,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹30/kg and ₹50/kg to get ₹38/kg. Ratio?,3:2,2:3,1:1,4:1,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 3:2.
+167,mixture-allegations,Mixture & Allegations,Medium,,90 L mixture ratio 7:2. First part?,63,70,72,75,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 63.
+168,mixture-allegations,Mixture & Allegations,Medium,,Mix 0% water (pure) and 100% water equally. % water?,25%,50%,75%,100%,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 50%.
+169,mixture-allegations,Mixture & Allegations,Medium,,Alligation ratio for mean 12 from 8 and 18:,3:2,2:3,1:2,2:1,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 3:2.
+170,mixture-allegations,Mixture & Allegations,Medium,,120 L mixture has 15% impurity. Impurity?,12,18,20,24,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 18.
+171,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹10/kg and ₹20/kg to get ₹14/kg. Ratio?,3:2,2:3,1:2,2:1,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 3:2.
+172,mixture-allegations,Mixture & Allegations,Medium,,45 L ratio 4:5. First part?,15,20,25,30,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 20.
+173,mixture-allegations,Mixture & Allegations,Medium,,Mean of 10 (wt 1) and 20 (wt 1):,12,15,16,18,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 15.
+174,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹25/kg and ₹35/kg to get ₹28/kg. Ratio?,7:3,3:7,2:3,3:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 7:3.
+175,mixture-allegations,Mixture & Allegations,Medium,,200 L mixture has 20% spirit. Spirit?,20,40,50,60,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 40.
+176,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹50/kg and ₹70/kg to get ₹60/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+177,mixture-allegations,Mixture & Allegations,Medium,,70 L ratio 5:2. First part?,40,50,55,60,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 50.
+178,mixture-allegations,Mixture & Allegations,Medium,,Mean of 20 (wt 3) and 40 (wt 1):,25,30,35,38,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 25.
+179,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹16/kg and ₹24/kg to get ₹20/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+180,mixture-allegations,Mixture & Allegations,Medium,,150 L mixture has 30% acid. Acid?,35,45,50,55,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 45.
+181,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹8/kg and ₹16/kg to get ₹12/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+182,mixture-allegations,Mixture & Allegations,Medium,,80 L ratio 3:5. Second part?,30,50,40,60,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 50.
+183,mixture-allegations,Mixture & Allegations,Medium,,Mean of 30 (wt 1) and 60 (wt 2):,40,50,45,55,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 50.
+184,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹22/kg and ₹32/kg to get ₹27/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+185,mixture-allegations,Mixture & Allegations,Medium,,300 L mixture has 10% water. Water?,20,30,40,50,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 30.
+186,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹14/kg and ₹26/kg to get ₹20/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+187,mixture-allegations,Mixture & Allegations,Medium,,100 L ratio 1:4. First part?,10,20,25,40,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 20.
+188,mixture-allegations,Mixture & Allegations,Medium,,Mean of 5 (wt 3) and 15 (wt 1):,7.5,8,10,12,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 7.5.
+189,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹35/kg and ₹45/kg to get ₹40/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+190,mixture-allegations,Mixture & Allegations,Medium,,400 L mixture has 25% milk. Milk?,80,100,120,150,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 100.
+191,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹18/kg and ₹28/kg to get ₹23/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+192,mixture-allegations,Mixture & Allegations,Medium,,120 L ratio 5:7. First part?,40,50,60,70,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 50.
+193,mixture-allegations,Mixture & Allegations,Medium,,Mean of 12 (wt 1) and 24 (wt 1):,15,18,20,21,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 18.
+194,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹42/kg and ₹52/kg to get ₹47/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+195,mixture-allegations,Mixture & Allegations,Medium,,500 L mixture has 12% salt. Salt?,50,60,70,80,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 60.
+196,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹28/kg and ₹38/kg to get ₹33/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+197,mixture-allegations,Mixture & Allegations,Medium,,150 L ratio 2:3. First part?,50,60,75,90,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 60.
+198,mixture-allegations,Mixture & Allegations,Medium,,Mean of 16 (wt 1) and 32 (wt 1):,20,24,26,28,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 24.
+199,mixture-allegations,Mixture & Allegations,Medium,,Mix ₹60/kg and ₹80/kg to get ₹70/kg. Ratio?,1:1,2:3,3:2,1:2,(a),Applying the standard Mixture & Allegations formula/method to the given values yields Option (A): 1:1.
+200,mixture-allegations,Mixture & Allegations,Medium,,600 L mixture has 15% sugar. Sugar?,60,90,100,120,(b),Applying the standard Mixture & Allegations formula/method to the given values yields Option (B): 90.
+201,number-series,Number Series,Medium,,"2, 6, 12, 20, 30, ?",36,40,42,48,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 42.
+202,number-series,Number Series,Medium,,"3, 9, 27, 81, ?",162,216,243,324,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 243.
+203,number-series,Number Series,Medium,,"1, 4, 9, 16, 25, ?",30,36,42,49,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 36.
+204,number-series,Number Series,Medium,,"Wrong term: 2, 4, 8, 14, 32, 64",8,14,32,64,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 14.
+205,number-series,Number Series,Medium,,"5, 11, 23, 47, ?",93,95,97,99,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 95.
+206,number-series,Number Series,Medium,,"100, 91, 82, 73, ?",62,64,65,66,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 64.
+207,number-series,Number Series,Medium,,"1, 8, 27, 64, ?",100,125,144,216,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 125.
+208,number-series,Number Series,Medium,,"2, 3, 5, 7, 11, ?",12,13,14,15,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 13.
+209,number-series,Number Series,Medium,,"4, 12, 36, 108, ?",216,324,432,540,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 324.
+210,number-series,Number Series,Medium,,"Wrong term: 1, 3, 6, 10, 16, 21",6,10,16,21,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 16.
+211,number-series,Number Series,Medium,,"10, 20, 40, 80, ?",120,140,160,180,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 160.
+212,number-series,Number Series,Medium,,"2, 5, 10, 17, 26, ?",35,37,39,41,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 37.
+213,number-series,Number Series,Medium,,"81, 27, 9, 3, ?",0,1,2,6,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 1.
+214,number-series,Number Series,Medium,,"7, 14, 28, 56, ?",84,98,112,128,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 112.
+215,number-series,Number Series,Medium,,"1, 2, 4, 7, 11, ?",15,16,17,18,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 16.
+216,number-series,Number Series,Medium,,"6, 11, 21, 36, 56, ?",76,81,86,91,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 81.
+217,number-series,Number Series,Medium,,"120, 60, 30, 15, ?",5,7.5,10,12,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 7.5.
+218,number-series,Number Series,Medium,,"2, 6, 18, 54, ?",108,162,216,324,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 162.
+219,number-series,Number Series,Medium,,"11, 22, 33, 44, ?",50,55,60,66,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 55.
+220,number-series,Number Series,Medium,,"0, 3, 8, 15, 24, ?",33,35,37,40,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 35.
+221,number-series,Number Series,Medium,,"5, 10, 20, 40, ?",60,70,80,100,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 80.
+222,number-series,Number Series,Medium,,"200, 180, 160, 140, ?",100,110,120,130,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 120.
+223,number-series,Number Series,Medium,,"1, 5, 13, 29, ?",53,57,61,65,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 61.
+224,number-series,Number Series,Medium,,"9, 16, 25, 36, ?",45,49,56,64,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 49.
+225,number-series,Number Series,Medium,,"3, 6, 12, 24, ?",36,42,48,60,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 48.
+226,number-series,Number Series,Medium,,"50, 45, 40, 35, ?",25,30,32,34,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 30.
+227,number-series,Number Series,Medium,,"2, 7, 17, 37, ?",67,77,87,97,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 77.
+228,number-series,Number Series,Medium,,"1, 3, 9, 27, ?",54,81,108,243,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 81.
+229,number-series,Number Series,Medium,,"14, 21, 28, 35, ?",40,42,45,49,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 42.
+230,number-series,Number Series,Medium,,"8, 27, 64, 125, ?",196,216,256,343,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 216.
+231,number-series,Number Series,Medium,,"6, 12, 24, 48, ?",72,84,96,108,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 96.
+232,number-series,Number Series,Medium,,"90, 80, 70, 60, ?",40,45,50,55,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 50.
+233,number-series,Number Series,Medium,,"4, 9, 19, 39, ?",69,79,89,99,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 79.
+234,number-series,Number Series,Medium,,"16, 32, 64, 128, ?",192,224,256,512,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 256.
+235,number-series,Number Series,Medium,,"15, 30, 45, 60, ?",70,75,80,90,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 75.
+236,number-series,Number Series,Medium,,"2, 10, 50, 250, ?",500,750,1000,1250,(d),Applying the standard Number Series formula/method to the given values yields Option (D): 1250.
+237,number-series,Number Series,Medium,,"300, 270, 240, 210, ?",160,170,180,190,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 180.
+238,number-series,Number Series,Medium,,"1, 4, 13, 40, ?",100,121,120,160,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 121.
+239,number-series,Number Series,Medium,,"25, 36, 49, 64, ?",72,81,90,100,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 81.
+240,number-series,Number Series,Medium,,"12, 24, 36, 48, ?",54,60,64,72,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 60.
+241,number-series,Number Series,Medium,,"3, 15, 75, 375, ?",1125,1500,1875,2250,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 1875.
+242,number-series,Number Series,Medium,,"400, 350, 300, 250, ?",150,180,200,220,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 200.
+243,number-series,Number Series,Medium,,"2, 5, 11, 23, ?",45,47,49,51,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 47.
+244,number-series,Number Series,Medium,,"64, 125, 216, 343, ?",400,512,625,729,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 512.
+245,number-series,Number Series,Medium,,"18, 36, 54, 72, ?",80,90,96,108,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 90.
+246,number-series,Number Series,Medium,,"1, 6, 36, 216, ?",432,1080,1296,1500,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 1296.
+247,number-series,Number Series,Medium,,"500, 450, 400, 350, ?",250,280,300,320,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 300.
+248,number-series,Number Series,Medium,,"3, 8, 18, 38, ?",68,78,88,98,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 78.
+249,number-series,Number Series,Medium,,"36, 49, 64, 81, ?",90,100,110,121,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 100.
+250,number-series,Number Series,Medium,,"20, 40, 60, 80, ?",90,100,110,120,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 100.
+251,percentages,Percentage,Easy,,Successive increase of 10% and 20% equals:,30%,32%,34%,36%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 32%.
+252,percentages,Percentage,Easy,,20% of 450 is:,80,85,90,95,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 90.
+253,percentages,Percentage,Easy,,"If A is 25% more than B, B is less than A by:",20%,25%,16.67%,30%,(a),Applying the standard Percentage formula/method to the given values yields Option (A): 20%.
+254,percentages,Percentage,Easy,,Fraction equivalent of 37.5%:,1/8,3/8,5/8,7/8,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 3/8.
+255,percentages,Percentage,Easy,,A number increased by 20% becomes 600. Original number?,480,500,520,540,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 500.
+256,percentages,Percentage,Easy,,Successive +10% then −10% net effect:,0%,−1%,+1%,−2%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): −1%.
+257,percentages,Percentage,Easy,,60 is what % of 240?,20%,25%,30%,40%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 25%.
+258,percentages,Percentage,Easy,,Population 1000 grows 10% yearly. After 2 years?,1100,1200,1210,1220,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 1210.
+259,percentages,Percentage,Easy,,"Price up 25%, consumption cut to keep spend same. Cut %?",15%,20%,25%,30%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 20%.
+260,percentages,Percentage,Easy,,15% of x = 45. x = ?,200,250,300,350,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 300.
+261,percentages,Percentage,Easy,,1/6 as a percentage:,12.5%,16.67%,20%,25%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 16.67%.
+262,percentages,Percentage,Easy,,Salary 40000 raised by 15%. New salary?,44000,45000,46000,48000,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 46000.
+263,percentages,Percentage,Easy,,30% of 200 + 40% of 300 = ?,160,180,200,220,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 200.
+264,percentages,Percentage,Easy,,"If 40% pass, % failing is:",40%,50%,60%,70%,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 60%.
+265,percentages,Percentage,Easy,,0.08 as a percentage:,0.8%,8%,80%,0.08%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 8%.
+266,percentages,Percentage,Easy,,Price down 20% to 800. Original price?,960,1000,1040,1100,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 1000.
+267,percentages,Percentage,Easy,,5% of 1200 = ?,50,60,70,80,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
+268,percentages,Percentage,Easy,,Successive −20% and −10% equals:,−28%,−30%,−32%,−26%,(a),Applying the standard Percentage formula/method to the given values yields Option (A): −28%.
+269,percentages,Percentage,Easy,,12.5% as fraction:,1/4,1/6,1/8,1/10,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 1/8.
+270,percentages,Percentage,Easy,,90 is what % of 300?,25%,30%,35%,40%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 30%.
+271,percentages,Percentage,Easy,,10% of 5000 = ?,400,500,600,700,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 500.
+272,percentages,Percentage,Easy,,25% of 800 = ?,150,180,200,220,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 200.
+273,percentages,Percentage,Easy,,50% of 640 = ?,300,320,340,360,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 320.
+274,percentages,Percentage,Easy,,75% of 200 = ?,125,150,175,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 150.
+275,percentages,Percentage,Easy,,1% of 10000 = ?,10,100,1000,1,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 100.
+276,percentages,Percentage,Easy,,20% of 1000 = ?,100,200,300,400,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 200.
+277,percentages,Percentage,Easy,,30% of 500 = ?,100,150,200,250,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 150.
+278,percentages,Percentage,Easy,,40% of 250 = ?,80,100,120,140,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 100.
+279,percentages,Percentage,Easy,,60% of 400 = ?,200,240,260,280,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 240.
+280,percentages,Percentage,Easy,,80% of 300 = ?,200,240,260,280,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 240.
+281,percentages,Percentage,Easy,,90% of 200 = ?,160,180,190,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 180.
+282,percentages,Percentage,Easy,,15% of 400 = ?,50,60,70,80,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
+283,percentages,Percentage,Easy,,35% of 200 = ?,60,70,80,90,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 70.
+284,percentages,Percentage,Easy,,45% of 400 = ?,160,180,200,220,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 180.
+285,percentages,Percentage,Easy,,55% of 200 = ?,100,110,120,130,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 110.
+286,percentages,Percentage,Easy,,65% of 200 = ?,120,130,140,150,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 130.
+287,percentages,Percentage,Easy,,85% of 200 = ?,160,170,180,190,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 170.
+288,percentages,Percentage,Easy,,95% of 200 = ?,180,190,195,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 190.
+289,percentages,Percentage,Easy,,2% of 5000 = ?,50,100,150,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 100.
+290,percentages,Percentage,Easy,,3% of 2000 = ?,40,60,80,100,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
+291,percentages,Percentage,Easy,,4% of 3000 = ?,100,120,140,160,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 120.
+292,percentages,Percentage,Easy,,6% of 500 = ?,20,30,40,50,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 30.
+293,percentages,Percentage,Easy,,7% of 400 = ?,24,28,32,36,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 28.
+294,percentages,Percentage,Easy,,8% of 500 = ?,30,40,50,60,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 40.
+295,percentages,Percentage,Easy,,9% of 300 = ?,21,27,30,33,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 27.
+296,percentages,Percentage,Easy,,12% of 500 = ?,50,60,70,80,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
+297,percentages,Percentage,Easy,,16% of 250 = ?,30,40,50,60,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 40.
+298,percentages,Percentage,Easy,,18% of 500 = ?,80,90,100,110,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 90.
+299,percentages,Percentage,Easy,,22% of 500 = ?,100,110,120,130,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 110.
+300,percentages,Percentage,Easy,,24% of 500 = ?,100,120,140,160,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 120.
+301,permutation-combination,Permutation & Combination,Hard,,Value of 5!:,60,120,240,720,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 120.
+302,permutation-combination,Permutation & Combination,Hard,,Value of ⁵C₂:,5,10,20,25,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 10.
+303,permutation-combination,Permutation & Combination,Hard,,Value of ⁴P₂:,6,12,24,8,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 12.
+304,permutation-combination,Permutation & Combination,Hard,,Value of 0!:,0,1,Undefined,−1,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+305,permutation-combination,Permutation & Combination,Hard,,Ways to arrange 3 distinct books on shelf:,3,6,9,12,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 6.
+306,permutation-combination,Permutation & Combination,Hard,,Value of ⁿC₀:,0,1,n,n!,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+307,permutation-combination,Permutation & Combination,Hard,,Value of ⁿCₙ:,0,1,n,n!,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+308,permutation-combination,Permutation & Combination,Hard,,Value of 3!:,3,6,9,12,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 6.
+309,permutation-combination,Permutation & Combination,Hard,,Value of 4!:,12,24,48,120,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 24.
+310,permutation-combination,Permutation & Combination,Hard,,Value of ⁶C₁:,1,6,12,36,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 6.
+311,permutation-combination,Permutation & Combination,Hard,,Value of ³P₃:,3,6,9,1,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 6.
+312,permutation-combination,Permutation & Combination,Hard,,Value of ⁵C₁:,1,5,10,25,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 5.
+313,permutation-combination,Permutation & Combination,Hard,,Value of 2!:,1,2,4,0,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 2.
+314,permutation-combination,Permutation & Combination,Hard,,Value of 1!:,0,1,2,−1,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+315,permutation-combination,Permutation & Combination,Hard,,Value of ⁴C₂:,4,6,12,24,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 6.
+316,permutation-combination,Permutation & Combination,Hard,,Value of ²P₂:,1,2,4,0,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 2.
+317,permutation-combination,Permutation & Combination,Hard,,Value of ⁷C₁:,1,7,14,49,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 7.
+318,permutation-combination,Permutation & Combination,Hard,,Value of ⁶C₆:,0,1,6,720,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+319,permutation-combination,Permutation & Combination,Hard,,Value of ⁸C₀:,0,1,8,40320,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+320,permutation-combination,Permutation & Combination,Hard,,Value of ⁵P₁:,1,5,10,25,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 5.
+321,permutation-combination,Permutation & Combination,Hard,,Value of ⁶C₂:,12,15,20,30,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 15.
+322,permutation-combination,Permutation & Combination,Hard,,Value of ³C₂:,2,3,6,9,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 3.
+323,permutation-combination,Permutation & Combination,Hard,,Value of ⁵C₃:,5,10,15,20,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 10.
+324,permutation-combination,Permutation & Combination,Hard,,Value of ⁴C₁:,1,4,8,16,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 4.
+325,permutation-combination,Permutation & Combination,Hard,,Value of ⁷C₀:,0,1,7,49,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+326,permutation-combination,Permutation & Combination,Hard,,Value of ⁸C₁:,1,8,16,64,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 8.
+327,permutation-combination,Permutation & Combination,Hard,,Value of ⁹C₀:,0,1,9,81,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+328,permutation-combination,Permutation & Combination,Hard,,Value of ¹⁰C₁:,1,10,20,100,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 10.
+329,permutation-combination,Permutation & Combination,Hard,,Value of ²C₁:,1,2,4,0,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 2.
+330,permutation-combination,Permutation & Combination,Hard,,Value of ³C₁:,1,3,6,9,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 3.
+331,permutation-combination,Permutation & Combination,Hard,,Value of ⁴C₄:,0,1,4,24,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+332,permutation-combination,Permutation & Combination,Hard,,Value of ⁵C₅:,0,1,5,120,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+333,permutation-combination,Permutation & Combination,Hard,,Value of ⁶C₀:,0,1,6,720,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+334,permutation-combination,Permutation & Combination,Hard,,Value of ⁷C₇:,0,1,7,5040,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+335,permutation-combination,Permutation & Combination,Hard,,Value of ⁸C₈:,0,1,8,40320,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+336,permutation-combination,Permutation & Combination,Hard,,Value of ⁹C₉:,0,1,9,362880,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+337,permutation-combination,Permutation & Combination,Hard,,Value of ¹⁰C₀:,0,1,10,100,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+338,permutation-combination,Permutation & Combination,Hard,,Value of ¹⁰C₁₀:,0,1,10,100,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+339,permutation-combination,Permutation & Combination,Hard,,Value of ¹C₀:,0,1,2,Undefined,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+340,permutation-combination,Permutation & Combination,Hard,,Value of ¹C₁:,0,1,2,Undefined,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+341,permutation-combination,Permutation & Combination,Hard,,Value of ¹P₁:,0,1,2,Undefined,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+342,permutation-combination,Permutation & Combination,Hard,,Value of ²P₁:,1,2,4,0,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 2.
+343,permutation-combination,Permutation & Combination,Hard,,Value of ³P₁:,1,3,6,9,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 3.
+344,permutation-combination,Permutation & Combination,Hard,,Value of ⁴P₁:,1,4,8,16,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 4.
+345,permutation-combination,Permutation & Combination,Hard,,Value of ⁶P₁:,1,6,12,36,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 6.
+346,permutation-combination,Permutation & Combination,Hard,,Value of ⁷P₁:,1,7,14,49,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 7.
+347,permutation-combination,Permutation & Combination,Hard,,Value of ⁸P₁:,1,8,16,64,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 8.
+348,permutation-combination,Permutation & Combination,Hard,,Value of ⁹P₁:,1,9,18,81,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 9.
+349,permutation-combination,Permutation & Combination,Hard,,Value of ¹⁰P₁:,1,10,20,100,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 10.
+350,permutation-combination,Permutation & Combination,Hard,,Value of ²C₂:,0,1,2,4,(b),Applying the standard Permutation & Combination formula/method to the given values yields Option (B): 1.
+351,probability,Probability,Hard,,Fair coin tossed once. P(Heads)?,1/4,1/2,3/4,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+352,probability,Probability,Hard,,Fair die rolled. P(even number)?,1/6,1/2,2/3,1/3,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+353,probability,Probability,Hard,,"Bag: 3 red, 7 blue balls. P(red)?",7/10,3/10,1/3,1/7,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/10.
+354,probability,Probability,Hard,,P(E) = 0.25. P(not E)?,0.25,0.75,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.75.
+355,probability,Probability,Hard,,Deck of 52 cards. P(Ace)?,1/52,1/13,4/13,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+356,probability,Probability,Hard,,Sample space of 2 coins has size:,2,4,6,8,(b),Applying the standard Probability formula/method to the given values yields Option (B): 4.
+357,probability,Probability,Hard,,Impossible event probability:,−1,0,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.
+358,probability,Probability,Hard,,Certain event probability:,0,1,0.5,2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1.
+359,probability,Probability,Hard,,Die rolled. P(6)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+360,probability,Probability,Hard,,Deck: P(red card)?,1/4,1/2,1/13,3/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+361,probability,Probability,Hard,,"Bag: 5 black, 5 white. P(white)?",1/4,1/2,1/5,3/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+362,probability,Probability,Hard,,Two dice: total outcomes?,12,36,24,6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 36.
+363,probability,Probability,Hard,,P(E) = 0.6. P(not E)?,0.6,0.4,0.5,1.6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.4.
+364,probability,Probability,Hard,,Die: P(prime)?,1/6,1/2,2/3,1/3,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+365,probability,Probability,Hard,,Deck: P(Spade)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+366,probability,Probability,Hard,,3 coins: total outcomes?,6,8,4,12,(b),Applying the standard Probability formula/method to the given values yields Option (B): 8.
+367,probability,Probability,Hard,,"Bag: 2 red, 8 green. P(red)?",4/5,1/5,1/4,1/8,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/5.
+368,probability,Probability,Hard,,Die: P(number > 6)?,1/6,0,1,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.
+369,probability,Probability,Hard,,P(E) = 1/3. P(not E)?,1/3,2/3,1,0,(b),Applying the standard Probability formula/method to the given values yields Option (B): 2/3.
+370,probability,Probability,Hard,,Deck: P(King)?,1/52,1/13,1/4,4/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+371,probability,Probability,Hard,,Coin: P(Tails)?,1/4,1/2,3/4,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+372,probability,Probability,Hard,,Die: P(odd)?,1/6,1/2,1/3,2/3,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+373,probability,Probability,Hard,,"Bag: 4 red, 6 blue. P(blue)?",2/5,3/5,1/2,1/6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/5.
+374,probability,Probability,Hard,,P(E) = 0.9. P(not E)?,0.9,0.1,0,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.1.
+375,probability,Probability,Hard,,Deck: P(Heart)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+376,probability,Probability,Hard,,1 coin: outcomes?,1,2,4,6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 2.
+377,probability,Probability,Hard,,Die: P(1)?,1/2,1/6,1/3,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+378,probability,Probability,Hard,,"Bag: 1 red, 9 blue. P(red)?",9/10,1/10,1/9,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/10.
+379,probability,Probability,Hard,,P(E) = 0.75. P(not E)?,0.75,0.25,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.25.
+380,probability,Probability,Hard,,Deck: P(Queen)?,1/52,1/13,1/4,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+381,probability,Probability,Hard,,Die: P(< 7)?,0,1,1/6,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1.
+382,probability,Probability,Hard,,"Bag: 6 red, 4 blue. P(red)?",2/5,3/5,1/2,1/6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/5.
+383,probability,Probability,Hard,,P(E) = 0.2. P(not E)?,0.2,0.8,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.8.
+384,probability,Probability,Hard,,Deck: P(Club)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+385,probability,Probability,Hard,,Die: P(3)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+386,probability,Probability,Hard,,"Bag: 5 red, 15 blue. P(red)?",3/4,1/4,1/3,1/5,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+387,probability,Probability,Hard,,P(E) = 0.85. P(not E)?,0.85,0.15,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.15.
+388,probability,Probability,Hard,,Deck: P(Jack)?,1/52,1/13,1/4,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+389,probability,Probability,Hard,,Die: P(4)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+390,probability,Probability,Hard,,"Bag: 7 red, 3 blue. P(blue)?",7/10,3/10,1/3,1/7,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/10.
+391,probability,Probability,Hard,,P(E) = 0.4. P(not E)?,0.4,0.6,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.6.
+392,probability,Probability,Hard,,Deck: P(Diamond)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+393,probability,Probability,Hard,,Die: P(5)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+394,probability,Probability,Hard,,"Bag: 8 red, 2 blue. P(blue)?",4/5,1/5,1/4,1/8,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/5.
+395,probability,Probability,Hard,,P(E) = 0.3. P(not E)?,0.3,0.7,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.7.
+396,probability,Probability,Hard,,Deck: P(black card)?,1/4,1/2,1/13,3/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+397,probability,Probability,Hard,,Die: P(2)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+398,probability,Probability,Hard,,"Bag: 3 red, 3 blue. P(red)?",1/3,1/2,2/3,1/6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+399,probability,Probability,Hard,,P(E) = 0.1. P(not E)?,0.1,0.9,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.9.
+400,probability,Probability,Hard,,Deck: P(face card)?,1/13,3/13,1/4,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/13.
+401,profit-loss,Profit & Loss,Medium,,"CP = 400, SP = 480. Profit %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+402,profit-loss,Profit & Loss,Medium,,"CP = 500, Loss = 20%. SP?",380,400,420,450,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 400.
+403,profit-loss,Profit & Loss,Medium,,"MP = 1000, Discount = 10%. SP?",850,900,920,950,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 900.
+404,profit-loss,Profit & Loss,Medium,,"SP = 600, Profit = 20%. CP?",480,500,520,540,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 500.
+405,profit-loss,Profit & Loss,Medium,,"Equal SP: one +20%, one −20%. Net effect?",0%,4% loss,4% gain,2% loss,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 4% loss.
+406,profit-loss,Profit & Loss,Medium,,"CP = 250, SP = 200. Loss %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+407,profit-loss,Profit & Loss,Medium,,"MP = 800, SP = 640. Discount %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+408,profit-loss,Profit & Loss,Medium,,"CP = 1200, Gain = 25%. SP?",1400,1450,1500,1600,(c),Applying the standard Profit & Loss formula/method to the given values yields Option (C): 1500.
+409,profit-loss,Profit & Loss,Medium,,"SP = 900, Loss = 10%. CP?",950,1000,1050,1100,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1000.
+410,profit-loss,Profit & Loss,Medium,,Successive discounts 20% and 10% equal:,28%,30%,32%,26%,(a),Applying the standard Profit & Loss formula/method to the given values yields Option (A): 28%.
+411,profit-loss,Profit & Loss,Medium,,"CP = 300, Profit = 50. Profit %?",12.5%,16.67%,20%,25%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 16.67%.
+412,profit-loss,Profit & Loss,Medium,,"CP = 750, SP = 900. Profit %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+413,profit-loss,Profit & Loss,Medium,,"MP = 500, Discount = 20%. SP?",380,400,420,450,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 400.
+414,profit-loss,Profit & Loss,Medium,,"CP = 600, Loss = 15%. SP?",490,510,520,540,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 510.
+415,profit-loss,Profit & Loss,Medium,,"SP = 1200, Profit = 20%. CP?",900,1000,1050,1100,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1000.
+416,profit-loss,Profit & Loss,Medium,,"CP = 450, SP = 495. Profit %?",8%,10%,12%,15%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 10%.
+417,profit-loss,Profit & Loss,Medium,,"MP = 1500, SP = 1200. Discount %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+418,profit-loss,Profit & Loss,Medium,,"CP = 800, Profit = 10%. SP?",840,880,900,920,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 880.
+419,profit-loss,Profit & Loss,Medium,,"SP = 700, Loss = 30%. CP?",900,1000,1100,1200,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1000.
+420,profit-loss,Profit & Loss,Medium,,"CP = 1000, Gain = 30%. SP?",1200,1300,1400,1500,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1300.
+421,profit-loss,Profit & Loss,Medium,,"CP = 200, SP = 250. Profit %?",20%,25%,30%,35%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 25%.
+422,profit-loss,Profit & Loss,Medium,,"CP = 350, SP = 280. Loss %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+423,profit-loss,Profit & Loss,Medium,,"MP = 2000, Discount = 25%. SP?",1400,1500,1600,1700,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1500.
+424,profit-loss,Profit & Loss,Medium,,"SP = 550, Profit = 10%. CP?",480,500,520,540,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 500.
+425,profit-loss,Profit & Loss,Medium,,"CP = 900, Loss = 10%. SP?",780,810,820,850,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 810.
+426,profit-loss,Profit & Loss,Medium,,"CP = 1600, Gain = 25%. SP?",1800,2000,2200,2400,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 2000.
+427,profit-loss,Profit & Loss,Medium,,"MP = 1200, SP = 1080. Discount %?",8%,10%,12%,15%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 10%.
+428,profit-loss,Profit & Loss,Medium,,"CP = 650, SP = 780. Profit %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+429,profit-loss,Profit & Loss,Medium,,"SP = 400, Loss = 20%. CP?",450,500,550,600,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 500.
+430,profit-loss,Profit & Loss,Medium,,"CP = 500, Profit = 100. Profit %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+431,profit-loss,Profit & Loss,Medium,,"CP = 1100, SP = 1210. Profit %?",8%,10%,12%,15%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 10%.
+432,profit-loss,Profit & Loss,Medium,,"MP = 600, Discount = 15%. SP?",490,510,520,540,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 510.
+433,profit-loss,Profit & Loss,Medium,,"SP = 1500, Profit = 50%. CP?",900,1000,1100,1200,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1000.
+434,profit-loss,Profit & Loss,Medium,,"CP = 800, Loss = 50. Loss %?",5%,6.25%,7.5%,8%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 6.25%.
+435,profit-loss,Profit & Loss,Medium,,"CP = 1400, Gain = 15%. SP?",1560,1610,1650,1700,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1610.
+436,profit-loss,Profit & Loss,Medium,,"MP = 2500, SP = 2000. Discount %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+437,profit-loss,Profit & Loss,Medium,,"SP = 840, Profit = 20%. CP?",680,700,720,740,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 700.
+438,profit-loss,Profit & Loss,Medium,,"CP = 300, SP = 360. Profit %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+439,profit-loss,Profit & Loss,Medium,,"CP = 950, Loss = 10%. SP?",835,855,875,900,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 855.
+440,profit-loss,Profit & Loss,Medium,,"MP = 400, Discount = 25%. SP?",280,300,320,350,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 300.
+441,profit-loss,Profit & Loss,Medium,,"CP = 1800, Profit = 25%. SP?",2100,2250,2300,2400,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 2250.
+442,profit-loss,Profit & Loss,Medium,,"SP = 1350, Loss = 10%. CP?",1450,1500,1550,1600,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1500.
+443,profit-loss,Profit & Loss,Medium,,"CP = 700, SP = 840. Profit %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+444,profit-loss,Profit & Loss,Medium,,"MP = 900, SP = 720. Discount %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+445,profit-loss,Profit & Loss,Medium,,"CP = 1000, Profit = 5%. SP?",1025,1050,1075,1100,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1050.
+446,profit-loss,Profit & Loss,Medium,,"SP = 360, Profit = 20%. CP?",280,300,320,340,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 300.
+447,profit-loss,Profit & Loss,Medium,,"CP = 1250, SP = 1500. Profit %?",15%,20%,25%,30%,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 20%.
+448,profit-loss,Profit & Loss,Medium,,"MP = 1600, Discount = 10%. SP?",1400,1440,1480,1500,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1440.
+449,profit-loss,Profit & Loss,Medium,,"CP = 2200, Gain = 10%. SP?",2320,2420,2500,2600,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 2420.
+450,profit-loss,Profit & Loss,Medium,,"SP = 1800, Profit = 20%. CP?",1400,1500,1600,1700,(b),Applying the standard Profit & Loss formula/method to the given values yields Option (B): 1500.
+451,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 2:3, B:C = 4:5. A:B:C?",8:12:15,2:3:5,6:9:15,4:6:10,(a),Applying the standard Ratio & Proportion formula/method to the given values yields Option (A): 8:12:15.
+452,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 4 and 16:,6,8,10,12,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 8.
+453,ratio-proportion,Ratio & Proportion,Easy,,Divide 600 in ratio 2:3. Larger share?,240,360,400,420,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 360.
+454,ratio-proportion,Ratio & Proportion,Easy,,Third proportion to 4 and 6:,8,9,10,12,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 9.
+455,ratio-proportion,Ratio & Proportion,Easy,,Duplicate ratio of 3:5:,6:10,9:25,27:125,5:3,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 9:25.
+456,ratio-proportion,Ratio & Proportion,Easy,,"If 2A = 3B, A:B = ?",2:3,3:2,1:3,3:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:2.
+457,ratio-proportion,Ratio & Proportion,Easy,,"Partnership: A invests 2000, B 3000. Profit ratio?",1:2,2:3,3:2,3:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+458,ratio-proportion,Ratio & Proportion,Easy,,"Fourth proportion to 2, 4, 6:",8,12,10,14,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 12.
+459,ratio-proportion,Ratio & Proportion,Easy,,Sub-duplicate ratio of 16:25:,4:5,8:12.5,256:625,5:4,(a),Applying the standard Ratio & Proportion formula/method to the given values yields Option (A): 4:5.
+460,ratio-proportion,Ratio & Proportion,Easy,,Divide 1000 in ratio 1:4. First part?,100,200,250,400,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 200.
+461,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 1:2, B:C = 3:4. A:C?",3:8,1:4,2:3,4:3,(a),Applying the standard Ratio & Proportion formula/method to the given values yields Option (A): 3:8.
+462,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 9 and 25:,12,15,18,20,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 15.
+463,ratio-proportion,Ratio & Proportion,Easy,,Simplify ratio 18:24:,2:3,3:4,4:5,6:7,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:4.
+464,ratio-proportion,Ratio & Proportion,Easy,,Triplicate ratio of 2:3:,4:9,8:27,6:9,16:81,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 8:27.
+465,ratio-proportion,Ratio & Proportion,Easy,,"If A:B = 3:5 and sum is 80, A = ?",20,30,40,50,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 30.
+466,ratio-proportion,Ratio & Proportion,Easy,,Inverse ratio of 4:7:,4:7,7:4,16:49,2:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 7:4.
+467,ratio-proportion,Ratio & Proportion,Easy,,Divide 900 in ratio 4:5. Smaller?,300,400,500,600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 400.
+468,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 1 and 49:,5,7,9,14,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 7.
+469,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 5:6, B:C = 6:7. A:C?",5:6,5:7,6:7,7:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 5:7.
+470,ratio-proportion,Ratio & Proportion,Easy,,Ratio of 2 kg to 500 g:,2:1,4:1,1:4,5:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4:1.
+471,ratio-proportion,Ratio & Proportion,Easy,,Divide 120 in ratio 1:2:3. Largest?,40,60,80,100,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 60.
+472,ratio-proportion,Ratio & Proportion,Easy,,Simplify 45:60:,2:3,3:4,4:5,5:6,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:4.
+473,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 2 and 8:,3,4,5,6,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4.
+474,ratio-proportion,Ratio & Proportion,Easy,,Divide 300 in ratio 1:2. Larger?,100,200,150,250,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 200.
+475,ratio-proportion,Ratio & Proportion,Easy,,Duplicate ratio of 4:5:,8:10,16:25,64:125,5:4,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 16:25.
+476,ratio-proportion,Ratio & Proportion,Easy,,"If 3x = 4y, x:y = ?",3:4,4:3,1:4,4:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4:3.
+477,ratio-proportion,Ratio & Proportion,Easy,,Divide 500 in ratio 2:3. Smaller?,150,200,250,300,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 200.
+478,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 16 and 36:,20,24,26,28,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 24.
+479,ratio-proportion,Ratio & Proportion,Easy,,Simplify 24:36:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+480,ratio-proportion,Ratio & Proportion,Easy,,Divide 700 in ratio 3:4. Larger?,300,400,500,600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 400.
+481,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 2:5, B = 25. A = ?",5,10,15,20,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 10.
+482,ratio-proportion,Ratio & Proportion,Easy,,Ratio of 1 hr to 20 min:,2:1,3:1,4:1,5:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:1.
+483,ratio-proportion,Ratio & Proportion,Easy,,Divide 800 in ratio 3:5. Smaller?,200,300,400,500,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 300.
+484,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 25 and 64:,30,40,45,50,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 40.
+485,ratio-proportion,Ratio & Proportion,Easy,,Simplify 50:75:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+486,ratio-proportion,Ratio & Proportion,Easy,,Divide 1500 in ratio 1:2. Smaller?,400,500,600,750,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 500.
+487,ratio-proportion,Ratio & Proportion,Easy,,"If 5A = 2B, A:B = ?",5:2,2:5,1:5,5:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:5.
+488,ratio-proportion,Ratio & Proportion,Easy,,Divide 2000 in ratio 3:7. Larger?,1200,1400,1500,1600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 1400.
+489,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 36 and 100:,50,60,70,80,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 60.
+490,ratio-proportion,Ratio & Proportion,Easy,,Simplify 80:100:,3:4,4:5,5:6,6:7,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4:5.
+491,ratio-proportion,Ratio & Proportion,Easy,,Divide 400 in ratio 1:3. Larger?,200,300,320,350,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 300.
+492,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 4:9, A = 16. B = ?",27,36,45,54,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 36.
+493,ratio-proportion,Ratio & Proportion,Easy,,Divide 1800 in ratio 4:5. Smaller?,700,800,900,1000,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 800.
+494,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 1 and 100:,5,10,20,50,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 10.
+495,ratio-proportion,Ratio & Proportion,Easy,,Simplify 120:180:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+496,ratio-proportion,Ratio & Proportion,Easy,,Divide 2400 in ratio 5:7. Larger?,1200,1400,1500,1600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 1400.
+497,ratio-proportion,Ratio & Proportion,Easy,,"If 6x = 5y, x:y = ?",6:5,5:6,1:6,6:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 5:6.
+498,ratio-proportion,Ratio & Proportion,Easy,,Divide 3600 in ratio 7:5. Smaller?,1200,1500,1600,1800,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 1500.
+499,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 49 and 121:,66,77,88,99,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 77.
+500,ratio-proportion,Ratio & Proportion,Easy,,Simplify 300:450:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+501,si-ci,Simple & Compound Interest,Medium,,SI on ₹1000 at 10% p.a. for 2 yrs:,100,200,210,220,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 200.
+502,si-ci,Simple & Compound Interest,Medium,,CI on ₹1000 at 10% p.a. for 2 yrs:,200,210,220,250,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 210.
+503,si-ci,Simple & Compound Interest,Medium,,CI − SI for 2 yrs on ₹10000 at 10%:,50,100,150,200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 100.
+504,si-ci,Simple & Compound Interest,Medium,,Amount on ₹5000 at 8% SI for 3 yrs:,6000,6200,6400,6500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 6200.
+505,si-ci,Simple & Compound Interest,Medium,,Rate if SI = P in 5 yrs:,10%,20%,25%,50%,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 20%.
+506,si-ci,Simple & Compound Interest,Medium,,SI on ₹2000 at 5% for 4 yrs:,300,400,500,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 400.
+507,si-ci,Simple & Compound Interest,Medium,,CI on ₹2000 at 10% for 1 yr:,100,200,210,400,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 200.
+508,si-ci,Simple & Compound Interest,Medium,,Effective annual rate for 5% half-yearly:,10%,10.25%,10.5%,11%,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 10.25%.
+509,si-ci,Simple & Compound Interest,Medium,,SI on ₹4000 at 6% for 2 yrs:,420,480,520,560,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 480.
+510,si-ci,Simple & Compound Interest,Medium,,CI on ₹10000 at 20% for 1 yr:,1000,2000,2400,4000,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 2000.
+511,si-ci,Simple & Compound Interest,Medium,,SI on ₹3000 at 12% for 2 yrs:,620,720,820,900,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+512,si-ci,Simple & Compound Interest,Medium,,CI on ₹5000 at 10% for 2 yrs:,1000,1050,1100,1200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1050.
+513,si-ci,Simple & Compound Interest,Medium,,Time for sum to double at 10% SI:,5 yrs,10 yrs,15 yrs,20 yrs,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 10 yrs.
+514,si-ci,Simple & Compound Interest,Medium,,SI on ₹1500 at 8% for 5 yrs:,500,600,700,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 600.
+515,si-ci,Simple & Compound Interest,Medium,,Amount on ₹1000 at 10% CI for 2 yrs:,1100,1210,1220,1331,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1210.
+516,si-ci,Simple & Compound Interest,Medium,,SI on ₹6000 at 5% for 3 yrs:,800,900,1000,1200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+517,si-ci,Simple & Compound Interest,Medium,,Amount on ₹1000 at 10% CI for 3 yrs:,1210,1331,1300,1464,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1331.
+518,si-ci,Simple & Compound Interest,Medium,,SI on ₹8000 at 7.5% for 2 yrs:,1000,1200,1400,1600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1200.
+519,si-ci,Simple & Compound Interest,Medium,,SI on ₹2500 at 4% for 3 yrs:,250,300,350,400,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 300.
+520,si-ci,Simple & Compound Interest,Medium,,SI on ₹10000 at 9% for 1 yr:,800,900,1000,1100,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+521,si-ci,Simple & Compound Interest,Medium,,SI on ₹1200 at 10% for 2 yrs:,200,240,280,300,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 240.
+522,si-ci,Simple & Compound Interest,Medium,,SI on ₹3500 at 6% for 2 yrs:,400,420,440,460,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 420.
+523,si-ci,Simple & Compound Interest,Medium,,SI on ₹4500 at 10% for 2 yrs:,800,900,950,1000,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+524,si-ci,Simple & Compound Interest,Medium,,SI on ₹5500 at 8% for 2 yrs:,800,880,900,960,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 880.
+525,si-ci,Simple & Compound Interest,Medium,,SI on ₹7000 at 5% for 3 yrs:,950,1050,1100,1200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1050.
+526,si-ci,Simple & Compound Interest,Medium,,SI on ₹9000 at 4% for 2 yrs:,680,720,760,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+527,si-ci,Simple & Compound Interest,Medium,,SI on ₹10000 at 6% for 3 yrs:,1600,1800,2000,2200,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1800.
+528,si-ci,Simple & Compound Interest,Medium,,SI on ₹2000 at 12% for 3 yrs:,620,720,820,920,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+529,si-ci,Simple & Compound Interest,Medium,,SI on ₹3000 at 7% for 2 yrs:,380,420,460,500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 420.
+530,si-ci,Simple & Compound Interest,Medium,,SI on ₹4000 at 9% for 2 yrs:,680,720,760,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 720.
+531,si-ci,Simple & Compound Interest,Medium,,SI on ₹5000 at 12% for 1 yr:,500,600,700,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 600.
+532,si-ci,Simple & Compound Interest,Medium,,SI on ₹6000 at 8% for 2 yrs:,860,960,1060,1160,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 960.
+533,si-ci,Simple & Compound Interest,Medium,,SI on ₹7000 at 10% for 2 yrs:,1200,1400,1600,1800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1400.
+534,si-ci,Simple & Compound Interest,Medium,,SI on ₹8000 at 5% for 4 yrs:,1400,1600,1800,2000,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1600.
+535,si-ci,Simple & Compound Interest,Medium,,SI on ₹9000 at 10% for 1 yr:,800,900,1000,1100,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 900.
+536,si-ci,Simple & Compound Interest,Medium,,SI on ₹10000 at 5% for 2 yrs:,800,1000,1200,1500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1000.
+537,si-ci,Simple & Compound Interest,Medium,,SI on ₹2500 at 8% for 2 yrs:,350,400,450,500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 400.
+538,si-ci,Simple & Compound Interest,Medium,,SI on ₹3500 at 10% for 2 yrs:,600,700,800,900,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 700.
+539,si-ci,Simple & Compound Interest,Medium,,SI on ₹4500 at 6% for 2 yrs:,500,540,580,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 540.
+540,si-ci,Simple & Compound Interest,Medium,,SI on ₹5500 at 10% for 2 yrs:,1000,1100,1200,1300,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1100.
+541,si-ci,Simple & Compound Interest,Medium,,SI on ₹6500 at 8% for 2 yrs:,940,1040,1140,1240,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1040.
+542,si-ci,Simple & Compound Interest,Medium,,SI on ₹7500 at 4% for 2 yrs:,500,600,700,800,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 600.
+543,si-ci,Simple & Compound Interest,Medium,,SI on ₹8500 at 6% for 2 yrs:,920,1020,1120,1220,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1020.
+544,si-ci,Simple & Compound Interest,Medium,,SI on ₹9500 at 10% for 2 yrs:,1800,1900,2000,2100,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 1900.
+545,si-ci,Simple & Compound Interest,Medium,,SI on ₹1500 at 10% for 3 yrs:,400,450,500,550,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 450.
+546,si-ci,Simple & Compound Interest,Medium,,SI on ₹2200 at 5% for 2 yrs:,200,220,240,260,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 220.
+547,si-ci,Simple & Compound Interest,Medium,,SI on ₹3200 at 5% for 3 yrs:,420,480,540,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 480.
+548,si-ci,Simple & Compound Interest,Medium,,SI on ₹4200 at 5% for 2 yrs:,380,420,460,500,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 420.
+549,si-ci,Simple & Compound Interest,Medium,,SI on ₹5200 at 5% for 2 yrs:,480,520,560,600,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 520.
+550,si-ci,Simple & Compound Interest,Medium,,SI on ₹6200 at 5% for 2 yrs:,580,620,660,700,(b),Applying the standard Simple & Compound Interest formula/method to the given values yields Option (B): 620.
+551,simplification,Simplification & Approximation,Easy,,25% of 480 + 15% of 320 = ?,156,168,172,184,(a),Applying the standard Simplification & Approximation formula/method to the given values yields Option (A): 156.
+552,simplification,Simplification & Approximation,Easy,,(18 × 15) ÷ 6 + 45 = ?,80,90,95,105,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 90.
+553,simplification,Simplification & Approximation,Easy,,√144 + √225 − √64 = ?,17,19,21,23,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 21.
+554,simplification,Simplification & Approximation,Easy,,Approx: 49.9 × 19.98 + 100.1 = ?,1000,1050,1100,1150,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 1100.
+555,simplification,Simplification & Approximation,Easy,,3/4 + 5/8 − 1/2 = ?,5/8,7/8,9/8,1/2,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 7/8.
+556,simplification,Simplification & Approximation,Easy,,12² + 13² − 10² = ?,193,213,223,243,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 213.
+557,simplification,Simplification & Approximation,Easy,,0.4 × 0.05 + 0.25 = ?,0.27,0.29,0.45,0.65,(a),Applying the standard Simplification & Approximation formula/method to the given values yields Option (A): 0.27.
+558,simplification,Simplification & Approximation,Easy,,Approx: 1249.8 ÷ 25.02 = ?,40,45,50,55,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 50.
+559,simplification,Simplification & Approximation,Easy,,(360 ÷ 12) × 4 − 20 = ?,80,100,120,140,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 100.
+560,simplification,Simplification & Approximation,Easy,,5³ − 4³ = ?,51,59,61,69,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 61.
+561,simplification,Simplification & Approximation,Easy,,40% of 650 − 20% of 300 = ?,180,200,210,220,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 200.
+562,simplification,Simplification & Approximation,Easy,,Approx: √624 + √401 = ?,40,45,50,55,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 45.
+563,simplification,Simplification & Approximation,Easy,,2.5 × 4.8 + 12 = ?,20,22,24,26,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 24.
+564,simplification,Simplification & Approximation,Easy,,(7/5) × (15/14) = ?,1.2,1.5,1.8,2.0,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 1.5.
+565,simplification,Simplification & Approximation,Easy,,19² − 11² = ?,220,240,260,280,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 260.
+566,simplification,Simplification & Approximation,Easy,,Approx: 29.95% of 800 = ?,210,220,240,260,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 240.
+567,simplification,Simplification & Approximation,Easy,,1000 − (25 × 16) + 80 = ?,640,680,720,760,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 680.
+568,simplification,Simplification & Approximation,Easy,,1/2 + 1/3 + 1/6 = ?,0.5,1.0,1.5,2.0,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 1.0.
+569,simplification,Simplification & Approximation,Easy,,14 × 16 + 26 = ?,230,240,250,260,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 250.
+570,simplification,Simplification & Approximation,Easy,,Approx: 3.02³ + 4.98² = ?,48,52,56,60,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 56.
+571,simplification,Simplification & Approximation,Easy,,75% of 400 + 50% of 200 = ?,350,400,420,450,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 400.
+572,simplification,Simplification & Approximation,Easy,,(840 ÷ 21) + (540 ÷ 18) = ?,60,65,70,75,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 70.
+573,simplification,Simplification & Approximation,Easy,,0.6 × 0.7 + 0.08 = ?,0.42,0.50,0.52,0.60,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 0.50.
+574,simplification,Simplification & Approximation,Easy,,Approx: 199.9 × 5.01 = ?,900,950,1000,1050,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 1000.
+575,simplification,Simplification & Approximation,Easy,,15² + 20² = ?,525,575,625,675,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 625.
+576,simplification,Simplification & Approximation,Easy,,12.5% of 800 = ?,80,90,100,125,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 100.
+577,simplification,Simplification & Approximation,Easy,,(900 − 360) ÷ 18 = ?,25,30,35,40,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 30.
+578,simplification,Simplification & Approximation,Easy,,3/5 × 250 + 40 = ?,170,180,190,200,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 180.
+579,simplification,Simplification & Approximation,Easy,,Approx: 799.9 ÷ 16.02 = ?,40,45,50,55,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 50.
+580,simplification,Simplification & Approximation,Easy,,6³ + 2³ = ?,208,216,224,232,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 224.
+581,simplification,Simplification & Approximation,Easy,,30% of 900 + 10% of 500 = ?,300,320,340,360,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 320.
+582,simplification,Simplification & Approximation,Easy,,16 × 25 − 50 = ?,300,320,350,380,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 350.
+583,simplification,Simplification & Approximation,Easy,,√900 + √400 = ?,40,45,50,55,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 50.
+584,simplification,Simplification & Approximation,Easy,,Approx: 24.98 × 12.01 = ?,280,300,320,340,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 300.
+585,simplification,Simplification & Approximation,Easy,,4/7 of 350 = ?,150,175,200,225,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 200.
+586,simplification,Simplification & Approximation,Easy,,11² + 9² = ?,182,192,202,212,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 202.
+587,simplification,Simplification & Approximation,Easy,,0.8 × 0.5 + 0.6 = ?,0.9,1.0,1.1,1.2,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 1.0.
+588,simplification,Simplification & Approximation,Easy,,Approx: 599.9 ÷ 30.01 = ?,15,18,20,25,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 20.
+589,simplification,Simplification & Approximation,Easy,,(420 ÷ 7) + 40 = ?,80,90,100,110,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 100.
+590,simplification,Simplification & Approximation,Easy,,20% of 1500 = ?,250,300,350,400,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 300.
+591,simplification,Simplification & Approximation,Easy,,13 × 14 − 12 = ?,160,166,170,176,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 170.
+592,simplification,Simplification & Approximation,Easy,,Approx: √1224 = ?,30,35,40,45,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 35.
+593,simplification,Simplification & Approximation,Easy,,5/8 of 400 = ?,200,225,250,275,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 250.
+594,simplification,Simplification & Approximation,Easy,,17² − 8² = ?,205,215,225,235,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 225.
+595,simplification,Simplification & Approximation,Easy,,1.2 × 2.5 + 3 = ?,5,6,7,8,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 6.
+596,simplification,Simplification & Approximation,Easy,,Approx: 9.99% of 2000 = ?,150,180,200,250,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 200.
+597,simplification,Simplification & Approximation,Easy,,600 ÷ 15 + 30 = ?,60,70,80,90,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 70.
+598,simplification,Simplification & Approximation,Easy,,8³ ÷ 16 = ?,24,32,40,48,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 32.
+599,simplification,Simplification & Approximation,Easy,,45% of 200 + 55% of 200 = ?,180,190,200,220,(c),Applying the standard Simplification & Approximation formula/method to the given values yields Option (C): 200.
+600,simplification,Simplification & Approximation,Easy,,Approx: 1001.2 − 499.8 = ?,450,500,550,600,(b),Applying the standard Simplification & Approximation formula/method to the given values yields Option (B): 500.
+601,surds-indices,Surds & Indices,Medium,,2³ × 2⁴ = ?,2⁷,2¹²,4⁷,2¹,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): 2⁷.
+602,surds-indices,Surds & Indices,Medium,,(5⁶) ÷ (5²) = ?,5³,5⁴,5⁸,5¹²,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 5⁴.
+603,surds-indices,Surds & Indices,Medium,,(3²)³ = ?,3⁵,3⁶,3⁹,9³,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 3⁶.
+604,surds-indices,Surds & Indices,Medium,,7⁰ = ?,0,1,7,−1,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 1.
+605,surds-indices,Surds & Indices,Medium,,√50 simplified:,5√2,2√5,10√5,25√2,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): 5√2.
+606,surds-indices,Surds & Indices,Medium,,2⁻³ = ?,−8,1/8,−1/8,8,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 1/8.
+607,surds-indices,Surds & Indices,Medium,,√3 × √3 = ?,3,√9,9,1,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): 3.
+608,surds-indices,Surds & Indices,Medium,,16^(1/2) = ?,2,4,8,16,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 4.
+609,surds-indices,Surds & Indices,Medium,,27^(1/3) = ?,2,3,9,27,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 3.
+610,surds-indices,Surds & Indices,Medium,,1/(√2) rationalized:,√2/2,2/√2,√2,1/2,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): √2/2.
+611,surds-indices,Surds & Indices,Medium,,4² × 4³ = ?,4⁵,4⁶,16⁵,4¹,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): 4⁵.
+612,surds-indices,Surds & Indices,Medium,,8^(2/3) = ?,2,4,6,8,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 4.
+613,surds-indices,Surds & Indices,Medium,,√72 = ?,6√2,8√2,3√8,12√6,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): 6√2.
+614,surds-indices,Surds & Indices,Medium,,10⁻² = ?,0.01,0.1,−100,100,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): 0.01.
+615,surds-indices,Surds & Indices,Medium,,(2 × 3)³ = ?,216,108,36,18,(a),Applying the standard Surds & Indices formula/method to the given values yields Option (A): 216.
+616,surds-indices,Surds & Indices,Medium,,9^(3/2) = ?,9,27,81,18,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 27.
+617,surds-indices,Surds & Indices,Medium,,√18 + √32 = ?,5√2,7√2,9√2,10√2,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 7√2.
+618,surds-indices,Surds & Indices,Medium,,3⁴ ÷ 3⁴ = ?,0,1,3,9,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 1.
+619,surds-indices,Surds & Indices,Medium,,64^(1/3) = ?,2,4,8,16,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 4.
+620,surds-indices,Surds & Indices,Medium,,5² × 5⁰ = ?,0,25,5,125,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 25.
+621,surds-indices,Surds & Indices,Medium,,2⁵ = ?,16,32,64,128,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 32.
+622,surds-indices,Surds & Indices,Medium,,3³ = ?,9,27,81,18,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 27.
+623,surds-indices,Surds & Indices,Medium,,5³ = ?,25,125,625,75,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 125.
+624,surds-indices,Surds & Indices,Medium,,6² = ?,12,36,216,72,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 36.
+625,surds-indices,Surds & Indices,Medium,,7² = ?,14,49,343,98,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 49.
+626,surds-indices,Surds & Indices,Medium,,8² = ?,16,64,512,128,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 64.
+627,surds-indices,Surds & Indices,Medium,,9² = ?,18,81,729,162,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 81.
+628,surds-indices,Surds & Indices,Medium,,10³ = ?,30,1000,100,300,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 1000.
+629,surds-indices,Surds & Indices,Medium,,2⁶ = ?,32,64,128,256,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 64.
+630,surds-indices,Surds & Indices,Medium,,3⁴ = ?,27,81,243,108,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 81.
+631,surds-indices,Surds & Indices,Medium,,4³ = ?,16,64,256,128,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 64.
+632,surds-indices,Surds & Indices,Medium,,5⁴ = ?,125,625,3125,500,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 625.
+633,surds-indices,Surds & Indices,Medium,,2⁷ = ?,64,128,256,512,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 128.
+634,surds-indices,Surds & Indices,Medium,,2⁸ = ?,128,256,512,1024,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 256.
+635,surds-indices,Surds & Indices,Medium,,11² = ?,111,121,131,141,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 121.
+636,surds-indices,Surds & Indices,Medium,,12² = ?,124,144,164,172,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 144.
+637,surds-indices,Surds & Indices,Medium,,13² = ?,159,169,179,196,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 169.
+638,surds-indices,Surds & Indices,Medium,,14² = ?,186,196,206,216,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 196.
+639,surds-indices,Surds & Indices,Medium,,15² = ?,205,225,245,255,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 225.
+640,surds-indices,Surds & Indices,Medium,,16² = ?,236,256,276,296,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 256.
+641,surds-indices,Surds & Indices,Medium,,17² = ?,269,289,299,309,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 289.
+642,surds-indices,Surds & Indices,Medium,,18² = ?,304,324,344,364,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 324.
+643,surds-indices,Surds & Indices,Medium,,19² = ?,341,361,381,400,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 361.
+644,surds-indices,Surds & Indices,Medium,,20² = ?,300,400,500,600,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 400.
+645,surds-indices,Surds & Indices,Medium,,2⁹ = ?,256,512,1024,4096,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 512.
+646,surds-indices,Surds & Indices,Medium,,2¹⁰ = ?,512,1024,2048,4096,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 1024.
+647,surds-indices,Surds & Indices,Medium,,3⁵ = ?,81,243,729,300,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 243.
+648,surds-indices,Surds & Indices,Medium,,6³ = ?,126,216,316,416,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 216.
+649,surds-indices,Surds & Indices,Medium,,7³ = ?,243,343,443,543,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 343.
+650,surds-indices,Surds & Indices,Medium,,9³ = ?,629,729,829,929,(b),Applying the standard Surds & Indices formula/method to the given values yields Option (B): 729.
+651,time-work,Time & Work,Medium,,"A does work in 10 days, B in 15 days. Together?",5 days,6 days,7.5 days,8 days,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6 days.
+652,time-work,Time & Work,Medium,,"Pipe A fills in 12 h, B empties in 24 h. Together?",18 h,24 h,30 h,36 h,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 24 h.
+653,time-work,Time & Work,Medium,,12 men do work in 10 days. 15 men take:,6 days,8 days,9 days,12 days,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 8 days.
+654,time-work,Time & Work,Medium,,A is twice as fast as B. A takes 10 days; B takes:,5 days,15 days,20 days,25 days,(c),Applying the standard Time & Work formula/method to the given values yields Option (C): 20 days.
+655,time-work,Time & Work,Medium,,Wages shared in ratio of work: A:B = 2:3. Total 500. A gets:,150,200,250,300,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 200.
+656,time-work,Time & Work,Medium,,"A in 6 days, B in 12 days. Together?",3,4,5,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+657,time-work,Time & Work,Medium,,"A in 20 days, B in 30 days. Together?",10,12,15,18,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+658,time-work,Time & Work,Medium,,6 men in 8 days. 4 men take:,10,12,14,16,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+659,time-work,Time & Work,Medium,,Pipe fills in 8 h. Half tank time?,2 h,4 h,6 h,8 h,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4 h.
+660,time-work,Time & Work,Medium,,"A in 15 days, B in 15 days. Together?",5,7.5,10,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 7.5.
+661,time-work,Time & Work,Medium,,"A in 8 days, B in 24 days. Together?",5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+662,time-work,Time & Work,Medium,,10 men in 6 days. 20 men take:,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+663,time-work,Time & Work,Medium,,"A in 12 days, B in 12 days. Together?",4,6,8,12,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+664,time-work,Time & Work,Medium,,Pipe fills in 10 h. 1/5 tank time?,1,2,3,4,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 2.
+665,time-work,Time & Work,Medium,,"A in 18 days, B in 36 days. Together?",10,12,14,16,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+666,time-work,Time & Work,Medium,,8 men in 5 days. 4 men take:,8,10,12,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 10.
+667,time-work,Time & Work,Medium,,"A in 4 days, B in 12 days. Together?",2,3,4,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+668,time-work,Time & Work,Medium,,Pipe fills in 16 h. Quarter tank?,2,4,6,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+669,time-work,Time & Work,Medium,,"A in 30 days, B in 60 days. Together?",15,20,25,30,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 20.
+670,time-work,Time & Work,Medium,,5 men in 12 days. 10 men take:,4,6,8,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+671,time-work,Time & Work,Medium,,"A in 9 days, B in 18 days. Together?",5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+672,time-work,Time & Work,Medium,,Pipe fills in 20 h. 3/4 tank?,10,15,16,18,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 15.
+673,time-work,Time & Work,Medium,,"A in 24 days, B in 24 days. Together?",8,12,16,24,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+674,time-work,Time & Work,Medium,,3 men in 10 days. 6 men take:,3,5,6,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 5.
+675,time-work,Time & Work,Medium,,"A in 14 days, B in 28 days. Together?",8,9.33,10,12,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 9.33.
+676,time-work,Time & Work,Medium,,Pipe fills in 6 h. 1/3 tank?,1,2,3,4,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 2.
+677,time-work,Time & Work,Medium,,"A in 16 days, B in 16 days. Together?",6,8,10,12,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 8.
+678,time-work,Time & Work,Medium,,9 men in 4 days. 6 men take:,5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+679,time-work,Time & Work,Medium,,"A in 40 days, B in 40 days. Together?",15,20,25,30,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 20.
+680,time-work,Time & Work,Medium,,Pipe fills in 15 h. 2/5 tank?,4,6,8,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+681,time-work,Time & Work,Medium,,"A in 5 days, B in 20 days. Together?",3,4,5,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+682,time-work,Time & Work,Medium,,12 men in 5 days. 20 men take:,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+683,time-work,Time & Work,Medium,,"A in 50 days, B in 50 days. Together?",20,25,30,35,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 25.
+684,time-work,Time & Work,Medium,,Pipe fills in 18 h. 1/6 tank?,2,3,4,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+685,time-work,Time & Work,Medium,,"A in 7 days, B in 21 days. Together?",4,5.25,6,7,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 5.25.
+686,time-work,Time & Work,Medium,,15 men in 4 days. 10 men take:,5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+687,time-work,Time & Work,Medium,,"A in 60 days, B in 60 days. Together?",20,30,40,50,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 30.
+688,time-work,Time & Work,Medium,,Pipe fills in 24 h. 1/8 tank?,2,3,4,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+689,time-work,Time & Work,Medium,,"A in 11 days, B in 22 days. Together?",6,7.33,8,9,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 7.33.
+690,time-work,Time & Work,Medium,,16 men in 3 days. 8 men take:,4,6,8,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+691,time-work,Time & Work,Medium,,"A in 80 days, B in 80 days. Together?",30,40,50,60,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 40.
+692,time-work,Time & Work,Medium,,Pipe fills in 30 h. 1/10 tank?,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+693,time-work,Time & Work,Medium,,"A in 13 days, B in 26 days. Together?",7,8.67,9,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 8.67.
+694,time-work,Time & Work,Medium,,18 men in 2 days. 12 men take:,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+695,time-work,Time & Work,Medium,,"A in 100 days, B in 100 days. Together?",40,50,60,70,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 50.
+696,time-work,Time & Work,Medium,,Pipe fills in 40 h. 1/4 tank?,8,10,12,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 10.
+697,time-work,Time & Work,Medium,,"A in 17 days, B in 34 days. Together?",9,11.33,12,14,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 11.33.
+698,time-work,Time & Work,Medium,,20 men in 6 days. 30 men take:,3,4,5,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+699,time-work,Time & Work,Medium,,"A in 28 days, B in 28 days. Together?",10,14,18,20,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 14.
+700,time-work,Time & Work,Medium,,Pipe fills in 50 h. 1/5 tank?,8,10,12,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 10.
+701,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 72 km/h to m/s:,18,20,22,24,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 20."
+702,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance = 180 km, time = 3 h. Speed?",50,60,70,80,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 60."
+703,time-speed-distance,"Time, Speed & Distance",Medium,,Train 120 m crosses pole in 6 s. Speed (m/s)?,15,20,25,30,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 20."
+704,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat speed 10 km/h, stream 2 km/h. Downstream?",8,12,14,16,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 12."
+705,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 15 m/s to km/h:,45,54,60,72,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 54."
+706,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 50 km/h, time 4 h. Distance?",180,200,220,240,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 200."
+707,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 12 km/h, stream 3 km/h. Upstream?",6,9,15,18,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 9."
+708,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 36 km/h to m/s:,8,10,12,15,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 10."
+709,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 300 km, speed 60 km/h. Time?",4 h,5 h,6 h,7 h,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 5 h."
+710,time-speed-distance,"Time, Speed & Distance",Medium,,Relative speed opposite: 40 and 50 km/h:,10,90,45,80,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 90."
+711,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 54 km/h to m/s:,12,15,18,20,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 15."
+712,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 240 km, time 4 h. Speed?",50,60,70,80,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 60."
+713,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 25 m/s to km/h:,72,90,100,108,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 90."
+714,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 15 km/h, stream 5 km/h. Downstream?",10,20,25,30,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 20."
+715,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 90 km/h to m/s:,20,25,30,35,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 25."
+716,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 80 km/h, time 3 h. Distance?",200,240,260,280,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 240."
+717,time-speed-distance,"Time, Speed & Distance",Medium,,Relative speed same direction: 70 and 50 km/h:,10,20,120,60,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 20."
+718,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 10 m/s to km/h:,30,36,40,45,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 36."
+719,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 400 km, speed 80 km/h. Time?",4 h,5 h,6 h,8 h,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 5 h."
+720,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 8 km/h, stream 2 km/h. Upstream?",4,6,10,12,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 6."
+721,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 108 km/h to m/s:,25,30,35,40,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 30."
+722,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 45 km/h, time 2 h. Distance?",80,90,100,110,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 90."
+723,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 20 m/s to km/h:,60,72,80,90,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 72."
+724,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 150 km, time 3 h. Speed?",40,50,60,75,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 50."
+725,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 18 km/h to m/s:,4,5,6,8,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 5."
+726,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 60 km/h, time 5 h. Distance?",250,300,350,400,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 300."
+727,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 20 km/h, stream 4 km/h. Downstream?",16,24,28,30,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 24."
+728,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 30 m/s to km/h:,90,108,120,144,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 108."
+729,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 500 km, speed 100 km/h. Time?",4 h,5 h,6 h,10 h,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 5 h."
+730,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 14 km/h, stream 4 km/h. Upstream?",8,10,18,20,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 10."
+731,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 126 km/h to m/s:,30,35,40,45,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 35."
+732,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 75 km/h, time 4 h. Distance?",250,300,325,350,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 300."
+733,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 5 m/s to km/h:,15,18,20,25,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 18."
+734,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 360 km, time 6 h. Speed?",50,60,70,80,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 60."
+735,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 144 km/h to m/s:,35,40,45,50,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 40."
+736,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 90 km/h, time 2 h. Distance?",160,180,200,220,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 180."
+737,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 16 km/h, stream 6 km/h. Downstream?",10,22,26,30,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 22."
+738,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 40 m/s to km/h:,120,144,160,180,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 144."
+739,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 700 km, speed 100 km/h. Time?",6 h,7 h,8 h,9 h,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 7 h."
+740,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 18 km/h, stream 3 km/h. Upstream?",12,15,21,24,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 15."
+741,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 27 km/h to m/s:,6,7.5,8,9,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 7.5."
+742,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 55 km/h, time 4 h. Distance?",200,220,240,260,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 220."
+743,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 35 m/s to km/h:,108,126,144,160,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 126."
+744,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 420 km, time 7 h. Speed?",50,60,70,80,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 60."
+745,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 63 km/h to m/s:,15,17.5,18,20,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 17.5."
+746,time-speed-distance,"Time, Speed & Distance",Medium,,"Speed 110 km/h, time 3 h. Distance?",300,330,360,390,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 330."
+747,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 25 km/h, stream 5 km/h. Downstream?",20,30,35,40,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 30."
+748,time-speed-distance,"Time, Speed & Distance",Medium,,Convert 45 m/s to km/h:,144,162,180,200,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 162."
+749,time-speed-distance,"Time, Speed & Distance",Medium,,"Distance 800 km, speed 160 km/h. Time?",4 h,5 h,6 h,8 h,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 5 h."
+750,time-speed-distance,"Time, Speed & Distance",Medium,,"Boat 30 km/h, stream 5 km/h. Upstream?",20,25,35,40,(b),"Applying the standard Time, Speed & Distance formula/method to the given values yields Option (B): 25."

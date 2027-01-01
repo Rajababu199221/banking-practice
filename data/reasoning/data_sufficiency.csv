@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,data-sufficiency,Data Sufficiency,Hard,Is x > 0? (I) x² = 9. (II) x < 0.,Only I,Only II,Both together,Neither,(b),Applying Data Sufficiency rules step-by-step leads to Option (B): Only II.
+2,data-sufficiency,Data Sufficiency,Hard,"Who is tallest among A, B, C? (I) A > B. (II) C > A.",Only I,Only II,Both together,Neither,(c),Applying Data Sufficiency rules step-by-step leads to Option (C): Both together.
+3,data-sufficiency,Data Sufficiency,Hard,Is n divisible by 6? (I) n is even. (II) n is divisible by 3.,Only I,Only II,Both together,Neither,(c),Applying Data Sufficiency rules step-by-step leads to Option (C): Both together.
+4,data-sufficiency,Data Sufficiency,Hard,Code of ‘bank’? (I) ‘bank loan’ = 12. (II) ‘loan rate’ = 23.,Only I,Only II,Both together,Neither,(d),Applying Data Sufficiency rules step-by-step leads to Option (D): Neither.
+5,data-sufficiency,Data Sufficiency,Hard,Is xy > 0? (I) x > 0. (II) y > 0.,Only I,Only II,Both together,Neither,(c),Applying Data Sufficiency rules step-by-step leads to Option (C): Both together.
+6,data-sufficiency,Data Sufficiency,Hard,Day of 15th? (I) 1st is Mon. (II) Month has 30 days.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+7,data-sufficiency,Data Sufficiency,Hard,Is M odd? (I) M = 2k+1. (II) M² is odd.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+8,data-sufficiency,Data Sufficiency,Hard,Position of R from left? (I) 10th from right in 30. (II) R is male.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+9,data-sufficiency,Data Sufficiency,Hard,Is a < b? (I) a − b < 0. (II) a² < b².,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+10,data-sufficiency,Data Sufficiency,Hard,Is P married? (I) P has a spouse. (II) P has a child.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+11,data-sufficiency,Data Sufficiency,Hard,Is K a multiple of 4? (I) K is divisible by 8. (II) K is even.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+12,data-sufficiency,Data Sufficiency,Hard,Value of x? (I) 2x = 10. (II) x + 3 = 8.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+13,data-sufficiency,Data Sufficiency,Hard,Direction of B from A? (I) B is 5 km E of A. (II) C is N of A.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+14,data-sufficiency,Data Sufficiency,Hard,Is y even? (I) y = 2n. (II) y + 1 is odd.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+15,data-sufficiency,Data Sufficiency,Hard,Total in row? (I) A is 5th from left. (II) B is 6th from right.,Only I,Only II,Both together,Neither,(d),Applying Data Sufficiency rules step-by-step leads to Option (D): Neither.
+16,data-sufficiency,Data Sufficiency,Hard,Is p prime? (I) p = 2. (II) p > 1.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+17,data-sufficiency,Data Sufficiency,Hard,Profit %? (I) CP = 100. (II) SP = 120.,Only I,Only II,Both together,Neither,(c),Applying Data Sufficiency rules step-by-step leads to Option (C): Both together.
+18,data-sufficiency,Data Sufficiency,Hard,Is z positive? (I) z³ > 0. (II) z ≠ 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+19,data-sufficiency,Data Sufficiency,Hard,Age of X? (I) X is 2× Y. (II) Y is 10.,Only I,Only II,Both together,Neither,(c),Applying Data Sufficiency rules step-by-step leads to Option (C): Both together.
+20,data-sufficiency,Data Sufficiency,Hard,Is ab = 0? (I) a = 0. (II) b = 5.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+21,data-sufficiency,Data Sufficiency,Hard,Is Q older than R? (I) Q > S. (II) S > R.,Only I,Only II,Both together,Neither,(c),Applying Data Sufficiency rules step-by-step leads to Option (C): Both together.
+22,data-sufficiency,Data Sufficiency,Hard,Area of square? (I) Side = 5. (II) Diagonal = 5√2.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+23,data-sufficiency,Data Sufficiency,Hard,Is t negative? (I) t < −1. (II) t² > 1.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+24,data-sufficiency,Data Sufficiency,Hard,Average of 3 numbers? (I) Sum = 60. (II) Largest = 30.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+25,data-sufficiency,Data Sufficiency,Hard,Is m divisible by 5? (I) Last digit 0. (II) m is even.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+26,data-sufficiency,Data Sufficiency,Hard,Is A = B? (I) A − B = 0. (II) A + B = 10.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+27,data-sufficiency,Data Sufficiency,Hard,Is x > y? (I) x − y = 2. (II) x + y = 8.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+28,data-sufficiency,Data Sufficiency,Hard,Is n > 10? (I) n = 12. (II) n is even.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+29,data-sufficiency,Data Sufficiency,Hard,Is k integer? (I) k = 4. (II) k > 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+30,data-sufficiency,Data Sufficiency,Hard,Is r < 0? (I) r = −3. (II) r² = 9.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+31,data-sufficiency,Data Sufficiency,Hard,Is s divisible by 9? (I) Sum of digits 9. (II) s is odd.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+32,data-sufficiency,Data Sufficiency,Hard,Is u > v? (I) u = v + 1. (II) v = 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+33,data-sufficiency,Data Sufficiency,Hard,Is w = 0? (I) 2w = 0. (II) w² = 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+34,data-sufficiency,Data Sufficiency,Hard,Is x odd? (I) x + 1 is even. (II) 2x is even.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+35,data-sufficiency,Data Sufficiency,Hard,Is y > 0? (I) y = 2. (II) y > −1.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+36,data-sufficiency,Data Sufficiency,Hard,Is z even? (I) z = 6. (II) z > 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+37,data-sufficiency,Data Sufficiency,Hard,Is a > 0? (I) a² > 0. (II) a = 1.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+38,data-sufficiency,Data Sufficiency,Hard,Is b < 5? (I) b = 3. (II) b > 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+39,data-sufficiency,Data Sufficiency,Hard,Is c divisible by 2? (I) c = 8. (II) c > 4.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+40,data-sufficiency,Data Sufficiency,Hard,Is d = 1? (I) d² = 1. (II) d > 0.,Only I,Only II,Both together,Neither,(c),Applying Data Sufficiency rules step-by-step leads to Option (C): Both together.
+41,data-sufficiency,Data Sufficiency,Hard,Is e > 2? (I) e = 5. (II) e is prime.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+42,data-sufficiency,Data Sufficiency,Hard,Is f < 0? (I) f = −2. (II) f < 1.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+43,data-sufficiency,Data Sufficiency,Hard,Is g multiple of 3? (I) g = 12. (II) g > 10.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+44,data-sufficiency,Data Sufficiency,Hard,Is h > 0? (I) h = 4. (II) h > −5.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+45,data-sufficiency,Data Sufficiency,Hard,Is i even? (I) i = 10. (II) i > 5.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+46,data-sufficiency,Data Sufficiency,Hard,Is j > 1? (I) j = 3. (II) j > 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+47,data-sufficiency,Data Sufficiency,Hard,Is k = 0? (I) k = 0. (II) k < 1.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+48,data-sufficiency,Data Sufficiency,Hard,Is l < 10? (I) l = 7. (II) l > 0.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+49,data-sufficiency,Data Sufficiency,Hard,Is m odd? (I) m = 9. (II) m > 5.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.
+50,data-sufficiency,Data Sufficiency,Hard,Is n > 0? (I) n = 6. (II) n > −2.,Only I,Only II,Both together,Neither,(a),Applying Data Sufficiency rules step-by-step leads to Option (A): Only I.

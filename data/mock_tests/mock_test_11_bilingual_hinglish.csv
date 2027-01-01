@@ -1,0 +1,101 @@
+Q_No,Paper_ID,Section_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,mock-paper-11,banking,Banking & Financial Awareness,Medium,RBI ki sthapana kis act ke tahat hui thi?,Banking Regulation Act 1949,RBI Act 1934,SBI Act 1955,Negotiable Instruments Act 1881,(b),Correct answer is Option (B): RBI Act 1934.
+2,mock-paper-11,banking,Banking & Financial Awareness,Medium,Repo rate ka kya matlab hai?,Commercial banks RBI se jis dar par loan lete hain,RBI banks se jis dar par deposit leta hai,Savings account interest,Treasury bill yield,(a),Correct answer is Option (A): Commercial banks RBI se jis dar par loan lete hain.
+3,mock-paper-11,banking,Banking & Financial Awareness,Medium,NEFT mein minimum transfer limit kitni hoti hai (retail customer ke liye)?,Rs 1,Rs 100,"Rs 1,000",Koi minimum limit nahi,(d),Correct answer is Option (D): Koi minimum limit nahi.
+4,mock-paper-11,banking,Banking & Financial Awareness,Medium,RTGS kis type ke transactions ke liye use hota hai?,Small value daily bills,High value real-time settlement,Cheque clearing,UPI QR,(b),Correct answer is Option (B): High value real-time settlement.
+5,mock-paper-11,banking,Banking & Financial Awareness,Medium,KYC ka full form kya hai?,Know Your Client,Know Your Customer,Keep Your Credentials,Know Yield Charges,(b),Correct answer is Option (B): Know Your Customer.
+6,mock-paper-11,banking,Banking & Financial Awareness,Medium,Priority Sector Lending (PSL) ka primary objective kya hai?,Stock market liquidity,"Agriculture, MSME, weaker sections ko credit",Forex reserve badhana,Govt bond auction,(b),"Correct answer is Option (B): Agriculture, MSME, weaker sections ko credit."
+7,mock-paper-11,banking,Banking & Financial Awareness,Medium,NPA ka matlab kya hai?,Net Profit Asset,Non-Performing Asset,National Payment Agency,Nominal Principal Amount,(b),Correct answer is Option (B): Non-Performing Asset.
+8,mock-paper-11,banking,Banking & Financial Awareness,Medium,"DICGC deposit insurance cover kitna hota hai (per depositor, per bank)?",Rs 1 lakh,Rs 2 lakh,Rs 5 lakh,Rs 10 lakh,(c),Correct answer is Option (C): Rs 5 lakh.
+9,mock-paper-11,banking,Banking & Financial Awareness,Medium,IFSC code kitne characters ka hota hai?,9,10,11,12,(c),Correct answer is Option (C): 11.
+10,mock-paper-11,banking,Banking & Financial Awareness,Medium,Cheque ki validity period issued date se kitni hoti hai?,1 month,3 months,6 months,12 months,(b),Correct answer is Option (B): 3 months.
+11,mock-paper-11,banking,Banking & Financial Awareness,Medium,SARFAESI Act kis se related hai?,Cyber fraud,NPA recovery & securitisation,Mutual funds,Export credit,(b),Correct answer is Option (B): NPA recovery & securitisation.
+12,mock-paper-11,banking,Banking & Financial Awareness,Medium,CRR ka full form kya hai?,Cash Reserve Ratio,Credit Risk Ratio,Capital Reserve Rate,Current Ratio Reserve,(a),Correct answer is Option (A): Cash Reserve Ratio.
+13,mock-paper-11,banking,Banking & Financial Awareness,Medium,SLR kis form mein maintain kiya ja sakta hai?,Sirf cash,"Cash, gold, approved govt securities",Corporate shares,Foreign currency only,(b),"Correct answer is Option (B): Cash, gold, approved govt securities."
+14,mock-paper-11,banking,Banking & Financial Awareness,Medium,SWIFT code ka use kis liye hota hai?,Domestic UPI,Cross-border bank messaging,ATM PIN reset,Demat settlement,(b),Correct answer is Option (B): Cross-border bank messaging.
+15,mock-paper-11,banking,Banking & Financial Awareness,Medium,BASEL norms kis cheez se jude hain?,Bank capital adequacy & risk management,Tax slabs,Crop insurance,Pension schemes,(a),Correct answer is Option (A): Bank capital adequacy & risk management.
+16,mock-paper-11,banking,Banking & Financial Awareness,Medium,Letter of Credit (LC) sabse zyada kis mein use hota hai?,Retail gold loan,Trade finance (Import/Export),PPF account,Credit card EMI,(b),Correct answer is Option (B): Trade finance (Import/Export).
+17,mock-paper-11,banking,Banking & Financial Awareness,Medium,CIBIL score ki typical range kya hoti hai?,100–500,300–900,0–100,500–1000,(b),Correct answer is Option (B): 300–900.
+18,mock-paper-11,banking,Banking & Financial Awareness,Medium,Bank Ombudsman scheme kis liye hai?,Loan sanction,Customer grievance redressal,Audit hiring,Currency printing,(b),Correct answer is Option (B): Customer grievance redressal.
+19,mock-paper-11,banking,Banking & Financial Awareness,Medium,Reverse Repo / SDF ka role kya hota hai?,Market se liquidity absorb karna,Taxes collect karna,Exports subsidize karna,IPO pricing,(a),Correct answer is Option (A): Market se liquidity absorb karna.
+20,mock-paper-11,banking,Banking & Financial Awareness,Medium,Demat account ka full form kya hai?,Dematerialized account,Deposit maturity account,Demand transfer account,Debit master account,(a),Correct answer is Option (A): Dematerialized account.
+21,mock-paper-11,banking,Banking & Financial Awareness,Medium,Mutual fund mein NAV ka kya arth hai?,Net Asset Value,Nominal Annual Yield,New Account Verification,Net Audit Variance,(a),Correct answer is Option (A): Net Asset Value.
+22,mock-paper-11,banking,Banking & Financial Awareness,Medium,Treasury Bills (T-Bills) ka tenure kya hota hai?,5–10 years,Up to 364 days,15–30 years,Perpetual,(b),Correct answer is Option (B): Up to 364 days.
+23,mock-paper-11,banking,Banking & Financial Awareness,Medium,AML ka full form kya hai?,Automated Monetary Ledger,Anti-Money Laundering,Asset Margin Limit,Annual Mandate List,(b),Correct answer is Option (B): Anti-Money Laundering.
+24,mock-paper-11,banking,Banking & Financial Awareness,Medium,Bancassurance ka matlab kya hai?,Bank aur insurance company ka tie-up,Interbank borrowing,Gold vault leasing,Tax filing,(a),Correct answer is Option (A): Bank aur insurance company ka tie-up.
+25,mock-paper-11,banking,Banking & Financial Awareness,Medium,UPI mein VPA ka kya matlab hai?,Virtual Payment Address,Verified Pin Auth,Vault Passcode Access,Value Protocol API,(a),Correct answer is Option (A): Virtual Payment Address.
+26,mock-paper-11,banking,Banking & Financial Awareness,Medium,Standing Instruction (SI) ka use kis liye hota hai?,One-time cash withdrawal,Recurring automatic payments,Forex hedging,Cheque stop-payment,(b),Correct answer is Option (B): Recurring automatic payments.
+27,mock-paper-11,banking,Banking & Financial Awareness,Medium,Current Account par generally kya milta hai?,High savings interest,"Overdraft facility (eligible), usually no interest",Tax-free 80C benefit,Lock- in bonus,(b),"Correct answer is Option (B): Overdraft facility (eligible), usually no interest."
+28,mock-paper-11,banking,Banking & Financial Awareness,Medium,Fixed Deposit premature withdrawal par aksar kya hota hai?,Double interest,Interest rate penalty / lower applicable rate,Zero TDS,Automatic renewal,(b),Correct answer is Option (B): Interest rate penalty / lower applicable rate.
+29,mock-paper-11,banking,Banking & Financial Awareness,Medium,MICR code ka main use kis mein hota hai?,Cheque processing,NEFT routing,Card tokenization,GST filing,(a),Correct answer is Option (A): Cheque processing.
+30,mock-paper-11,banking,Banking & Financial Awareness,Medium,Sovereign Gold Bond (SGB) kis ke dwara issue kiye jaate hain?,SEBI,RBI on behalf of Govt of India,IRDAI,SIDBI,(b),Correct answer is Option (B): RBI on behalf of Govt of India.
+31,mock-paper-11,quant,Quantitative Aptitude,Medium,25% of 480 + 15% of 600 = ?,190,210,220,240,(b),Correct answer is Option (B): 210.
+32,mock-paper-11,quant,Quantitative Aptitude,Medium,"Simple Interest on Rs 12,000 at 8% p.a. for 3 years:","Rs 2,400","Rs 2,680","Rs 2,880","Rs 3,120",(c),"Correct answer is Option (C): Rs 2,880."
+33,mock-paper-11,quant,Quantitative Aptitude,Medium,"Ratio A:B = 3:4, B:C = 6:5. A:C = ?",9:10,18:20,3:5,12:15,(a),Correct answer is Option (A): 9:10.
+34,mock-paper-11,quant,Quantitative Aptitude,Medium,"Cost price Rs 800, profit 25%. Selling price?",Rs 950,"Rs 1,000","Rs 1,050","Rs 1,100",(b),"Correct answer is Option (B): Rs 1,000."
+35,mock-paper-11,quant,Quantitative Aptitude,Medium,Average of first 10 natural numbers:,5,5.5,6,6.5,(b),Correct answer is Option (B): 5.5.
+36,mock-paper-11,quant,Quantitative Aptitude,Medium,"A completes a work in 12 days, B in 18 days. Together?",6.4 days,7.2 days,8 days,9 days,(b),Correct answer is Option (B): 7.2 days.
+37,mock-paper-11,quant,Quantitative Aptitude,Medium,Train 180m long crosses pole in 12 sec. Speed in km/h?,48,54,60,72,(b),Correct answer is Option (B): 54.
+38,mock-paper-11,quant,Quantitative Aptitude,Medium,x² − 11x + 28 = 0. Roots are:,"3, 8","4, 7","−4, −7","2, 14",(b),"Correct answer is Option (B): 4, 7."
+39,mock-paper-11,quant,Quantitative Aptitude,Medium,"Next in series: 2, 6, 12, 20, 30, ?",36,40,42,44,(c),Correct answer is Option (C): 42.
+40,mock-paper-11,quant,Quantitative Aptitude,Medium,"CI on Rs 10,000 at 10% p.a. for 2 years (compounded annually):","Rs 2,000","Rs 2,100","Rs 2,200","Rs 2,310",(b),"Correct answer is Option (B): Rs 2,100."
+41,mock-paper-11,quant,Quantitative Aptitude,Medium,"Marked price Rs 1,500, discount 20%. SP?","Rs 1,100","Rs 1,150","Rs 1,200","Rs 1,300",(c),"Correct answer is Option (C): Rs 1,200."
+42,mock-paper-11,quant,Quantitative Aptitude,Medium,√1764 = ?,38,42,44,46,(b),Correct answer is Option (B): 42.
+43,mock-paper-11,quant,Quantitative Aptitude,Medium,40% of a number is 160. 75% of that number?,280,300,320,360,(b),Correct answer is Option (B): 300.
+44,mock-paper-11,quant,Quantitative Aptitude,Medium,"Boat speed 12 km/h, stream 3 km/h. Upstream speed?",9 km/h,15 km/h,4 km/h,6 km/h,(a),Correct answer is Option (A): 9 km/h.
+45,mock-paper-11,quant,Quantitative Aptitude,Medium,"LCM of 18, 24, 36:",48,72,96,108,(b),Correct answer is Option (B): 72.
+46,mock-paper-11,quant,Quantitative Aptitude,Medium,3/5 of 450 − 2/7 of 210 = ?,190,210,220,230,(c),Correct answer is Option (C): 220.
+47,mock-paper-11,quant,Quantitative Aptitude,Medium,"Father is 3 times son's age. After 10 yrs, ratio 2:1. Son's present age?",8,10,12,15,(b),Correct answer is Option (B): 10.
+48,mock-paper-11,quant,Quantitative Aptitude,Medium,Perimeter of square is 64 cm. Area?,128 sq cm,196 sq cm,256 sq cm,512 sq cm,(c),Correct answer is Option (C): 256 sq cm.
+49,mock-paper-11,quant,Quantitative Aptitude,Medium,12² + 15² − 9² = ?,268,288,308,328,(b),Correct answer is Option (B): 288.
+50,mock-paper-11,quant,Quantitative Aptitude,Medium,Mixture 60L milk:water = 3:2. Water to add for 1:1?,8L,10L,12L,15L,(c),Correct answer is Option (C): 12L.
+51,mock-paper-11,quant,Quantitative Aptitude,Medium,0.25 × 0.4 × 500 = ?,25,40,50,75,(c),Correct answer is Option (C): 50.
+52,mock-paper-11,quant,Quantitative Aptitude,Medium,Two pipes fill tank in 15h & 20h; leak empties in 30h. Net time?,10h,12h,15h,18h,(b),Correct answer is Option (B): 12h.
+53,mock-paper-11,quant,Quantitative Aptitude,Medium,Successive discounts 10% and 20% = single discount?,26%,28%,30%,32%,(b),Correct answer is Option (B): 28%.
+54,mock-paper-11,quant,Quantitative Aptitude,Medium,1350 / 15 + 24 × 5 = ?,190,200,210,220,(c),Correct answer is Option (C): 210.
+55,mock-paper-11,quant,Quantitative Aptitude,Medium,"Principal Rs 5,000 becomes Rs 6,200 in 3 yrs SI. Rate%?",6%,7%,8%,9%,(c),Correct answer is Option (C): 8%.
+56,mock-paper-11,quant,Quantitative Aptitude,Medium,"Wrong number: 3, 7, 15, 31, 62, 127",15,31,62,127,(c),Correct answer is Option (C): 62.
+57,mock-paper-11,quant,Quantitative Aptitude,Medium,5³ × 5² / 5⁴ = ?,5,25,125,1,(a),Correct answer is Option (A): 5.
+58,mock-paper-11,quant,Quantitative Aptitude,Medium,6 men earn Rs 900 in 5 days. 9 men in 4 days?,Rs 960,"Rs 1,080","Rs 1,120","Rs 1,200",(b),"Correct answer is Option (B): Rs 1,080."
+59,mock-paper-11,quant,Quantitative Aptitude,Medium,40% of 250 + 60% of 350 = ?,290,300,310,320,(c),Correct answer is Option (C): 310.
+60,mock-paper-11,quant,Quantitative Aptitude,Medium,"Cylinder radius 7 cm, height 10 cm. Volume (π = 22/7)?","1,400","1,540","1,680","1,760",(b),"Correct answer is Option (B): 1,540."
+61,mock-paper-11,reasoning,Reasoning Ability,Medium,"Odd one out: 121, 144, 169, 198",121,144,169,198,(d),Correct answer is Option (D): 198.
+62,mock-paper-11,reasoning,Reasoning Ability,Medium,"If BANK = CBOL, then LOAN = ?",MPBO,MPBN,KNZM,MPCO,(a),Correct answer is Option (A): MPBO.
+63,mock-paper-11,reasoning,Reasoning Ability,Medium,Statements: All pens are books. Some books are copies. Conclusion I: Some pens are copies. II: Some books are pens.,Only I,Only II,Both,Neither,(b),Correct answer is Option (B): Only II.
+64,mock-paper-11,reasoning,Reasoning Ability,Medium,"Facing North: Walk 10m N, turn right 5m, turn right 10m. Distance from start?",5m,10m,15m,20m,(a),Correct answer is Option (A): 5m.
+65,mock-paper-11,reasoning,Reasoning Ability,Medium,A is B's brother. C is A's mother. D is C's father. D is B's?,Uncle,Grandfather,Father,Brother,(b),Correct answer is Option (B): Grandfather.
+66,mock-paper-11,reasoning,Reasoning Ability,Medium,"Series: AZ, BY, CX, DW, ?",EV,EU,FV,EX,(a),Correct answer is Option (A): EV.
+67,mock-paper-11,reasoning,Reasoning Ability,Medium,Inequality: P ≥ Q > R = S. True conclusion?,P > S,S > P,Q = S,P = R,(a),Correct answer is Option (A): P > S.
+68,mock-paper-11,reasoning,Reasoning Ability,Medium,8 people in circle facing center. Opposite of A (position 1) is?,4,5,6,7,(b),Correct answer is Option (B): 5.
+69,mock-paper-11,reasoning,Reasoning Ability,Medium,"Odd word: Rupee, Yen, Dollar, Peso, Euro-zone",Rupee,Yen,Dollar,Euro-zone,(d),Correct answer is Option (D): Euro-zone.
+70,mock-paper-11,reasoning,Reasoning Ability,Medium,3 : 27 :: 5 : ?,25,75,125,150,(c),Correct answer is Option (C): 125.
+71,mock-paper-11,reasoning,Reasoning Ability,Medium,Mirror time if clock shows 3:15:,8:45,9:45,8:15,7:45,(a),Correct answer is Option (A): 8:45.
+72,mock-paper-11,reasoning,Reasoning Ability,Medium,"If + means −, − means ×, × means /, then 12 − 4 × 2 + 3 = ?",18,21,24,27,(b),Correct answer is Option (B): 21.
+73,mock-paper-11,reasoning,Reasoning Ability,Medium,Statements: No cat is dog. All dogs are pets. Conclusion: Some pets are not cats.,Follows,Does not follow,Cannot be determined,Partially follows,(a),Correct answer is Option (A): Follows.
+74,mock-paper-11,reasoning,Reasoning Ability,Medium,"Ranking: Ravi is 12th from left, 18th from right. Total students?",28,29,30,31,(b),Correct answer is Option (B): 29.
+75,mock-paper-11,reasoning,Reasoning Ability,Medium,"Code: CAT = 24, DOG = 26. BAT = ?",21,23,25,27,(b),Correct answer is Option (B): 23.
+76,mock-paper-11,reasoning,Reasoning Ability,Medium,"Linear row (North): A is 3rd to left of B. If B is 6th from right, A from right?",8th,9th,10th,11th,(c),Correct answer is Option (C): 10th.
+77,mock-paper-11,reasoning,Reasoning Ability,Medium,"Series: 5, 11, 23, 47, ?",91,93,95,97,(c),Correct answer is Option (C): 95.
+78,mock-paper-11,reasoning,Reasoning Ability,Medium,"Assumption: ""Ban plastic bags to save rivers."" Assumption?",Plastic bags pollute rivers,Rivers have no fish,Paper is free,People never litter,(a),Correct answer is Option (A): Plastic bags pollute rivers.
+79,mock-paper-11,reasoning,Reasoning Ability,Medium,Direction: South-East rotated 135° anti-clockwise becomes?,North,West,East,South,(a),Correct answer is Option (A): North.
+80,mock-paper-11,reasoning,Reasoning Ability,Medium,"Blood relation: Pointing to photo, Rita said, ""He is my father's only son."" Who?",Brother,Husband,Father,Uncle,(a),Correct answer is Option (A): Brother.
+81,mock-paper-11,reasoning,Reasoning Ability,Medium,Inequality: X < Y ≤ Z. True?,Z > X,X = Z,Z < X,None,(a),Correct answer is Option (A): Z > X.
+82,mock-paper-11,reasoning,Reasoning Ability,Medium,Alphabet position of M + R = ?,29,30,31,32,(c),Correct answer is Option (C): 31.
+83,mock-paper-11,reasoning,Reasoning Ability,Medium,Course of action: ATM cash runs out on weekends. Action?,Close branch,Increase pre-weekend cash replenishment,Stop cards,Fine users,(b),Correct answer is Option (B): Increase pre-weekend cash replenishment.
+84,mock-paper-11,reasoning,Reasoning Ability,Medium,"Odd pair: (2,8), (3,27), (4,64), (5,100)","(2,8)","(3,27)","(4,64)","(5,100)",(d),"Correct answer is Option (D): (5,100)."
+85,mock-paper-11,reasoning,Reasoning Ability,Medium,Syllogism: Some banks are NBFCs. All NBFCs are lenders. True?,Some banks are lenders,All banks are lenders,No lender is bank,None,(a),Correct answer is Option (A): Some banks are lenders.
+86,mock-paper-11,english,English & Computer Basics,Medium,"Spot error: ""Neither the manager nor the clerks (A)/ has submitted (B)/ the audit report (C)/ on time. (D)""",A,B,C,D,(b),Correct answer is Option (B): B.
+87,mock-paper-11,english,English & Computer Basics,Medium,Synonym of PRUDENT:,Reckless,Cautious,Vague,Stubborn,(b),Correct answer is Option (B): Cautious.
+88,mock-paper-11,english,English & Computer Basics,Medium,Antonym of TRANSPARENT:,Clear,Opaque,Lucid,Bright,(b),Correct answer is Option (B): Opaque.
+89,mock-paper-11,english,English & Computer Basics,Medium,"Fill blank: ""The bank agreed to ___ the loan tenure.""",extend,extent,intend,attend,(a),Correct answer is Option (A): extend.
+90,mock-paper-11,english,English & Computer Basics,Medium,"Idiom ""bite the bullet"" means:",Avoid risk,Face a tough situation bravely,Cancel payment,Complain loudly,(b),Correct answer is Option (B): Face a tough situation bravely.
+91,mock-paper-11,english,English & Computer Basics,Medium,"Active/Passive: ""RBI regulates commercial banks.""",Commercial banks are regulated by RBI,Commercial banks were regulated,RBI is regulated,None,(a),Correct answer is Option (A): Commercial banks are regulated by RBI.
+92,mock-paper-11,english,English & Computer Basics,Medium,One-word substitution: Official examination of accounts.,Ledger,Audit,Tariff,Deed,(b),Correct answer is Option (B): Audit.
+93,mock-paper-11,english,English & Computer Basics,Medium,"Fill blank: ""She is senior ___ me in service.""",than,to,from,by,(b),Correct answer is Option (B): to.
+94,mock-paper-11,english,English & Computer Basics,Medium,Synonym of MITIGATE:,Worsen,Alleviate,Multiply,Delay,(b),Correct answer is Option (B): Alleviate.
+95,mock-paper-11,english,English & Computer Basics,Medium,Correct spelling:,Bureacracy,Bureaucracy,Bureaucracey,Bureaucrasy,(b),Correct answer is Option (B): Bureaucracy.
+96,mock-paper-11,english,English & Computer Basics,Medium,Computer: Primary memory is:,SSD,RAM,DVD,Pen drive,(b),Correct answer is Option (B): RAM.
+97,mock-paper-11,english,English & Computer Basics,Medium,Phishing attack primarily targets:,Cooling fans,Credentials via deceptive messages,Monitor brightness,Power cables,(b),Correct answer is Option (B): Credentials via deceptive messages.
+98,mock-paper-11,english,English & Computer Basics,Medium,SQL SELECT is used for:,Deleting DB,Querying data,Formatting disk,Compiling C,(b),Correct answer is Option (B): Querying data.
+99,mock-paper-11,english,English & Computer Basics,Medium,2FA stands for:,Two-Factor Authentication,Two-File Archive,Token File Access,Dual Firewall,(a),Correct answer is Option (A): Two-Factor Authentication.
+100,mock-paper-11,english,English & Computer Basics,Medium,HTTPS ensures:,Free hosting,Encrypted communication,Offline browsing,Zero cookies,(b),Correct answer is Option (B): Encrypted communication.

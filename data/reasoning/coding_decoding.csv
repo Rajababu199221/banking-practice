@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,coding-decoding,Coding-Decoding,Easy,BANK → CBOL (+1 shift). Code for LOAN?,MPBO,KNZO,MPAP,LQBO,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): MPBO.
+2,coding-decoding,Coding-Decoding,Easy,Reverse coding: VAULT → TLUAV. Code for CASH?,HSAC,CASH,SHAC,HCSA,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): HSAC.
+3,coding-decoding,Coding-Decoding,Easy,"If ‘pen’ = ‘book’, ‘book’ = ‘ledger’, ‘ledger’ = ‘vault’, cash is stored in:",pen,book,ledger,vault,(d),Applying Coding-Decoding rules step-by-step leads to Option (D): vault.
+4,coding-decoding,Coding-Decoding,Easy,"A=1, B=2… Z=26. Value of RBI (18+2+9)?",27,28,29,30,(c),Applying Coding-Decoding rules step-by-step leads to Option (C): 29.
+5,coding-decoding,Coding-Decoding,Easy,"In code: ‘gold loan’ = 47, ‘loan rate’ = 79. Code for ‘loan’?",4,7,9,49,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 7.
+6,coding-decoding,Coding-Decoding,Easy,Opposite letters (A↔Z): CODE → XLVW. Code for FUND?,UFMV,UEMW,UFNW,VFMV,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): UFMV.
+7,coding-decoding,Coding-Decoding,Easy,Shift −1: DRAFT → CQZES. Code for CHEQ?,BGDP,DIDR,AGCP,BHDP,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): BGDP.
+8,coding-decoding,Coding-Decoding,Easy,"If ‘red’ means ‘green’, ‘green’ means ‘blue’, stop light in code is:",red,green,blue,yellow,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): green.
+9,coding-decoding,Coding-Decoding,Easy,"Alternating +1, −1: ACE → BBD. Code forBDF?",CCE,ACE,CGE,ABD,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): CCE.
+10,coding-decoding,Coding-Decoding,Easy,Numeric sum of DEBT (4+5+2+20)?,29,31,33,35,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 31.
+11,coding-decoding,Coding-Decoding,Easy,Reverse-shift: IFSC → HGRB (−1). Decode KUE?,JTD,LVF,JTF,LVD,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): JTD.
+12,coding-decoding,Coding-Decoding,Easy,"In code: ‘term FD’ = 12, ‘FD tax’ = 23. Code for ‘FD’?",1,2,3,13,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 2.
+13,coding-decoding,Coding-Decoding,Easy,+2 shift: MINT → OKPV. Code for RISK?,TKUM,PJQI,SJTL,UKVM,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): TKUM.
+14,coding-decoding,Coding-Decoding,Easy,"Word length code: BANK=4, RESERVE=7. Code for AUDIT?",4,5,6,7,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 5.
+15,coding-decoding,Coding-Decoding,Easy,Reverse: SWIFT → TFIWS. Code for UPI?,IPU,UPI,PIU,IUP,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): IPU.
+16,coding-decoding,Coding-Decoding,Easy,+3 shift: ABC → DEF. Code for XYZ?,ABC,ZAB,YZA,BCD,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): ABC.
+17,coding-decoding,Coding-Decoding,Easy,"Vowel-consonant swap: if vowels stay and consonants +1, IDEA → JEFB? (I,E,A +0; D→E)",IEEA,JEFA,IEFA,IDFA,(c),Applying Coding-Decoding rules step-by-step leads to Option (C): IEFA.
+18,coding-decoding,Coding-Decoding,Easy,Numeric: SWAP = 19+23+1+16 =,57,59,61,63,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 59.
+19,coding-decoding,Coding-Decoding,Easy,"Conditional: if word starts with vowel, reverse; else +1. Code for OPEN?",NEPO,PQFO,NPEO,OPNE,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): NEPO.
+20,coding-decoding,Coding-Decoding,Easy,"In code: ‘repo cut’ = 58, ‘rate cut’ = 81. Code for ‘cut’?",5,8,1,51,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 8.
+21,coding-decoding,Coding-Decoding,Easy,−2 shift: LOCK → JMAJ. Code for NOTE?,LMRC,PQVG,LMRD,PMRC,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): LMRC.
+22,coding-decoding,Coding-Decoding,Easy,Pair reversal: ABCD → BADC. Code for EFGH?,FEHG,GHEF,HGF E,EFHG,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): FEHG.
+23,coding-decoding,Coding-Decoding,Easy,Sum of positions of ACE (1+3+5)?,7,8,9,10,(c),Applying Coding-Decoding rules step-by-step leads to Option (C): 9.
+24,coding-decoding,Coding-Decoding,Easy,+1 shift: GOLD → HPME. Code for BOND?,CPOE,ANMC,CPOD,DQPE,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): CPOE.
+25,coding-decoding,Coding-Decoding,Easy,Reverse: LEDGER → REGDEL. Code for CREDIT?,TIDERC,CREIDT,TDERIC,ERCDIT,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): TIDERC.
+26,coding-decoding,Coding-Decoding,Easy,"In code: ‘netting leg’ = 36, ‘leg swap’ = 64. Code for ‘leg’?",3,6,4,34,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 6.
+27,coding-decoding,Coding-Decoding,Easy,"+1, +2, +3 shift: AAA → BCD. Code for BBB?",CDE,DEF,BCD,CEF,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): CDE.
+28,coding-decoding,Coding-Decoding,Easy,Opposite of M (13) in 26-letter alphabet is N (14). Sum of opposites?,25,26,27,28,(c),Applying Coding-Decoding rules step-by-step leads to Option (C): 27.
+29,coding-decoding,Coding-Decoding,Easy,−1 shift: POOL → ONNK. Code for RATE?,QZSD,SBUF,QZTE,RZSD,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): QZSD.
+30,coding-decoding,Coding-Decoding,Easy,"Word count code: ‘RBI’ = 3, ‘SEBI’ = 4. Code for ‘NABARD’?",5,6,7,8,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 6.
+31,coding-decoding,Coding-Decoding,Easy,Reverse: MARGIN → NIGRAM. Code for VAULT?,TLUAV,VAULT,TLUVA,UTLAV,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): TLUAV.
+32,coding-decoding,Coding-Decoding,Easy,+2 shift: CARE → ECTG. Code for SAFE?,UCHG,QYDC,UDHJ,TCHG,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): UCHG.
+33,coding-decoding,Coding-Decoding,Easy,Numeric: CASH = 3+1+19+8 =,29,31,33,35,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 31.
+34,coding-decoding,Coding-Decoding,Easy,"In code: ‘tier one’ = 72, ‘one capital’ = 25. Code for ‘one’?",7,2,5,75,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 2.
+35,coding-decoding,Coding-Decoding,Easy,−3 shift: GHI → DEF. Code for JKL?,GHI,MNO,HIK,FGH,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): GHI.
+36,coding-decoding,Coding-Decoding,Easy,Pair swap: XYZW → YXWZ. Code for ABCD?,BADC,CDAB,DCBA,ACBD,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): BADC.
+37,coding-decoding,Coding-Decoding,Easy,+1 shift: CALL → DBMM. Code for PUT?,QVU,OTS,RVU,QTU,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): QVU.
+38,coding-decoding,Coding-Decoding,Easy,Reverse: BRANCH → HCNARB. Code for SETTLE?,ELTTES,SETTLE,ELTES T,ETTLES,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): ELTTES.
+39,coding-decoding,Coding-Decoding,Easy,Numeric: BASE = 2+1+19+5 =,25,27,29,31,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 27.
+40,coding-decoding,Coding-Decoding,Easy,"In code: ‘bail in’ = 61, ‘in kind’ = 18. Code for ‘in’?",6,1,8,68,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 1.
+41,coding-decoding,Coding-Decoding,Easy,+1 shift: FUND → GVOE. Code for DEBT?,EFCU,CDAS,EFCV,DFCU,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): EFCU.
+42,coding-decoding,Coding-Decoding,Easy,−1 shift: NOTE → MNSD. Code for SWAP?,RVZO,TXBQ,RVAO,RWZO,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): RVZO.
+43,coding-decoding,Coding-Decoding,Easy,Reverse: AUDIT → TIDUA. Code for FX?,XF,FX,YX,EY,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): XF.
+44,coding-decoding,Coding-Decoding,Easy,+2 shift: LOAN → NQCP. Code for TAX?,VCZ,RYV,VDZ,UCZ,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): VCZ.
+45,coding-decoding,Coding-Decoding,Easy,Numeric: IDEA = 9+4+5+1 =,17,19,21,23,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 19.
+46,coding-decoding,Coding-Decoding,Easy,"In code: ‘swap leg’ = 57, ‘leg basis’ = 73. Code for ‘leg’?",5,7,3,53,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 7.
+47,coding-decoding,Coding-Decoding,Easy,+1 shift: BOND → CPOE. Code for REPO?,SFQP,QDON,SFQQ,TEQP,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): SFQP.
+48,coding-decoding,Coding-Decoding,Easy,Reverse: LOCK → KCOL. Code for FUND?,DNUF,FUND,NDUF,UFND,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): DNUF.
+49,coding-decoding,Coding-Decoding,Easy,−1 shift: GOLD → FNKC. Code for CASH?,BZRG,DBTI,BZR G,CZRG,(a),Applying Coding-Decoding rules step-by-step leads to Option (A): BZRG.
+50,coding-decoding,Coding-Decoding,Easy,Numeric: RATE = 18+1+20+5 =,42,44,46,48,(b),Applying Coding-Decoding rules step-by-step leads to Option (B): 44.

@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,time-work,Time & Work,Medium,,"A does work in 10 days, B in 15 days. Together?",5 days,6 days,7.5 days,8 days,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6 days.
+2,time-work,Time & Work,Medium,,"Pipe A fills in 12 h, B empties in 24 h. Together?",18 h,24 h,30 h,36 h,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 24 h.
+3,time-work,Time & Work,Medium,,12 men do work in 10 days. 15 men take:,6 days,8 days,9 days,12 days,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 8 days.
+4,time-work,Time & Work,Medium,,A is twice as fast as B. A takes 10 days; B takes:,5 days,15 days,20 days,25 days,(c),Applying the standard Time & Work formula/method to the given values yields Option (C): 20 days.
+5,time-work,Time & Work,Medium,,Wages shared in ratio of work: A:B = 2:3. Total 500. A gets:,150,200,250,300,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 200.
+6,time-work,Time & Work,Medium,,"A in 6 days, B in 12 days. Together?",3,4,5,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+7,time-work,Time & Work,Medium,,"A in 20 days, B in 30 days. Together?",10,12,15,18,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+8,time-work,Time & Work,Medium,,6 men in 8 days. 4 men take:,10,12,14,16,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+9,time-work,Time & Work,Medium,,Pipe fills in 8 h. Half tank time?,2 h,4 h,6 h,8 h,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4 h.
+10,time-work,Time & Work,Medium,,"A in 15 days, B in 15 days. Together?",5,7.5,10,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 7.5.
+11,time-work,Time & Work,Medium,,"A in 8 days, B in 24 days. Together?",5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+12,time-work,Time & Work,Medium,,10 men in 6 days. 20 men take:,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+13,time-work,Time & Work,Medium,,"A in 12 days, B in 12 days. Together?",4,6,8,12,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+14,time-work,Time & Work,Medium,,Pipe fills in 10 h. 1/5 tank time?,1,2,3,4,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 2.
+15,time-work,Time & Work,Medium,,"A in 18 days, B in 36 days. Together?",10,12,14,16,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+16,time-work,Time & Work,Medium,,8 men in 5 days. 4 men take:,8,10,12,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 10.
+17,time-work,Time & Work,Medium,,"A in 4 days, B in 12 days. Together?",2,3,4,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+18,time-work,Time & Work,Medium,,Pipe fills in 16 h. Quarter tank?,2,4,6,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+19,time-work,Time & Work,Medium,,"A in 30 days, B in 60 days. Together?",15,20,25,30,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 20.
+20,time-work,Time & Work,Medium,,5 men in 12 days. 10 men take:,4,6,8,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+21,time-work,Time & Work,Medium,,"A in 9 days, B in 18 days. Together?",5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+22,time-work,Time & Work,Medium,,Pipe fills in 20 h. 3/4 tank?,10,15,16,18,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 15.
+23,time-work,Time & Work,Medium,,"A in 24 days, B in 24 days. Together?",8,12,16,24,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 12.
+24,time-work,Time & Work,Medium,,3 men in 10 days. 6 men take:,3,5,6,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 5.
+25,time-work,Time & Work,Medium,,"A in 14 days, B in 28 days. Together?",8,9.33,10,12,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 9.33.
+26,time-work,Time & Work,Medium,,Pipe fills in 6 h. 1/3 tank?,1,2,3,4,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 2.
+27,time-work,Time & Work,Medium,,"A in 16 days, B in 16 days. Together?",6,8,10,12,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 8.
+28,time-work,Time & Work,Medium,,9 men in 4 days. 6 men take:,5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+29,time-work,Time & Work,Medium,,"A in 40 days, B in 40 days. Together?",15,20,25,30,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 20.
+30,time-work,Time & Work,Medium,,Pipe fills in 15 h. 2/5 tank?,4,6,8,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+31,time-work,Time & Work,Medium,,"A in 5 days, B in 20 days. Together?",3,4,5,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+32,time-work,Time & Work,Medium,,12 men in 5 days. 20 men take:,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+33,time-work,Time & Work,Medium,,"A in 50 days, B in 50 days. Together?",20,25,30,35,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 25.
+34,time-work,Time & Work,Medium,,Pipe fills in 18 h. 1/6 tank?,2,3,4,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+35,time-work,Time & Work,Medium,,"A in 7 days, B in 21 days. Together?",4,5.25,6,7,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 5.25.
+36,time-work,Time & Work,Medium,,15 men in 4 days. 10 men take:,5,6,7,8,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+37,time-work,Time & Work,Medium,,"A in 60 days, B in 60 days. Together?",20,30,40,50,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 30.
+38,time-work,Time & Work,Medium,,Pipe fills in 24 h. 1/8 tank?,2,3,4,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+39,time-work,Time & Work,Medium,,"A in 11 days, B in 22 days. Together?",6,7.33,8,9,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 7.33.
+40,time-work,Time & Work,Medium,,16 men in 3 days. 8 men take:,4,6,8,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 6.
+41,time-work,Time & Work,Medium,,"A in 80 days, B in 80 days. Together?",30,40,50,60,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 40.
+42,time-work,Time & Work,Medium,,Pipe fills in 30 h. 1/10 tank?,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+43,time-work,Time & Work,Medium,,"A in 13 days, B in 26 days. Together?",7,8.67,9,10,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 8.67.
+44,time-work,Time & Work,Medium,,18 men in 2 days. 12 men take:,2,3,4,5,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 3.
+45,time-work,Time & Work,Medium,,"A in 100 days, B in 100 days. Together?",40,50,60,70,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 50.
+46,time-work,Time & Work,Medium,,Pipe fills in 40 h. 1/4 tank?,8,10,12,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 10.
+47,time-work,Time & Work,Medium,,"A in 17 days, B in 34 days. Together?",9,11.33,12,14,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 11.33.
+48,time-work,Time & Work,Medium,,20 men in 6 days. 30 men take:,3,4,5,6,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 4.
+49,time-work,Time & Work,Medium,,"A in 28 days, B in 28 days. Together?",10,14,18,20,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 14.
+50,time-work,Time & Work,Medium,,Pipe fills in 50 h. 1/5 tank?,8,10,12,15,(b),Applying the standard Time & Work formula/method to the given values yields Option (B): 10.

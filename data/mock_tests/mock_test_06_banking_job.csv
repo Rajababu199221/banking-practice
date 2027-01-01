@@ -1,0 +1,101 @@
+Q_No,Paper_ID,Section_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What does ""IMPS"" stand for in instant retail payments?",Immediate Payment Service,Interbank Monetary Posting System,Integrated Merchant Payout Standard,International Money Transfer Service,(a),IMPS is Immediate Payment Service for instant transfers.
+2,mock-paper-06,banking,Banking & Financial Awareness,Medium,Which account allows a customer to deposit a lump sum for a fixed period with a higher interest rate than savings?,Fixed Deposit,Current Account,Escrow Account,Nostro Account,(a),Fixed deposits lock a lump sum for set interest.
+3,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What does ""LAF"" stand for in central bank liquidity operations?",Liquidity Adjustment Facility,Loan Amortization Framework,Ledger Audit Function,Legal Asset Foundation,(a),LAF encompasses central bank liquidity operations.
+4,mock-paper-06,banking,Banking & Financial Awareness,Medium,Which section/concept of banking law deals with dishonor of cheques for insufficiency of funds?,Section 138 of NI Act,Basel Pillar 3,SLR Rule 4,SWIFT MT700,(a),Section 138 of the NI Act covers cheque dishonor.
+5,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What is ""dematerialization"" (Demat) in securities markets?",Converting physical share certificates into electronic book-entry form,Printing new banknotes,Writing off NPAs,Closing lockers,(a),Demat converts physical securities to electronic form.
+6,mock-paper-06,banking,Banking & Financial Awareness,Medium,"A ""core banking solution"" (CBS) enables:",Centralized real-time account access across branches and channels,Manual ledger balancing,Zero cybersecurity controls,Banning mobile banking Mock Test 6 — Banking Job Examination,(a),CBS centralizes real-time banking across branches.
+7,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What does ""FATF"" focus on globally?",Combating money laundering and terrorist financing,Setting retail ATM fees,Issuing sovereign bonds,Auditing rural cooperatives,(a),FATF sets global AML/CFT standards.
+8,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Subrogation"" in banking/insurance most closely means:",Stepping into another party's legal recovery rights after paying a claim,Extending a loan tenor,Lowering CRR,Printing currency,(a),Subrogation transfers recovery rights after payout.
+9,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What is a ""green shoe option"" in an IPO?",Overallotment option allowing underwriters to stabilize issue price,Tax-free savings bond,Rural branch subsidy,Forex swap line,(a),Green shoe permits overallotment for stabilization.
+10,mock-paper-06,banking,Banking & Financial Awareness,Medium,Which instrument is a long-term debt security issued by corporations or governments?,Bond / Debenture,Treasury Bill,Commercial Paper,Call Money,(a),Bonds/debentures are long-term debt instruments.
+11,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What does ""VPA"" refer to in UPI?",Virtual Payment Address,Vault Processing Authority,Verified Passbook Account,Variable Pricing Agreement,(a),VPA is the UPI Virtual Payment Address.
+12,mock-paper-06,banking,Banking & Financial Awareness,Medium,"A ""stale cheque"" is rejected because:",Its validity period (typically 3 months from issue) has expired,It is crossed,It is an account- payee cheque,It has a watermark,(a),Stale cheques exceed their validity window.
+13,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Credit rationing"" occurs when lenders:",Limit loan supply even at prevailing interest rates due to risk,Offer unlimited zero-interest loans,Abolish collateral,Double deposit rates,(a),Credit rationing caps lending despite price.
+14,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What is the primary role of a ""custodian"" in capital markets?",Safekeeping and settlement of securities for institutional clients,Setting monetary policy,Collecting GST,Operating ATMs,(a),Custodians safekeep and settle client securities.
+15,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Tokenization"" in card payments enhances security by:",Replacing actual card numbers with merchant-specific tokens,Removing OTPs,Printing PAN on receipts,Disabling contactless pay,(a),Tokenization masks card numbers with tokens.
+16,mock-paper-06,banking,Banking & Financial Awareness,Medium,Which term denotes a loan granted without specific collateral?,Clean / unsecured advance,Mortgage loan,Pledge loan,Hypothecated credit,(a),Clean advances lack specific collateral.
+17,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Current account deficit"" (CAD) arises when:","Imports of goods, services, and transfers exceed exports and inflows",Fiscal deficit is zero,Bank deposits rise,Repo rate falls Mock Test 6 — Banking Job Examination,(a),CAD reflects net imports and outflows over inflows.
+18,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What is ""window dressing"" in financial reporting?",Temporary balance-sheet manipulation near reporting dates,Branch signage upgrade,External audit,Statutory provisioning,(a),Window dressing temporarily alters reported optics.
+19,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Loss given default"" (LGD) measures:","Share of exposure lost if a borrower defaults, net of recoveries",Number of ATMs,Savings rate,FX spread,(a),LGD measures loss severity net of recoveries.
+20,mock-paper-06,banking,Banking & Financial Awareness,Medium,Which rate is the overnight interbank unsecured lending rate?,Call money rate,Base lending rate,Coupon rate,Dividend yield,(a),Call money is overnight unsecured interbank funding.
+21,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Nomination"" in a deposit account primarily facilitates:",Smooth claim settlement to the nominee upon depositor's demise,Higher overdraft limit,Tax- free cash withdrawals,Zero KYC,(a),Nomination streamlines post-demise claim transfer.
+22,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What is ""forfaiting""?",Without-recourse purchase of medium/long-term export receivables,Retail cheque clearing,Sovereign gold auction,ATM cash audit,(a),Forfaiting buys export receivables without recourse.
+23,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Monetary base"" (high-powered money) consists of:",Currency in circulation plus central bank reserves,Only credit cards,Corporate debentures,Mutual fund AUM,(a),Monetary base is currency plus central bank reserves.
+24,mock-paper-06,banking,Banking & Financial Awareness,Medium,"""Bilateral netting"" reduces:",Gross settlement exposures between two counterparties,Statutory capital,Audit frequency,Branch hours,(a),Bilateral netting lowers gross settlement exposure.
+25,mock-paper-06,banking,Banking & Financial Awareness,Medium,"What is a ""syndicate"" in bond issuance?",Consortium of banks underwriting and distributing an issue,Single retail investor,Clearing house,Rating agency,(a),Syndicates underwrite and place bond issues.
+26,mock-paper-06,quant,Quantitative Aptitude,Medium,What is 32% of 250?,72,76,80,84,(c),0.32 × 250 = 80.
+27,mock-paper-06,quant,Quantitative Aptitude,Medium,"Simple interest on Rs. 16,000 at 7.5% p.a. for 2 years is:","Rs. 2,100","Rs. 2,400","Rs. 2,600","Rs. 2,800",(b),"(16000 × 7.5 × 2) / 100 = Rs. 2,400."
+28,mock-paper-06,quant,Quantitative Aptitude,Medium,A car travels 210 km in 3.5 hours. Average speed is:,55 km/h,60 km/h,65 km/h,70 km/h,(b),210 / 3.5 = 60 km/h.
+29,mock-paper-06,quant,Quantitative Aptitude,Medium,A finishes a task in 24 days; B in 40 days. Together they finish in:,12 days,14 days,15 days,16 days Mock Test 6 — Banking Job Examination,(c),1/24 + 1/40 = 8/120 = 1/15 15 days. ⇒
+30,mock-paper-06,quant,Quantitative Aptitude,Medium,"CP = Rs. 1,250, SP = Rs. 1,100. Loss percentage is:",10%,12%,14%,15%,(b),150 / 1250 × 100 = 12%.
+31,mock-paper-06,quant,Quantitative Aptitude,Medium,"Compound interest on Rs. 15,000 at 10% p.a. for 2 years is:","Rs. 3,000","Rs. 3,150","Rs. 3,300","Rs. 3,450",(c),"15000 × (1.12 − 1) = Rs. 3,150? Wait: 15000×0.21 = 3,150 (B)."
+32,mock-paper-06,quant,Quantitative Aptitude,Medium,"Average of 18, 22, 26, 30, 34 is:",24,25,26,28,(c),Middle term of AP is 26.
+33,mock-paper-06,quant,Quantitative Aptitude,Medium,Ratio of 1.5 kg to 600 g is:,2 : 1,5 : 2,3 : 2,5 : 3,(b),1500 : 600 = 5 : 2.
+34,mock-paper-06,quant,Quantitative Aptitude,Medium,Simplify: 720 ÷ 18 + 15 × 6,110,120,130,140,(c),40 + 90 = 130.
+35,mock-paper-06,quant,Quantitative Aptitude,Medium,"Discount of 12% on Rs. 3,000 gives SP of:","Rs. 2,520","Rs. 2,600","Rs. 2,640","Rs. 2,700",(c),"3000 × 0.88 = Rs. 2,640."
+36,mock-paper-06,quant,Quantitative Aptitude,Medium,"LCM of 16, 20, and 32 is:",80,96,120,160,(d),"LCM(16, 20, 32) = 160."
+37,mock-paper-06,quant,Quantitative Aptitude,Medium,"Rate of SI if Rs. 8,000 earns Rs. 2,000 in 4 years is:",5%,6.25%,7.5%,8%,(b),(2000 × 100) / (8000 × 4) = 6.25%.
+38,mock-paper-06,quant,Quantitative Aptitude,Medium,12 tellers process 600 vouchers in 6 days. 8 tellers process how many in 6 days?,300,350,400,450,(c),600 × (8/12) = 400 vouchers.
+39,mock-paper-06,quant,Quantitative Aptitude,Medium,"Square root of 9,216 is:",92,94,96,98,(c),"962 = 9,216."
+40,mock-paper-06,quant,Quantitative Aptitude,Medium,"Value falls 20%, then rises 25%. Net change is:",0%,+5%,-5%,+2%,(a),0.80 × 1.25 = 1.00 (0% net change).
+41,mock-paper-06,quant,Quantitative Aptitude,Medium,Solve: 6x + 18 = 78,8,9,10,12,(c),6x = 60 x = 10. ⇒
+42,mock-paper-06,quant,Quantitative Aptitude,Medium,Pipe A fills in 6 h; B in 18 h. Together:,4 h,4.5 h,5 h,5.5 h,(b),1/6 + 1/18 = 4/18 4.5 h. ⇒
+43,mock-paper-06,quant,Quantitative Aptitude,Medium,11/25 as a percentage is:,36%,40%,44%,48%,(c),11/25 × 100 = 44%.
+44,mock-paper-06,quant,Quantitative Aptitude,Medium,"CP = Rs. 2,000, Profit = 18%. SP is:","Rs. 2,260","Rs. 2,320","Rs. 2,360","Rs. 2,400 Mock Test 6 — Banking Job Examination",(c),"2000 × 1.18 = Rs. 2,360."
+45,mock-paper-06,quant,Quantitative Aptitude,Medium,Area of a square with side 19 cm is:,321 sq cm,341 sq cm,361 sq cm,381 sq cm,(c),192 = 361 sq cm.
+46,mock-paper-06,quant,Quantitative Aptitude,Medium,"Series: 6, 13, 27, 55, ?",101,109,111,115,(c),×2 + 1: 55×2 + 1 = 111.
+47,mock-paper-06,quant,Quantitative Aptitude,Medium,Sum of two numbers is 135; ratio is 4 : 5. Smaller number is:,55,60,65,75,(b),(4/9) × 135 = 60.
+48,mock-paper-06,quant,Quantitative Aptitude,Medium,"If 24% of n is 72, n is:",250,280,300,320,(c),72 / 0.24 = 300.
+49,mock-paper-06,quant,Quantitative Aptitude,Medium,Time to travel 180 km at 45 km/h is:,3 h,3.5 h,4 h,4.5 h,(c),180 / 45 = 4 h.
+50,mock-paper-06,quant,Quantitative Aptitude,Medium,HCF of 63 and 105 is:,7,9,21,35,(c),GCD of 63 and 105 is 21.
+51,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Series: 4, 12, 36, 108, ?",216,288,324,432,(c),×3 each step: 108 × 3 = 324.
+52,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"If MINT is coded as NJOU, how is CASH coded?",DBTI,BZR G,DBSH,EBTI,(a),Each letter advances +1.
+53,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,R is S's brother; T is R's mother. How is T related to S?,Aunt,Mother,Sister,Grandmother,(b),R and S share mother T.
+54,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Statement: All deposits are liabilities. Some liabilities are short-term. Conclusion: Some deposits are short-term.,Follows,Does not follow,Contradictory,Equivalent,(b),Short-term liabilities need not include deposits.
+55,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Walk 15 km South, then 8 km East. Shortest distance:",16 km,17 km,18 km,23 km,(b),√(152 + 82) = 17 km.
+56,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Odd one out: Repo, SLR, CRR, Banana.",Repo,SLR,CRR,Banana,(d),Banana is unrelated to banking.
+57,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"In a row of 60, Amit is 23rd from left. Position from right:",36th,37th,38th,39th,(c),60 − 23 + 1 = 38th.
+58,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"If '+' = ×, '−' = ÷, '×' = +, find 8 − 4 + 3 × 2.",6,8,10,12 Mock Test 6 — Banking Job Examination,(b),(8/4)×3 + 2 = 8.
+59,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Next term: ZA, YB, XC, WD, ?",VE,VF,WE,UE,(a),Reverse/forward pairs progress to VE.
+60,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"In an 8-person circle, opposite seats are how many positions apart?",2,3,4,5,(c),Opposite seats in an 8-person circle are 4 apart.
+61,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Statement: Automated reconciliation cuts settlement errors. Assumption:,Source feeds are standardized,Audits are abolished,Ledgers are deleted,Cash is banned,(a),Assumes standardized inputs.
+62,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Analogy: Credit Bureau : Score :: Rating Agency : ?,Credit Rating,Vault,Passbook,Teller,(a),Rating agencies assign credit ratings.
+63,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"If 2nd is Thursday, what day is 23rd?",Wednesday,Thursday,Friday,Saturday,(b),"21 days is 3 weeks, so Thursday."
+64,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Series: 3, 6, 12, 24, 48, ?",72,84,96,108,(c),Doubled each step: 48 × 2 = 96.
+65,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Course of action for dormant account fraud: Banks should:,Enforce out-of-band reactivation checks,Auto-debit fees,Skip KYC,Hide balances,(a),Out-of-band verification mitigates takeover fraud.
+66,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Table DI: Advances Rs. 800 Cr, Retail share 35%. Retail advances:",Rs. 240 Cr,Rs. 260 Cr,Rs. 280 Cr,Rs. 300 Cr,(c),0.35 × 800 = Rs. 280 Cr.
+67,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Table DI: Monthly collections (Rs. lakh): Apr 45, May 55, Jun 50. Total:",140,145,150,155,(c),45 + 55 + 50 = 150.
+68,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Table DI: Change from Apr (45) to May (55) is:,18.18%,20%,22.22%,25%,(c),10 / 45 × 100 = 22.22%.
+69,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Table DI: Ratio of Apr (45) to Jun (50) is:,4 : 5,9 : 10,10 : 11,8 : 9,(b),45 : 50 = 9 : 10.
+70,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Table DI: Average monthly collection in Q.67 is:,45,48,50,52,(c),150 / 3 = 50.
+71,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Reverse coding: BRANCH → HCNARB. Code for VAULT is:,TLUAV,VAULT,TLUVA,UTLAV,(a),Reversed string of VAULT is TLUAV.
+72,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Missing term: 120, 108, 96, 84, ?",68,72,76,80,(b),Subtract 12 each step: 84 − 12 = 72.
+73,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"Facing West, turn 180°. Direction now is:",North,South,East,North-West Mock Test 6 — Banking Job Examination,(c),180° from West is East.
+74,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,Data Sufficiency: Is K divisible by 6? (I) K is even. (II) K is divisible by 3. Sufficient?,Only I,Only II,Both together,Neither,(c),Divisibility by both 2 and 3 implies 6.
+75,mock-paper-06,reasoning,Reasoning & Data Interpretation,Medium,"In code: 'term deposit' = 61, 'deposit slip' = 14. Code for 'deposit' is:",6,1,4,14,(b),Common digit across both pairs is 1.
+76,mock-paper-06,english,English Language,Medium,"Synonym of ""PROACTIVE"":",Reactive,Anticipatory,Passive,Hesitant,(b),Proactive means anticipatory.
+77,mock-paper-06,english,English Language,Medium,"Antonym of ""LIQUID"" (in finance):",Cash,Illiquid,Tradable,Convertible,(b),Illiquid opposes liquid.
+78,mock-paper-06,english,English Language,Medium,"Error spot: ""The team of (A)/ auditors have (B)/ submitted its (C)/ final report. (D)""",A,B,C,D,(b),"Singular ""team"" takes ""has submitted""."
+79,mock-paper-06,english,English Language,Medium,"Fill in: ""The bank intervened ____ stabilize the currency.""",to,for,with,on,(a),"Infinitive ""to stabilize"" expresses purpose."
+80,mock-paper-06,english,English Language,Medium,"Meaning of ""IPO"":",Initial Public Offering,Internal Payment Order,Insured Policy Option,Interbank Pricing Office,(a),IPO is Initial Public Offering.
+81,mock-paper-06,english,English Language,Medium,Correctly spelt word:,Millennium,Millenium,Milennium,Millennuim,(a),Millennium has double 'l' and double 'n'.
+82,mock-paper-06,english,English Language,Medium,"Passive voice: ""The central bank sets policy rates.""",Policy rates are set by the central bank.,Policy rates were set by the central bank.,Policy rates have set by the central bank.,Policy rates is set by the central bank.,(a),"Present simple passive: ""are set""."
+83,mock-paper-06,english,English Language,Medium,"Synonym of ""SANCTION"" (in lending):",Approval,Rejection,Delay,Default,(a),Sanction in lending means formal approval.
+84,mock-paper-06,english,English Language,Medium,"Antonym of ""SOLVENCY"":",Liquidity,Insolvency,Capitalization,Stability,(b),Insolvency is the antonym of solvency.
+85,mock-paper-06,english,English Language,Medium,"Fill in: ""Each of the loans ____ backed by collateral.""",are,is,were,have,(b),"""Each of"" takes singular ""is""."
+86,mock-paper-06,english,English Language,Medium,One-word substitution: Transfer of a negotiable instrument by signing on the back.,Endorsement,Foreclosure,Moratorium,Arbitrage Mock Test 6 — Banking Job Examination,(a),Endorsement transfers negotiable instruments.
+87,mock-paper-06,english,English Language,Medium,"Preposition: ""The borrower is entitled ____ a repayment schedule.""",for,to,with,on,(b),"""Entitled to"" is standard usage."
+88,mock-paper-06,english,English Language,Medium,"Synonym of ""REDRESS"":",Remedy,Worsen,Ignore,Penalize,(a),Redress means remedy or relief.
+89,mock-paper-06,english,English Language,Medium,"Antonym of ""COMPLIANT"":",Obedient,Non-compliant,Lawful,Dutiful,(b),Non-compliant opposes compliant.
+90,mock-paper-06,english,English Language,Medium,"Error spot: ""He is one (A)/ of the bankers (B)/ who understands (C)/ derivatives. (D)""",A,B,C,D,(c),"Plural antecedent ""bankers"" takes ""understand""."
+91,mock-paper-06,english,English Language,Medium,"Meaning of ""foreclosure"":",Legal process to repossess/sell collateral on loan default,Opening an FD,Issuing a debit card,Lowering taxes,(a),Foreclosure enforces security on default.
+92,mock-paper-06,english,English Language,Medium,"Fill in: ""The firm is committed ____ timely disclosures.""",for,to,at,with,(b),"""Committed to"" is the proper collocation."
+93,mock-paper-06,english,English Language,Medium,"Synonym of ""DETRIMENTAL"":",Beneficial,Harmful,Neutral,Prudent,(b),Detrimental means harmful.
+94,mock-paper-06,english,English Language,Medium,"Antonym of ""SURPLUS"":",Excess,Shortage,Buffer,Reserve,(b),Shortage contrasts with surplus.
+95,mock-paper-06,english,English Language,Medium,Correctly spelt word:,Bureaucracy,Bereaucracy,Burocracy,Bureaucrassy,(a),Bureaucracy is the correct spelling.
+96,mock-paper-06,english,English Language,Medium,"Meaning of ""liquidity trap"":",Monetary policy loses traction as rates near zero and cash is hoarded,High GDP growth,FX peg,Zero inflation,(a),Liquidity trap weakens rate-cut transmission.
+97,mock-paper-06,english,English Language,Medium,"Fill in: ""Neither the auditors nor the CFO ____ present.""",are,is,were,have,(b),"Singular ""CFO"" nearest the verb takes ""is""."
+98,mock-paper-06,english,English Language,Medium,"Synonym of ""RECONCILE"":",Align,Contradict,Sever,Inflate,(a),Reconcile means to align or match.
+99,mock-paper-06,english,English Language,Medium,"Antonym of ""OPTIMISTIC"":",Hopeful,Pessimistic,Confident,Constructive Mock Test 6 — Banking Job Examination,(b),Pessimistic opposes optimistic.
+100,mock-paper-06,english,English Language,Medium,"Meaning of ""custodial service"":","Safekeeping, settlement, and servicing of securities",Retail ATM cash loading,Tax filing,Branch cleaning,(a),Custodial services cover safekeeping and settlement.

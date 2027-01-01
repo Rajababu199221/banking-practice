@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banking Practice — Exam Preparation &amp; Mock Test Platform</title>
+  <meta name="description" content="Structured MCQ practice and timed mock tests for IBPS, SBI, and RBI banking exams across Reasoning, Quantitative Aptitude, and English." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Persistent Top Navigation Bar -->
+  <header class="topbar" id="app-topbar">
+    <div class="container topbar-inner">
+      <button type="button" class="brand" id="brand-home-btn" aria-label="Banking Practice Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18" />
+            <path d="M5 21V9l7-5 7 5v12" />
+            <path d="M9 21v-6h6v6" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Banking Practice</span>
+          <span class="brand-sub">IBPS · SBI · RBI Exam Prep</span>
+        </span>
+      </button>
+
+      <nav class="breadcrumb" id="top-breadcrumb" aria-label="Navigation trail"></nav>
+
+      <div class="topbar-actions" id="topbar-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="nav-dashboard-btn">Dashboard</button>
+        <button type="button" class="btn btn-primary btn-sm" id="nav-mock-btn">Full Mock Test</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Multilayer Viewport -->
+  <main class="main-shell" id="app-root" aria-live="polite"></main>
+
+  <!-- Accessible Modal Container (Submit Confirmation / Reset / Mobile Palette) -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal-dialog" id="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Banking Practice</strong> — Structured MCQ Practice &amp; Timed Mock Exam Simulator</p>
+      <p class="footer-note">Progress and test history are stored locally in your browser.</p>
+    </div>
+  </footer>
+
+  <!-- Modular Application Scripts -->
+  <script src="data/questions.js"></script>
+  <script src="data/reasoning-csv-data.js"></script>
+  <script src="data/quant-csv-data.js"></script>
+  <script src="data/english-csv-data.js"></script>
+  <script src="data/mock-csv-data.js"></script>
+  <script src="js/csv-loader.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2023 deposits across all branches:,600,700,750,800,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 700.
+2,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2024 deposits across all branches:,780,840,860,900,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 840.
+3,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Deposit growth % in North (2023 to 2024):,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+4,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of West 2024 deposits to East 2024 deposits:,2:1,5:2,3:1,4:1,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 5:2.
+5,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average 2024 loans across 4 branches:,100,110,120,130,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 120.
+6,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2023 deposits:,120,150,180,200,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 150.
+7,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2024 loans:,60,80,100,120,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 80.
+8,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2024 loans:,400,440,480,520,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 480.
+9,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West minus East 2023 deposits:,100,150,200,250,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 200.
+10,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 loan-to-deposit ratio:,1/2,2/3,3/4,4/5,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 2/3.
+11,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average 2023 deposits:,150,175,200,225,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 175.
+12,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average 2024 deposits:,190,210,220,240,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 210.
+13,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Growth % in South deposits:,10%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+14,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Growth % in East deposits:,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+15,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Growth % in West deposits:,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+16,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Highest 2024 deposit branch:,North,West,South,East,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): West.
+17,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Lowest 2024 loan branch:,North,East,South,West,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): East.
+18,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio North:South 2024 loans:,3:2,4:3,2:1,5:4,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 4:3.
+19,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Sum of North & South 2023 deposits:,300,350,400,450,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 350.
+20,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Sum of East & West 2024 loans:,240,280,300,320,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 280.
+21,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Overall deposit growth 2023 to 2024:,15%,20%,25%,30%,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20%.
+22,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Overall 2024 loan-to-deposit ratio:,1/2,4/7,2/3,3/4,(c),Applying the standard Data Interpretation formula/method to the given values yields Option (C): 2/3.
+23,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2024 loans:,160,200,240,300,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 200.
+24,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2024 loans:,100,120,140,160,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 120.
+25,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 loans:,120,160,180,200,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 160.
+26,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2023 deposits:,80,100,120,150,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 100.
+27,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2023 deposits:,200,250,300,350,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 250.
+28,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2023 deposits:,180,200,220,240,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 200.
+29,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2024 deposits:,150,180,200,210,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 180.
+30,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2024 deposits:,100,120,140,150,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 120.
+31,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2024 deposits:,250,300,320,350,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 300.
+32,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 deposits:,200,240,260,280,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 240.
+33,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in North deposits:,30,40,50,60,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 40.
+34,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in South deposits:,20,30,40,50,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 30.
+35,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in East deposits:,10,20,25,30,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 20.
+36,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Increase in West deposits:,40,50,60,70,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 50.
+37,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total deposit increase 2023 to 2024:,120,140,150,160,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 140.
+38,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio East:North 2023 deposits:,1:3,1:2,2:3,3:4,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 1:2.
+39,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio South:West 2023 deposits:,2:5,3:5,1:2,4:5,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 3:5.
+40,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Sum of all 2023 & 2024 deposits:,1440,1540,1600,1640,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 1540.
+41,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average of North & South 2024 loans:,120,140,150,160,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 140.
+42,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Average of East & West 2023 deposits:,150,175,200,225,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 175.
+43,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",West 2024 deposits minus loans:,80,100,120,150,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 100.
+44,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",North 2024 deposits minus loans:,60,80,100,120,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 80.
+45,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",South 2024 deposits minus loans:,40,60,80,100,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 60.
+46,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",East 2024 deposits minus loans:,20,40,60,80,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 40.
+47,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Total 2024 deposits minus loans:,360,400,420,440,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 400.
+48,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of East to South 2024 loans:,1:2,2:3,3:4,3:5,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 2:3.
+49,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of South to North 2023 deposits:,2:3,3:4,4:5,5:6,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 3:4.
+50,data-interpretation,Data Interpretation,Hard,"Reference Dataset (Q1–Q50)
+Branch | 2023 Deposits (₹ Cr) | 2024 Deposits (₹ Cr) | 2024 Loans (₹ Cr)
+North  | 200                  | 240                  | 160              
+South  | 150                  | 180                  | 120              
+East   | 100                  | 120                  | 80               
+West   | 250                  | 300                  | 200              ",Ratio of North to West 2024 deposits:,3:4,4:5,5:6,2:3,(b),Applying the standard Data Interpretation formula/method to the given values yields Option (B): 4:5.

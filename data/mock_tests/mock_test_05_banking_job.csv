@@ -1,0 +1,101 @@
+Q_No,Paper_ID,Section_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,mock-paper-05,banking,Banking & Financial Awareness,Medium,"What does ""CTS"" stand for in cheque clearing?",Cheque Truncation System,Central Treasury Settlement,Credit Transfer Service,Currency Teller Standard,(a),CTS truncates physical cheques and clears images electronically.
+2,mock-paper-05,banking,Banking & Financial Awareness,Medium,Which type of bank account is best suited for accumulating a fixed monthly sum for a specific goal?,Current Account,Recurring Deposit (RD),Nostro Account,Escrow Account,(b),Recurring deposits build savings via fixed monthly deposits.
+3,mock-paper-05,banking,Banking & Financial Awareness,Medium,"In monetary economics, ""quantitative easing"" primarily involves:",Large-scale central bank asset purchases to inject liquidity,Raising CRR to 50%,Banning ATM withdrawals,Fixing equity dividends,(a),QE buys assets to expand central bank liquidity.
+4,mock-paper-05,banking,Banking & Financial Awareness,Medium,"Which act governs negotiable instruments such as cheques, bills of exchange, and promissory notes in India?","Negotiable Instruments Act, 1881","Companies Act, 1956","Factories Act, 1948","Patents Act, 1970",(a),"The NI Act, 1881 governs negotiable instruments."
+5,mock-paper-05,banking,Banking & Financial Awareness,Medium,"What is ""positive pay"" in cheque processing?",Re-confirming key cheque details before clearing to curb fraud,Paying bonus interest on savings,Zero-fee NEFT,Instant loan sanction,(a),Positive pay verifies high-value cheque details pre-clearing.
+6,mock-paper-05,banking,Banking & Financial Awareness,Medium,"A ""syndicated loan"" is provided by:",A group of lenders under a single loan agreement,A single rural cooperative,Only the central bank,Retail depositors directly Mock Test 5 — Banking Job Examination,(a),Syndicated loans pool multiple lenders for large credits.
+7,mock-paper-05,banking,Banking & Financial Awareness,Medium,"What does ""NIM"" compression indicate for a bank?",Narrowing spread between asset yields and funding costs,Rising branch count,Lower tax rate,Higher ATM uptime,(a),NIM compression reflects tighter net interest spreads.
+8,mock-paper-05,banking,Banking & Financial Awareness,Medium,Which institution acts as the banker to the government and debt manager for sovereign bonds in India?,RBI,SIDBI,EXIM Bank,AMFI,(a),RBI manages sovereign debt and acts as government banker.
+9,mock-paper-05,banking,Banking & Financial Awareness,Medium,"""Evergreening"" vs ""restructuring"": legitimate restructuring requires:",Transparent viability assessment and prudential classification,Concealing overdue days,Skipping board approval,Zero provisioning,(a),Restructuring requires viability checks and prudential rules.
+10,mock-paper-05,banking,Banking & Financial Awareness,Medium,"What is a ""zero-coupon bond""?",Bond issued at a discount with no periodic interest payments,Bond with floating quarterly coupons,Equity share,Demand deposit,(a),Zero-coupon bonds pay no periodic interest and price at discount.
+11,mock-paper-05,banking,Banking & Financial Awareness,Medium,"""LEI"" (Legal Entity Identifier) is primarily used to:",Uniquely identify parties in financial transactions,Set savings interest rates,Print banknotes,Clear retail UPI QR codes,(a),LEI uniquely identifies legal entities in markets.
+12,mock-paper-05,banking,Banking & Financial Awareness,Medium,"A ""bearer cheque"" is payable to:",Whoever presents it at the counter (subject to rules),Only a registered trust,The RBI Governor,Foreign embassies only,(a),Bearer cheques are payable to the holder under statutory rules.
+13,mock-paper-05,banking,Banking & Financial Awareness,Medium,Which ratio measures a bank's operating expenses relative to its operating income?,Cost-to-Income Ratio,Debt-to-Equity Ratio,Quick Ratio,Dividend Payout Ratio,(a),Cost-to-income compares operating expenses to income.
+14,mock-paper-05,banking,Banking & Financial Awareness,Medium,"""Shadow banking"" generally refers to:",Non-bank credit intermediation outside traditional deposit-taking banks,Night-shift teller counters,Counterfeit currency,Offshore vaults,(a),Shadow banking covers non-bank credit intermediation.
+15,mock-paper-05,banking,Banking & Financial Awareness,Medium,"What does ""BBPS"" enable for utility customers?",Multi-channel bill discovery and payment,Sovereign gold mining,IPO allotment,Customs clearance,(a),BBPS supports standardized bill payment channels.
+16,mock-paper-05,banking,Banking & Financial Awareness,Medium,Which concept describes a bank's right to combine two accounts of the same customer to set off debt?,Right of set-off,Hypothecation,Securitization,Arbitrage,(a),Set-off combines accounts to settle mutual obligations.
+17,mock-paper-05,banking,Banking & Financial Awareness,Medium,"""Yield curve inversion"" occurs when short-term yields are:",Higher than long-term yields,Equal to zero,Lower than inflation,Fixed for 30 years Mock Test 5 — Banking Job Examination,(a),Inverted curves have short yields above long yields.
+18,mock-paper-05,banking,Banking & Financial Awareness,Medium,Which document evidences a borrower's unconditional promise to pay a specified sum on demand or at a fixed date?,Promissory Note,Passbook,Audit Report,Tax Challan,(a),A promissory note is a written payment undertaking.
+19,mock-paper-05,banking,Banking & Financial Awareness,Medium,"""Provision Coverage Ratio"" (PCR) measures:",Loan-loss provisions held against Gross NPAs,ATM cash vs deposits,Equity vs liabilities,FX reserves vs imports,(a),PCR measures provisions held against gross NPAs.
+20,mock-paper-05,banking,Banking & Financial Awareness,Medium,"What is ""deleveraging""?",Reducing debt levels relative to equity or assets,Issuing more leverage loans,Raising repo rate,Expanding overdraft limits,(a),Deleveraging reduces debt relative to capital/assets.
+21,mock-paper-05,banking,Banking & Financial Awareness,Medium,"In retail lending, ""LTV"" stands for:",Loan-to-Value ratio,Ledger-to-Vault ratio,Liquidity-to-Volume ratio,Loss-to-Variance ratio,(a),LTV compares loan amount to collateral value.
+22,mock-paper-05,banking,Banking & Financial Awareness,Medium,Which mechanism allows customers to dispute unauthorized digital transactions via structured timelines?,Chargeback and grievance redressal frameworks,Stamp duty revision,Currency demonetization,Repo auctions,(a),Chargebacks and disputes handle unauthorized charges.
+23,mock-paper-05,banking,Banking & Financial Awareness,Medium,"""Fiscal deficit"" is the excess of:",Total government expenditure over non-debt receipts,Exports over imports,Deposits over loans,Repo over reverse repo,(a),Fiscal deficit is expenditure minus non-debt receipts.
+24,mock-paper-05,banking,Banking & Financial Awareness,Medium,"What is a ""standing instruction""?",Automated recurring payment or transfer mandate,One-time cash withdrawal,Lock-in certificate,Audit query,(a),Standing instructions automate recurring transfers.
+25,mock-paper-05,banking,Banking & Financial Awareness,Medium,"""Capital flight"" refers to:",Rapid outflow of financial capital from a country,Airline financing,Domestic savings growth,Lowering tax rates,(a),Capital flight is rapid cross-border capital exit.
+26,mock-paper-05,quant,Quantitative Aptitude,Medium,What is 45% of 800?,320,340,360,380,(c),0.45 × 800 = 360.
+27,mock-paper-05,quant,Quantitative Aptitude,Medium,"Simple interest on Rs. 18,000 at 5% p.a. for 4 years is:","Rs. 3,200","Rs. 3,600","Rs. 4,000","Rs. 4,500",(b),"(18000 × 5 × 4) / 100 = Rs. 3,600."
+28,mock-paper-05,quant,Quantitative Aptitude,Medium,A train runs at 72 km/h. Its speed in m/s is:,18 m/s,20 m/s,22 m/s,24 m/s Mock Test 5 — Banking Job Examination,(b),72 × (5/18) = 20 m/s.
+29,mock-paper-05,quant,Quantitative Aptitude,Medium,A can do a work in 15 days; B in 20 days. Together they finish it in:,8.57 days,9 days,10 days,11 days,(a),1/15 + 1/20 = 7/60 60/7 ≈ 8.57 days. ⇒
+30,mock-paper-05,quant,Quantitative Aptitude,Medium,"CP = Rs. 600, SP = Rs. 690. Profit percentage is:",12%,15%,18%,20%,(b),90 / 600 × 100 = 15%.
+31,mock-paper-05,quant,Quantitative Aptitude,Medium,"Compound interest on Rs. 20,000 at 10% p.a. for 2 years is:","Rs. 4,000","Rs. 4,200","Rs. 4,400","Rs. 4,600",(c),"20000 × (1.12 − 1) = Rs. 4,400."
+32,mock-paper-05,quant,Quantitative Aptitude,Medium,"Average of 12, 18, 24, 30, 36 is:",22,24,26,28,(b),Middle term of AP is 24.
+33,mock-paper-05,quant,Quantitative Aptitude,Medium,Ratio of 45 minutes to 2 hours is:,3 : 8,1 : 2,5 : 8,3 : 4,(a),45 / 120 = 3 : 8.
+34,mock-paper-05,quant,Quantitative Aptitude,Medium,Simplify: 480 ÷ 16 + 25 × 4,110,120,130,140,(c),30 + 100 = 130.
+35,mock-paper-05,quant,Quantitative Aptitude,Medium,"Discount of 25% on Rs. 2,400 gives SP of:","Rs. 1,600","Rs. 1,700","Rs. 1,800","Rs. 1,900",(c),"2400 × 0.75 = Rs. 1,800."
+36,mock-paper-05,quant,Quantitative Aptitude,Medium,"LCM of 14, 21, and 42 is:",21,42,63,84,(b),"LCM(14, 21, 42) = 42."
+37,mock-paper-05,quant,Quantitative Aptitude,Medium,"Rate of SI if Rs. 5,000 yields Rs. 1,500 in 3 years is:",8%,9%,10%,12%,(c),(1500 × 100) / (5000 × 3) = 10%.
+38,mock-paper-05,quant,Quantitative Aptitude,Medium,6 clerks process 300 files in 5 days. 9 clerks process how many in 5 days?,400,420,450,500,(c),300 × (9/6) = 450 files.
+39,mock-paper-05,quant,Quantitative Aptitude,Medium,"Square root of 6,400 is:",70,75,80,85,(c),"802 = 6,400."
+40,mock-paper-05,quant,Quantitative Aptitude,Medium,"Price rises 25%, then falls 20%. Net change is:",0%,+5%,-5%,+2%,(a),1.25 × 0.80 = 1.00 (0% net change).
+41,mock-paper-05,quant,Quantitative Aptitude,Medium,Solve: 7x − 21 = 49,8,9,10,11,(c),7x = 70 x = 10. ⇒
+42,mock-paper-05,quant,Quantitative Aptitude,Medium,Pipe A fills in 12 h; B in 24 h. Together:,6 h,8 h,9 h,10 h,(b),1/12 + 1/24 = 1/8 8 h. ⇒
+43,mock-paper-05,quant,Quantitative Aptitude,Medium,0.65 as a percentage is:,6.5%,65%,0.65%,650% Mock Test 5 — Banking Job Examination,(b),0.65 = 65%.
+44,mock-paper-05,quant,Quantitative Aptitude,Medium,"CP = Rs. 1,600, Profit = 12.5%. SP is:","Rs. 1,750","Rs. 1,800","Rs. 1,850","Rs. 1,900",(b),"1600 × 1.125 = Rs. 1,800."
+45,mock-paper-05,quant,Quantitative Aptitude,Medium,Perimeter of a rectangle 14 cm × 9 cm is:,23 cm,46 cm,63 cm,126 cm,(b),2 × (14 + 9) = 46 cm.
+46,mock-paper-05,quant,Quantitative Aptitude,Medium,"Series: 3, 8, 18, 38, ?",68,74,78,88,(c),×2 + 2: 38×2 + 2 = 78.
+47,mock-paper-05,quant,Quantitative Aptitude,Medium,Sum of two numbers is 110; ratio is 4 : 7. Larger number is:,50,60,70,80,(c),(7/11) × 110 = 70.
+48,mock-paper-05,quant,Quantitative Aptitude,Medium,"If 16% of m is 64, m is:",320,360,400,440,(c),64 / 0.16 = 400.
+49,mock-paper-05,quant,Quantitative Aptitude,Medium,Time to cover 150 km at 50 km/h is:,2 h,2.5 h,3 h,3.5 h,(c),150 / 50 = 3 h.
+50,mock-paper-05,quant,Quantitative Aptitude,Medium,HCF of 54 and 81 is:,9,18,27,81,(c),GCD of 54 and 81 is 27.
+51,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Series: 6, 12, 24, 48, ?",72,84,96,108,(c),Doubled each step: 48 × 2 = 96.
+52,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"If DESK is coded as EFTL, how is FUND coded?",GVOE,EUMC,GVPF,HVOE,(a),Each letter advances +1.
+53,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,M is N's mother; O is M's husband. How is O related to N?,Uncle,Father,Brother,Grandfather,(b),Mother's husband is father.
+54,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Statement: All T-bills are securities. All securities are tradable. Conclusion: All T- bills are tradable.,Follows,Does not follow,Uncertain,Contradictory,(a),Transitive categorical syllogism holds.
+55,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Walk 12 km East, then 5 km South. Distance from start:",12 km,13 km,15 km,17 km,(b),√(122 + 52) = 13 km.
+56,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Odd one out: Cheque, Draft, Mandate, Banana.",Cheque,Draft,Mandate,Banana,(d),Banana is unrelated to banking.
+57,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"In a row of 45, Sita is 16th from left. Position from right:",28th,29th,30th,31st Mock Test 5 — Banking Job Examination,(c),45 − 16 + 1 = 30th.
+58,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"If '+' = −, '−' = +, '×' = ÷, find 12 × 3 + 4 − 2.",1,2,3,4,(b),(12/3) − 4 + 2 = 2.
+59,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Next pair: AB, CD, EF, GH, ?",IJ,IK,JK,HI,(a),Consecutive letter pairs continue with IJ.
+60,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"In a 7-person circle, how many seats are between a person and the person 3 seats away?",1,2,3,4,(b),3 seats away leaves 2 seats between.
+61,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Statement: Instant alerts reduce unauthorized card usage. Assumption:,Customers monitor alerts promptly,Cards have no PINs,ATMs are closed,Fees are zero,(a),Assumes timely customer review.
+62,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Analogy: Central Bank : Repo Rate :: Stock Exchange : ?,Circuit Breaker,Passbook,Locker,Cheque,(a),Circuit breakers are exchange market controls.
+63,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"If 5th is Tuesday, what day is 19th?",Monday,Tuesday,Wednesday,Thursday,(b),"14 days is 2 weeks, so Tuesday."
+64,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Series: 4, 9, 16, 25, 36, ?",42,46,49,64,(c),72 = 49.
+65,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Course of action for ATM cashouts: Banks should:,Use predictive telemetry for replenishment,Disable cash dispensing,Hide branch locations,Raise withdrawal fees,(a),Predictive cash forecasting prevents stockouts.
+66,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Table DI: Deposits Rs. 500 Cr, CASA Rs. 200 Cr. CASA ratio is:",30%,35%,40%,45%,(c),200 / 500 = 40%.
+67,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Table DI: Branch sales (Rs. lakh): Q1 30, Q2 40, Q3 50, Q4 60. Total:",160,170,180,190,(c),30 + 40 + 50 + 60 = 180.
+68,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Table DI: Growth from Q1 (30) to Q4 (60) is:,50%,75%,100%,125%,(c),(60−30)/30 × 100 = 100%.
+69,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Table DI: Ratio of Q1 (30) to Q3 (50) is:,2 : 3,3 : 5,4 : 5,5 : 6,(b),30 : 50 = 3 : 5.
+70,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Table DI: Average quarterly sales in Q.67 is:,40,42.5,45,50,(c),180 / 4 = 45.
+71,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Reverse coding: CREDIT → TIDERC. Code for DEBIT is:,TIBED,DEBti,EBDIT,ITBED Mock Test 5 — Banking Job Examination,(a),Reversed string of DEBIT is TIBED.
+72,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Missing term: 81, 72, 63, 54, ?",42,45,48,51,(b),Subtract 9 each step: 54 − 9 = 45.
+73,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"Facing South, turn 180°. Direction now is:",North,East,West,South-East,(a),180° from South is North.
+74,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,Data Sufficiency: Is Z > 0? (I) Z³ = 27. (II) Z + 1 > 1. Sufficient?,Only I,Only II,Either I or II alone,Neither,(c),Both Z3=27 and Z>0 confirm Z > 0.
+75,mock-paper-05,reasoning,Reasoning & Data Interpretation,Medium,"In code: 'gold loan' = 25, 'home loan' = 58. Code for 'loan' is:",2,5,8,28,(b),Common digit across both pairs is 5.
+76,mock-paper-05,english,English Language,Medium,"Synonym of ""RESILIENT"":",Brittle,Recoverable / adaptable,Fragile,Static,(b),Resilient means able to recover/adapt.
+77,mock-paper-05,english,English Language,Medium,"Antonym of ""ASSETS"" (in accounting):",Capital,Liabilities,Reserves,Revenue,(b),Liabilities oppose assets on a balance sheet.
+78,mock-paper-05,english,English Language,Medium,"Error spot: ""Each employee (A)/ must complete (B)/ their compliance (C)/ training. (D)""",A,B,C,D,(c),"Singular ""Each employee"" prefers ""his or her""."
+79,mock-paper-05,english,English Language,Medium,"Fill in: ""The bank adhered ____ the revised KYC rules.""",on,to,at,with,(b),"Collocation is ""adhere to""."
+80,mock-paper-05,english,English Language,Medium,"Meaning of ""blue chip"":","Nationally recognized, financially sound company",Penny stock,Defaulted bond,Tax penalty,(a),"Blue-chip denotes established, quality firms."
+81,mock-paper-05,english,English Language,Medium,Correctly spelt word:,Amortization,Amortisation,Amortazation,Amortation,(a),Amortization is standard US spelling.
+82,mock-paper-05,english,English Language,Medium,"Passive voice: ""RBI monitors liquidity.""",Liquidity is monitored by RBI.,Liquidity was monitored by RBI.,Liquidity has monitored by RBI.,Liquidity are monitored by RBI.,(a),"Present simple passive: ""is monitored""."
+83,mock-paper-05,english,English Language,Medium,"Synonym of ""DISCREPANCY"":",Harmony,Inconsistency,Alignment,Surplus,(b),Discrepancy means inconsistency.
+84,mock-paper-05,english,English Language,Medium,"Antonym of ""AUGMENT"":",Expand,Diminish,Boost,Multiply Mock Test 5 — Banking Job Examination,(b),Diminish contrasts with augment.
+85,mock-paper-05,english,English Language,Medium,"Fill in: ""Either the manager or the deputies ____ signing.""",is,are,was,has,(b),"Plural ""deputies"" nearest the verb takes ""are""."
+86,mock-paper-05,english,English Language,Medium,One-word substitution: Official cancellation of a debt or law.,Repeal / remission,Accrual,Deposit,Float,(a),Repeal/remission cancels a law or obligation.
+87,mock-paper-05,english,English Language,Medium,"Preposition: ""He is accountable ____ the audit committee.""",for,to,with,on,(b),"""Accountable to"" names the oversight body."
+88,mock-paper-05,english,English Language,Medium,"Synonym of ""DEPRECATE"":",Disapprove,Praise,Endorse,Subsidize,(a),Deprecate means to disapprove of.
+89,mock-paper-05,english,English Language,Medium,"Antonym of ""PRUDENCE"":",Caution,Recklessness,Foresight,Restraint,(b),Recklessness opposes prudence.
+90,mock-paper-05,english,English Language,Medium,"Error spot: ""The customer (A)/ requested for (B)/ a duplicate (C)/ passbook. (D)""",A,B,C,D,(b),"""Requested"" does not take ""for""."
+91,mock-paper-05,english,English Language,Medium,"Meaning of ""tenet"":",Core principle or belief,Loan fee,Cheque leaf,Forex rate,(a),Tenet means a core principle.
+92,mock-paper-05,english,English Language,Medium,"Fill in: ""The loan is secured ____ property.""",by,to,at,from,(a),Secured by collateral/property.
+93,mock-paper-05,english,English Language,Medium,"Synonym of ""CONSOLIDATE"":",Fragment,Combine,Liquidate,Default,(b),Consolidate means to combine or unify.
+94,mock-paper-05,english,English Language,Medium,"Antonym of ""SURGE"":",Spike,Plunge,Rally,Climb,(b),Plunge contrasts with surge.
+95,mock-paper-05,english,English Language,Medium,Correctly spelt word:,Surveillance,Surveilance,Survellance,Surveylance,(a),Surveillance is the correct spelling.
+96,mock-paper-05,english,English Language,Medium,"Meaning of ""redemption"":",Repayment of principal or buying back securities,Fraudulent transfer,Audit failure,Interest freeze,(a),Redemption retires principal or debt.
+97,mock-paper-05,english,English Language,Medium,"Fill in: ""Neither of the accounts ____ overdrawn.""",are,is,were,have,(b),"""Neither of"" takes singular ""is""."
+98,mock-paper-05,english,English Language,Medium,"Synonym of ""WAIVE"":",Enforce,Relinquish,Penalize,Audit Mock Test 5 — Banking Job Examination,(b),Waive means to relinquish a right/fee.
+99,mock-paper-05,english,English Language,Medium,"Antonym of ""TRANSIENT"":",Fleeting,Enduring,Brief,Ephemeral,(b),Enduring contrasts with transient.
+100,mock-paper-05,english,English Language,Medium,"Meaning of ""arbitration"":",Out-of-court dispute resolution by a neutral panel,Currency printing,Tax collection,Cheque clearing,(a),Arbitration resolves disputes outside court.

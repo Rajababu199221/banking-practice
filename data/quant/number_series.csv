@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,number-series,Number Series,Medium,,"2, 6, 12, 20, 30, ?",36,40,42,48,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 42.
+2,number-series,Number Series,Medium,,"3, 9, 27, 81, ?",162,216,243,324,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 243.
+3,number-series,Number Series,Medium,,"1, 4, 9, 16, 25, ?",30,36,42,49,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 36.
+4,number-series,Number Series,Medium,,"Wrong term: 2, 4, 8, 14, 32, 64",8,14,32,64,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 14.
+5,number-series,Number Series,Medium,,"5, 11, 23, 47, ?",93,95,97,99,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 95.
+6,number-series,Number Series,Medium,,"100, 91, 82, 73, ?",62,64,65,66,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 64.
+7,number-series,Number Series,Medium,,"1, 8, 27, 64, ?",100,125,144,216,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 125.
+8,number-series,Number Series,Medium,,"2, 3, 5, 7, 11, ?",12,13,14,15,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 13.
+9,number-series,Number Series,Medium,,"4, 12, 36, 108, ?",216,324,432,540,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 324.
+10,number-series,Number Series,Medium,,"Wrong term: 1, 3, 6, 10, 16, 21",6,10,16,21,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 16.
+11,number-series,Number Series,Medium,,"10, 20, 40, 80, ?",120,140,160,180,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 160.
+12,number-series,Number Series,Medium,,"2, 5, 10, 17, 26, ?",35,37,39,41,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 37.
+13,number-series,Number Series,Medium,,"81, 27, 9, 3, ?",0,1,2,6,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 1.
+14,number-series,Number Series,Medium,,"7, 14, 28, 56, ?",84,98,112,128,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 112.
+15,number-series,Number Series,Medium,,"1, 2, 4, 7, 11, ?",15,16,17,18,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 16.
+16,number-series,Number Series,Medium,,"6, 11, 21, 36, 56, ?",76,81,86,91,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 81.
+17,number-series,Number Series,Medium,,"120, 60, 30, 15, ?",5,7.5,10,12,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 7.5.
+18,number-series,Number Series,Medium,,"2, 6, 18, 54, ?",108,162,216,324,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 162.
+19,number-series,Number Series,Medium,,"11, 22, 33, 44, ?",50,55,60,66,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 55.
+20,number-series,Number Series,Medium,,"0, 3, 8, 15, 24, ?",33,35,37,40,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 35.
+21,number-series,Number Series,Medium,,"5, 10, 20, 40, ?",60,70,80,100,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 80.
+22,number-series,Number Series,Medium,,"200, 180, 160, 140, ?",100,110,120,130,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 120.
+23,number-series,Number Series,Medium,,"1, 5, 13, 29, ?",53,57,61,65,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 61.
+24,number-series,Number Series,Medium,,"9, 16, 25, 36, ?",45,49,56,64,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 49.
+25,number-series,Number Series,Medium,,"3, 6, 12, 24, ?",36,42,48,60,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 48.
+26,number-series,Number Series,Medium,,"50, 45, 40, 35, ?",25,30,32,34,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 30.
+27,number-series,Number Series,Medium,,"2, 7, 17, 37, ?",67,77,87,97,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 77.
+28,number-series,Number Series,Medium,,"1, 3, 9, 27, ?",54,81,108,243,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 81.
+29,number-series,Number Series,Medium,,"14, 21, 28, 35, ?",40,42,45,49,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 42.
+30,number-series,Number Series,Medium,,"8, 27, 64, 125, ?",196,216,256,343,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 216.
+31,number-series,Number Series,Medium,,"6, 12, 24, 48, ?",72,84,96,108,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 96.
+32,number-series,Number Series,Medium,,"90, 80, 70, 60, ?",40,45,50,55,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 50.
+33,number-series,Number Series,Medium,,"4, 9, 19, 39, ?",69,79,89,99,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 79.
+34,number-series,Number Series,Medium,,"16, 32, 64, 128, ?",192,224,256,512,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 256.
+35,number-series,Number Series,Medium,,"15, 30, 45, 60, ?",70,75,80,90,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 75.
+36,number-series,Number Series,Medium,,"2, 10, 50, 250, ?",500,750,1000,1250,(d),Applying the standard Number Series formula/method to the given values yields Option (D): 1250.
+37,number-series,Number Series,Medium,,"300, 270, 240, 210, ?",160,170,180,190,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 180.
+38,number-series,Number Series,Medium,,"1, 4, 13, 40, ?",100,121,120,160,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 121.
+39,number-series,Number Series,Medium,,"25, 36, 49, 64, ?",72,81,90,100,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 81.
+40,number-series,Number Series,Medium,,"12, 24, 36, 48, ?",54,60,64,72,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 60.
+41,number-series,Number Series,Medium,,"3, 15, 75, 375, ?",1125,1500,1875,2250,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 1875.
+42,number-series,Number Series,Medium,,"400, 350, 300, 250, ?",150,180,200,220,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 200.
+43,number-series,Number Series,Medium,,"2, 5, 11, 23, ?",45,47,49,51,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 47.
+44,number-series,Number Series,Medium,,"64, 125, 216, 343, ?",400,512,625,729,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 512.
+45,number-series,Number Series,Medium,,"18, 36, 54, 72, ?",80,90,96,108,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 90.
+46,number-series,Number Series,Medium,,"1, 6, 36, 216, ?",432,1080,1296,1500,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 1296.
+47,number-series,Number Series,Medium,,"500, 450, 400, 350, ?",250,280,300,320,(c),Applying the standard Number Series formula/method to the given values yields Option (C): 300.
+48,number-series,Number Series,Medium,,"3, 8, 18, 38, ?",68,78,88,98,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 78.
+49,number-series,Number Series,Medium,,"36, 49, 64, 81, ?",90,100,110,121,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 100.
+50,number-series,Number Series,Medium,,"20, 40, 60, 80, ?",90,100,110,120,(b),Applying the standard Number Series formula/method to the given values yields Option (B): 100.

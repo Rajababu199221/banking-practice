@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,word-formation,Word Formation,Easy,Can BANKING form “GAIN” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+2,word-formation,Word Formation,Easy,Can AUDIT form “DATA” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+3,word-formation,Word Formation,Easy,Anagram of “LOAN”:,LOAN,LONE,LANE,LEAN,(a),Applying Word Formation rules step-by-step leads to Option (A): LOAN.
+4,word-formation,Word Formation,Easy,"Dictionary order of: {RATE, RANK, RAIL, RACE}. First?",RACE,RAIL,RANK,RATE,(a),Applying Word Formation rules step-by-step leads to Option (A): RACE.
+5,word-formation,Word Formation,Easy,Prefix added to “PAYABLE” to mean not payable:,UN-,RE-,PRE-,SUB-,(a),Applying Word Formation rules step-by-step leads to Option (A): UN-.
+6,word-formation,Word Formation,Easy,Can TREASURY form “USER” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+7,word-formation,Word Formation,Easy,Can BOND form “DOUBT” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+8,word-formation,Word Formation,Easy,Anagram of “FLOW”:,WOLF,FOUL,FOWL,FOLK,(c),Applying Word Formation rules step-by-step leads to Option (C): FOWL.
+9,word-formation,Word Formation,Easy,"Dictionary order: {BANK, BOND, BULK, BILL}. Last?",BANK,BILL,BOND,BULK,(d),Applying Word Formation rules step-by-step leads to Option (D): BULK.
+10,word-formation,Word Formation,Easy,Suffix forming a noun from “AUDIT”:,-OR,-LESS,-LY,-FUL,(a),Applying Word Formation rules step-by-step leads to Option (A): -OR.
+11,word-formation,Word Formation,Easy,Can CREDIT form “DIET” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+12,word-formation,Word Formation,Easy,Can CASH form “CHASE” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+13,word-formation,Word Formation,Easy,Anagram of “TIDE”:,DIET,EDIT,TIED,All of these,(d),Applying Word Formation rules step-by-step leads to Option (D): All of these.
+14,word-formation,Word Formation,Easy,"Dictionary order: {MINT, MINE, MIND, MILE}. Second?",MILE,MIND,MINE,MINT,(c),Applying Word Formation rules step-by-step leads to Option (C): MINE.
+15,word-formation,Word Formation,Easy,Prefix meaning before in “VIEW”:,PRE-,POST-,NON-,ANTI-,(a),Applying Word Formation rules step-by-step leads to Option (A): PRE-.
+16,word-formation,Word Formation,Easy,Can LEDGER form “REEL” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+17,word-formation,Word Formation,Easy,Can FUND form “FOUND” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+18,word-formation,Word Formation,Easy,Anagram of “CARE”:,RACE,ACRE,CARE,All of these,(d),Applying Word Formation rules step-by-step leads to Option (D): All of these.
+19,word-formation,Word Formation,Easy,"Dictionary order: {REPO, RATE, RISK, RULE}. Third?",RATE,REPO,RISK,RULE,(c),Applying Word Formation rules step-by-step leads to Option (C): RISK.
+20,word-formation,Word Formation,Easy,Prefix meaning under in “WRITE”:,UNDER-,OVER-,SUPER-,OUT-,(a),Applying Word Formation rules step-by-step leads to Option (A): UNDER-.
+21,word-formation,Word Formation,Easy,Can MARGIN form “GAIN” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+22,word-formation,Word Formation,Easy,Can DEBT form “DATE” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+23,word-formation,Word Formation,Easy,Anagram of “SAVE”:,VASE,SAVE,AVES,Both A & B,(d),Applying Word Formation rules step-by-step leads to Option (D): Both A & B.
+24,word-formation,Word Formation,Easy,"Dictionary order: {SWAP, SWIM, SWAN, SWAY}. First?",SWAN,SWAP,SWAY,SWIM,(a),Applying Word Formation rules step-by-step leads to Option (A): SWAN.
+25,word-formation,Word Formation,Easy,Suffix forming adverb from “CLEAR”:,-LY,-NESS,-MENT,-TION,(a),Applying Word Formation rules step-by-step leads to Option (A): -LY.
+26,word-formation,Word Formation,Easy,Can VAULT form “TALL” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+27,word-formation,Word Formation,Easy,Can NOTE form “TONE” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+28,word-formation,Word Formation,Easy,Anagram of “PART”:,TRAP,RAPT,PART,All of these,(d),Applying Word Formation rules step-by-step leads to Option (D): All of these.
+29,word-formation,Word Formation,Easy,"Dictionary order: {GOLD, GOAL, GONE, GIFT}. Last?",GIFT,GOAL,GOLD,GONE,(d),Applying Word Formation rules step-by-step leads to Option (D): GONE.
+30,word-formation,Word Formation,Easy,Prefix meaning again in “VERIFY”:,RE-,UN-,DIS-,MIS-,(a),Applying Word Formation rules step-by-step leads to Option (A): RE-.
+31,word-formation,Word Formation,Easy,Can SETTLE form “TEST” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+32,word-formation,Word Formation,Easy,Can SWAP form “WASH” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+33,word-formation,Word Formation,Easy,Anagram of “LIVE”:,EVIL,VEIL,VILE,All of these,(d),Applying Word Formation rules step-by-step leads to Option (D): All of these.
+34,word-formation,Word Formation,Easy,"Dictionary order: {TAX, TIER, TIME, TONE}. First?",TAX,TIER,TIME,TONE,(a),Applying Word Formation rules step-by-step leads to Option (A): TAX.
+35,word-formation,Word Formation,Easy,Prefix meaning not in “VALID”:,IN-,CO-,DE-,EX-,(a),Applying Word Formation rules step-by-step leads to Option (A): IN-.
+36,word-formation,Word Formation,Easy,Can BRANCH form “BARN” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+37,word-formation,Word Formation,Easy,Can RISK form “SIR” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+38,word-formation,Word Formation,Easy,Anagram of “TEAM”:,MEAT,TAME,MATE,All of these,(d),Applying Word Formation rules step-by-step leads to Option (D): All of these.
+39,word-formation,Word Formation,Easy,"Dictionary order: {DEBIT, DRAFT, DUTY, DEPOSIT}. Third?",DEBIT,DEPOSIT,DRAFT,DUTY,(c),Applying Word Formation rules step-by-step leads to Option (C): DRAFT.
+40,word-formation,Word Formation,Easy,Prefix meaning between in “NATIONAL”:,INTER-,INTRA-,TRANS-,SUB-,(a),Applying Word Formation rules step-by-step leads to Option (A): INTER-.
+41,word-formation,Word Formation,Easy,Can CAPITAL form “TAIL” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+42,word-formation,Word Formation,Easy,Can POOL form “LOOP” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+43,word-formation,Word Formation,Easy,Anagram of “FLOWS”:,WOLFS,FOWLS,SLOWF,Both A & B,(d),Applying Word Formation rules step-by-step leads to Option (D): Both A & B.
+44,word-formation,Word Formation,Easy,"Dictionary order: {ASSET, AUDIT, AWARD, AXIS}. Second?",ASSET,AUDIT,AWARD,AXIS,(b),Applying Word Formation rules step-by-step leads to Option (B): AUDIT.
+45,word-formation,Word Formation,Easy,Prefix meaning opposite in “ALIGN”:,MIS-,RE-,PRE-,CO-,(a),Applying Word Formation rules step-by-step leads to Option (A): MIS-.
+46,word-formation,Word Formation,Easy,Can RESERVE form “SERVE” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(a),Applying Word Formation rules step-by-step leads to Option (A): Yes.
+47,word-formation,Word Formation,Easy,Can SWIFT form “FIST” using each letter at most once?,Yes,No,Only with repeat,Indeterminate,(b),Applying Word Formation rules step-by-step leads to Option (B): No.
+48,word-formation,Word Formation,Easy,Anagram of “STOP”:,SPOT,TOPS,POTS,All of these,(d),Applying Word Formation rules step-by-step leads to Option (D): All of these.
+49,word-formation,Word Formation,Easy,"Dictionary order: {FX, FD, FEE, FUND}. First?",FD,FEE,FUND,FX,(a),Applying Word Formation rules step-by-step leads to Option (A): FD.
+50,word-formation,Word Formation,Easy,Suffix forming noun from “CLEAR”:,-ANCE,-LESS,-LY,-ISH,(a),Applying Word Formation rules step-by-step leads to Option (A): -ANCE.

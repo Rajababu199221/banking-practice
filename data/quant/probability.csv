@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,probability,Probability,Hard,,Fair coin tossed once. P(Heads)?,1/4,1/2,3/4,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+2,probability,Probability,Hard,,Fair die rolled. P(even number)?,1/6,1/2,2/3,1/3,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+3,probability,Probability,Hard,,"Bag: 3 red, 7 blue balls. P(red)?",7/10,3/10,1/3,1/7,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/10.
+4,probability,Probability,Hard,,P(E) = 0.25. P(not E)?,0.25,0.75,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.75.
+5,probability,Probability,Hard,,Deck of 52 cards. P(Ace)?,1/52,1/13,4/13,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+6,probability,Probability,Hard,,Sample space of 2 coins has size:,2,4,6,8,(b),Applying the standard Probability formula/method to the given values yields Option (B): 4.
+7,probability,Probability,Hard,,Impossible event probability:,−1,0,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.
+8,probability,Probability,Hard,,Certain event probability:,0,1,0.5,2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1.
+9,probability,Probability,Hard,,Die rolled. P(6)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+10,probability,Probability,Hard,,Deck: P(red card)?,1/4,1/2,1/13,3/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+11,probability,Probability,Hard,,"Bag: 5 black, 5 white. P(white)?",1/4,1/2,1/5,3/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+12,probability,Probability,Hard,,Two dice: total outcomes?,12,36,24,6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 36.
+13,probability,Probability,Hard,,P(E) = 0.6. P(not E)?,0.6,0.4,0.5,1.6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.4.
+14,probability,Probability,Hard,,Die: P(prime)?,1/6,1/2,2/3,1/3,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+15,probability,Probability,Hard,,Deck: P(Spade)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+16,probability,Probability,Hard,,3 coins: total outcomes?,6,8,4,12,(b),Applying the standard Probability formula/method to the given values yields Option (B): 8.
+17,probability,Probability,Hard,,"Bag: 2 red, 8 green. P(red)?",4/5,1/5,1/4,1/8,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/5.
+18,probability,Probability,Hard,,Die: P(number > 6)?,1/6,0,1,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.
+19,probability,Probability,Hard,,P(E) = 1/3. P(not E)?,1/3,2/3,1,0,(b),Applying the standard Probability formula/method to the given values yields Option (B): 2/3.
+20,probability,Probability,Hard,,Deck: P(King)?,1/52,1/13,1/4,4/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+21,probability,Probability,Hard,,Coin: P(Tails)?,1/4,1/2,3/4,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+22,probability,Probability,Hard,,Die: P(odd)?,1/6,1/2,1/3,2/3,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+23,probability,Probability,Hard,,"Bag: 4 red, 6 blue. P(blue)?",2/5,3/5,1/2,1/6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/5.
+24,probability,Probability,Hard,,P(E) = 0.9. P(not E)?,0.9,0.1,0,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.1.
+25,probability,Probability,Hard,,Deck: P(Heart)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+26,probability,Probability,Hard,,1 coin: outcomes?,1,2,4,6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 2.
+27,probability,Probability,Hard,,Die: P(1)?,1/2,1/6,1/3,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+28,probability,Probability,Hard,,"Bag: 1 red, 9 blue. P(red)?",9/10,1/10,1/9,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/10.
+29,probability,Probability,Hard,,P(E) = 0.75. P(not E)?,0.75,0.25,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.25.
+30,probability,Probability,Hard,,Deck: P(Queen)?,1/52,1/13,1/4,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+31,probability,Probability,Hard,,Die: P(< 7)?,0,1,1/6,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1.
+32,probability,Probability,Hard,,"Bag: 6 red, 4 blue. P(red)?",2/5,3/5,1/2,1/6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/5.
+33,probability,Probability,Hard,,P(E) = 0.2. P(not E)?,0.2,0.8,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.8.
+34,probability,Probability,Hard,,Deck: P(Club)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+35,probability,Probability,Hard,,Die: P(3)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+36,probability,Probability,Hard,,"Bag: 5 red, 15 blue. P(red)?",3/4,1/4,1/3,1/5,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+37,probability,Probability,Hard,,P(E) = 0.85. P(not E)?,0.85,0.15,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.15.
+38,probability,Probability,Hard,,Deck: P(Jack)?,1/52,1/13,1/4,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/13.
+39,probability,Probability,Hard,,Die: P(4)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+40,probability,Probability,Hard,,"Bag: 7 red, 3 blue. P(blue)?",7/10,3/10,1/3,1/7,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/10.
+41,probability,Probability,Hard,,P(E) = 0.4. P(not E)?,0.4,0.6,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.6.
+42,probability,Probability,Hard,,Deck: P(Diamond)?,1/2,1/4,1/13,1/52,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/4.
+43,probability,Probability,Hard,,Die: P(5)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+44,probability,Probability,Hard,,"Bag: 8 red, 2 blue. P(blue)?",4/5,1/5,1/4,1/8,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/5.
+45,probability,Probability,Hard,,P(E) = 0.3. P(not E)?,0.3,0.7,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.7.
+46,probability,Probability,Hard,,Deck: P(black card)?,1/4,1/2,1/13,3/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+47,probability,Probability,Hard,,Die: P(2)?,1/2,1/6,1/3,1/4,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/6.
+48,probability,Probability,Hard,,"Bag: 3 red, 3 blue. P(red)?",1/3,1/2,2/3,1/6,(b),Applying the standard Probability formula/method to the given values yields Option (B): 1/2.
+49,probability,Probability,Hard,,P(E) = 0.1. P(not E)?,0.1,0.9,0.5,1,(b),Applying the standard Probability formula/method to the given values yields Option (B): 0.9.
+50,probability,Probability,Hard,,Deck: P(face card)?,1/13,3/13,1/4,1/2,(b),Applying the standard Probability formula/method to the given values yields Option (B): 3/13.

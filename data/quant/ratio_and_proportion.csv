@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 2:3, B:C = 4:5. A:B:C?",8:12:15,2:3:5,6:9:15,4:6:10,(a),Applying the standard Ratio & Proportion formula/method to the given values yields Option (A): 8:12:15.
+2,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 4 and 16:,6,8,10,12,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 8.
+3,ratio-proportion,Ratio & Proportion,Easy,,Divide 600 in ratio 2:3. Larger share?,240,360,400,420,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 360.
+4,ratio-proportion,Ratio & Proportion,Easy,,Third proportion to 4 and 6:,8,9,10,12,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 9.
+5,ratio-proportion,Ratio & Proportion,Easy,,Duplicate ratio of 3:5:,6:10,9:25,27:125,5:3,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 9:25.
+6,ratio-proportion,Ratio & Proportion,Easy,,"If 2A = 3B, A:B = ?",2:3,3:2,1:3,3:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:2.
+7,ratio-proportion,Ratio & Proportion,Easy,,"Partnership: A invests 2000, B 3000. Profit ratio?",1:2,2:3,3:2,3:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+8,ratio-proportion,Ratio & Proportion,Easy,,"Fourth proportion to 2, 4, 6:",8,12,10,14,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 12.
+9,ratio-proportion,Ratio & Proportion,Easy,,Sub-duplicate ratio of 16:25:,4:5,8:12.5,256:625,5:4,(a),Applying the standard Ratio & Proportion formula/method to the given values yields Option (A): 4:5.
+10,ratio-proportion,Ratio & Proportion,Easy,,Divide 1000 in ratio 1:4. First part?,100,200,250,400,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 200.
+11,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 1:2, B:C = 3:4. A:C?",3:8,1:4,2:3,4:3,(a),Applying the standard Ratio & Proportion formula/method to the given values yields Option (A): 3:8.
+12,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 9 and 25:,12,15,18,20,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 15.
+13,ratio-proportion,Ratio & Proportion,Easy,,Simplify ratio 18:24:,2:3,3:4,4:5,6:7,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:4.
+14,ratio-proportion,Ratio & Proportion,Easy,,Triplicate ratio of 2:3:,4:9,8:27,6:9,16:81,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 8:27.
+15,ratio-proportion,Ratio & Proportion,Easy,,"If A:B = 3:5 and sum is 80, A = ?",20,30,40,50,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 30.
+16,ratio-proportion,Ratio & Proportion,Easy,,Inverse ratio of 4:7:,4:7,7:4,16:49,2:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 7:4.
+17,ratio-proportion,Ratio & Proportion,Easy,,Divide 900 in ratio 4:5. Smaller?,300,400,500,600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 400.
+18,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 1 and 49:,5,7,9,14,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 7.
+19,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 5:6, B:C = 6:7. A:C?",5:6,5:7,6:7,7:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 5:7.
+20,ratio-proportion,Ratio & Proportion,Easy,,Ratio of 2 kg to 500 g:,2:1,4:1,1:4,5:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4:1.
+21,ratio-proportion,Ratio & Proportion,Easy,,Divide 120 in ratio 1:2:3. Largest?,40,60,80,100,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 60.
+22,ratio-proportion,Ratio & Proportion,Easy,,Simplify 45:60:,2:3,3:4,4:5,5:6,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:4.
+23,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 2 and 8:,3,4,5,6,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4.
+24,ratio-proportion,Ratio & Proportion,Easy,,Divide 300 in ratio 1:2. Larger?,100,200,150,250,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 200.
+25,ratio-proportion,Ratio & Proportion,Easy,,Duplicate ratio of 4:5:,8:10,16:25,64:125,5:4,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 16:25.
+26,ratio-proportion,Ratio & Proportion,Easy,,"If 3x = 4y, x:y = ?",3:4,4:3,1:4,4:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4:3.
+27,ratio-proportion,Ratio & Proportion,Easy,,Divide 500 in ratio 2:3. Smaller?,150,200,250,300,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 200.
+28,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 16 and 36:,20,24,26,28,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 24.
+29,ratio-proportion,Ratio & Proportion,Easy,,Simplify 24:36:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+30,ratio-proportion,Ratio & Proportion,Easy,,Divide 700 in ratio 3:4. Larger?,300,400,500,600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 400.
+31,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 2:5, B = 25. A = ?",5,10,15,20,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 10.
+32,ratio-proportion,Ratio & Proportion,Easy,,Ratio of 1 hr to 20 min:,2:1,3:1,4:1,5:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 3:1.
+33,ratio-proportion,Ratio & Proportion,Easy,,Divide 800 in ratio 3:5. Smaller?,200,300,400,500,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 300.
+34,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 25 and 64:,30,40,45,50,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 40.
+35,ratio-proportion,Ratio & Proportion,Easy,,Simplify 50:75:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+36,ratio-proportion,Ratio & Proportion,Easy,,Divide 1500 in ratio 1:2. Smaller?,400,500,600,750,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 500.
+37,ratio-proportion,Ratio & Proportion,Easy,,"If 5A = 2B, A:B = ?",5:2,2:5,1:5,5:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:5.
+38,ratio-proportion,Ratio & Proportion,Easy,,Divide 2000 in ratio 3:7. Larger?,1200,1400,1500,1600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 1400.
+39,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 36 and 100:,50,60,70,80,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 60.
+40,ratio-proportion,Ratio & Proportion,Easy,,Simplify 80:100:,3:4,4:5,5:6,6:7,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 4:5.
+41,ratio-proportion,Ratio & Proportion,Easy,,Divide 400 in ratio 1:3. Larger?,200,300,320,350,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 300.
+42,ratio-proportion,Ratio & Proportion,Easy,,"A:B = 4:9, A = 16. B = ?",27,36,45,54,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 36.
+43,ratio-proportion,Ratio & Proportion,Easy,,Divide 1800 in ratio 4:5. Smaller?,700,800,900,1000,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 800.
+44,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 1 and 100:,5,10,20,50,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 10.
+45,ratio-proportion,Ratio & Proportion,Easy,,Simplify 120:180:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.
+46,ratio-proportion,Ratio & Proportion,Easy,,Divide 2400 in ratio 5:7. Larger?,1200,1400,1500,1600,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 1400.
+47,ratio-proportion,Ratio & Proportion,Easy,,"If 6x = 5y, x:y = ?",6:5,5:6,1:6,6:1,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 5:6.
+48,ratio-proportion,Ratio & Proportion,Easy,,Divide 3600 in ratio 7:5. Smaller?,1200,1500,1600,1800,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 1500.
+49,ratio-proportion,Ratio & Proportion,Easy,,Mean proportion of 49 and 121:,66,77,88,99,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 77.
+50,ratio-proportion,Ratio & Proportion,Easy,,Simplify 300:450:,1:2,2:3,3:4,4:5,(b),Applying the standard Ratio & Proportion formula/method to the given values yields Option (B): 2:3.

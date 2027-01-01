@@ -1,0 +1,51 @@
+Q_No,Topic_ID,Section,Difficulty,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
+1,blood-relations,Blood Relations,Easy,A is B’s brother; C is A’s mother. How is C related to B?,Mother,Aunt,Sister,Grandmother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Mother.
+2,blood-relations,Blood Relations,Easy,"Pointing to a man, Priya said, “He is the son of my father’s only son.” Relation?",Nephew,Brother,Cousin,Father,(a),Applying Blood Relations rules step-by-step leads to Option (A): Nephew.
+3,blood-relations,Blood Relations,Easy,P+Q: P is father of Q; P-Q: P is wife of Q; P*Q: P is brother of Q. A+B*C means:,A is father of C,A is uncle of C,A is brother of C,A is son of C,(a),Applying Blood Relations rules step-by-step leads to Option (A): A is father of C.
+4,blood-relations,Blood Relations,Easy,X is Y’s sister; Z is Y’s husband. How is Z related to X?,Brother-in-law,Uncle,Father,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Brother-in-law.
+5,blood-relations,Blood Relations,Easy,M is N’s paternal grandfather; O is N’s father. How is O related to M?,Son,Brother,Nephew,Grandson,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son.
+6,blood-relations,Blood Relations,Easy,"If D is E’s daughter and F is E’s wife, F is D’s:",Mother,Aunt,Sister,Grandmother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Mother.
+7,blood-relations,Blood Relations,Easy,"Pointing to a lady, Rahul said, “She is my mother’s only daughter.” Lady is Rahul’s:",Sister,Mother,Aunt,Niece,(a),Applying Blood Relations rules step-by-step leads to Option (A): Sister.
+8,blood-relations,Blood Relations,Easy,Using Q.3 codes: R-S+T means:,R is wife of T,R is daughter-in-law of T,R is sister of T,R is aunt of T,(b),Applying Blood Relations rules step-by-step leads to Option (B): R is daughter-in-law of T.
+9,blood-relations,Blood Relations,Easy,A is B’s son; C is A’s maternal uncle. C is B’s:,Brother,Brother-in-law,Father,Cousin,(b),Applying Blood Relations rules step-by-step leads to Option (B): Brother-in-law.
+10,blood-relations,Blood Relations,Easy,K is L’s mother; M is K’s husband. M is L’s:,Father,Uncle,Grandfather,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Father.
+11,blood-relations,Blood Relations,Easy,Two brothers have one sister each. Total children in the family?,3,4,5,6,(a),Applying Blood Relations rules step-by-step leads to Option (A): 3.
+12,blood-relations,Blood Relations,Easy,P is Q’s wife; R is Q’s father. P is R’s:,Daughter-in-law,Daughter,Sister,Niece,(a),Applying Blood Relations rules step-by-step leads to Option (A): Daughter-in-law.
+13,blood-relations,Blood Relations,Easy,S is T’s maternal grandmother; U is T’s mother. S is U’s:,Mother,Aunt,Sister,Grandmother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Mother.
+14,blood-relations,Blood Relations,Easy,Using Q.3 codes: A*B+C means:,A is uncle of C,A is father of C,A is grandfather of C,A is son of C,(a),Applying Blood Relations rules step-by-step leads to Option (A): A is uncle of C.
+15,blood-relations,Blood Relations,Easy,V is W’s brother; X is V’s son. X is W’s:,Nephew,Son,Cousin,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Nephew.
+16,blood-relations,Blood Relations,Easy,Y is Z’s husband; A is Z’s brother. A is Y’s:,Brother-in-law,Father,Cousin,Uncle,(a),Applying Blood Relations rules step-by-step leads to Option (A): Brother-in-law.
+17,blood-relations,Blood Relations,Easy,B is C’s sister; D is B’s daughter. D is C’s:,Niece,Daughter,Sister,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Niece.
+18,blood-relations,Blood Relations,Easy,E is F’s father; G is E’s mother. G is F’s:,Grandmother,Mother,Aunt,Sister,(a),Applying Blood Relations rules step-by-step leads to Option (A): Grandmother.
+19,blood-relations,Blood Relations,Easy,H is I’s wife; J is H’s brother. J is I’s:,Brother-in-law,Nephew,Uncle,Son,(a),Applying Blood Relations rules step-by-step leads to Option (A): Brother-in-law.
+20,blood-relations,Blood Relations,Easy,K is L’s son; N is K’s daughter. N is L’s:,Granddaughter,Daughter,Niece,Sister,(a),Applying Blood Relations rules step-by-step leads to Option (A): Granddaughter.
+21,blood-relations,Blood Relations,Easy,O is P’s brother; Q is O’s wife. Q is P’s:,Sister-in-law,Mother,Aunt,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Sister-in-law.
+22,blood-relations,Blood Relations,Easy,R is S’s mother; T is S’s husband. T is R’s:,Son-in-law,Son,Brother,Nephew,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son-in-law.
+23,blood-relations,Blood Relations,Easy,U is V’s father; W is U’s sister. W is V’s:,Aunt,Mother,Grandmother,Sister,(a),Applying Blood Relations rules step-by-step leads to Option (A): Aunt.
+24,blood-relations,Blood Relations,Easy,X is Y’s daughter; Z is X’s brother. Z is Y’s:,Son,Nephew,Cousin,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son.
+25,blood-relations,Blood Relations,Easy,A is B’s father; C is A’s father. C is B’s:,Grandfather,Father,Uncle,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Grandfather.
+26,blood-relations,Blood Relations,Easy,D is E’s mother; F is D’s sister. F is E’s:,Aunt,Grandmother,Mother,Sister,(a),Applying Blood Relations rules step-by-step leads to Option (A): Aunt.
+27,blood-relations,Blood Relations,Easy,G is H’s brother; I is G’s mother. H is I’s:,Child,Niece,Wife,Grandchild,(a),Applying Blood Relations rules step-by-step leads to Option (A): Child.
+28,blood-relations,Blood Relations,Easy,J is K’s husband; L is J’s mother. L is K’s:,Mother-in-law,Mother,Aunt,Sister,(a),Applying Blood Relations rules step-by-step leads to Option (A): Mother-in-law.
+29,blood-relations,Blood Relations,Easy,M is N’s daughter; O is N’s husband. O is M’s:,Father,Uncle,Grandfather,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Father.
+30,blood-relations,Blood Relations,Easy,P is Q’s sister; R is P’s husband. R is Q’s:,Brother-in-law,Father,Uncle,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Brother-in-law.
+31,blood-relations,Blood Relations,Easy,S is T’s son; U is S’s wife. U is T’s:,Daughter-in-law,Daughter,Niece,Sister,(a),Applying Blood Relations rules step-by-step leads to Option (A): Daughter-in-law.
+32,blood-relations,Blood Relations,Easy,V is W’s mother; X is V’s father. X is W’s:,Grandfather,Father,Uncle,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Grandfather.
+33,blood-relations,Blood Relations,Easy,Y is Z’s brother; A is Z’s daughter. A is Y’s:,Niece,Daughter,Sister,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Niece.
+34,blood-relations,Blood Relations,Easy,B is C’s wife; D is B’s father. D is C’s:,Father-in-law,Father,Uncle,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Father-in-law.
+35,blood-relations,Blood Relations,Easy,E is F’s son; G is E’s sister. G is F’s:,Daughter,Niece,Cousin,Wife,(a),Applying Blood Relations rules step-by-step leads to Option (A): Daughter.
+36,blood-relations,Blood Relations,Easy,H is I’s mother; J is H’s brother. J is I’s:,Maternal uncle,Father,Grandfather,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Maternal uncle.
+37,blood-relations,Blood Relations,Easy,K is L’s husband; M is K’s sister. M is L’s:,Sister-in-law,Mother,Aunt,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Sister-in-law.
+38,blood-relations,Blood Relations,Easy,N is O’s daughter; P is N’s husband. P is O’s:,Son-in-law,Son,Brother,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son-in-law.
+39,blood-relations,Blood Relations,Easy,Q is R’s brother; S is R’s mother. Q is S’s:,Son,Nephew,Husband,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son.
+40,blood-relations,Blood Relations,Easy,T is U’s wife; V is U’s mother. T is V’s:,Daughter-in-law,Daughter,Sister,Niece,(a),Applying Blood Relations rules step-by-step leads to Option (A): Daughter-in-law.
+41,blood-relations,Blood Relations,Easy,W is X’s father; Y is W’s brother. Y is X’s:,Paternal uncle,Father,Grandfather,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Paternal uncle.
+42,blood-relations,Blood Relations,Easy,Z is A’s son; B is Z’s daughter. B is A’s:,Granddaughter,Daughter,Niece,Sister,(a),Applying Blood Relations rules step-by-step leads to Option (A): Granddaughter.
+43,blood-relations,Blood Relations,Easy,C is D’s sister; E is C’s mother. D is E’s:,Child,Husband,Niece,Grandchild,(a),Applying Blood Relations rules step-by-step leads to Option (A): Child.
+44,blood-relations,Blood Relations,Easy,F is G’s husband; H is F’s mother. F is H’s:,Son,Brother,Nephew,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son.
+45,blood-relations,Blood Relations,Easy,I is J’s daughter; K is I’s brother. I is K’s:,Sister,Mother,Aunt,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Sister.
+46,blood-relations,Blood Relations,Easy,L is M’s mother; N is L’s husband. L is N’s:,Wife,Sister,Daughter,Aunt,(a),Applying Blood Relations rules step-by-step leads to Option (A): Wife.
+47,blood-relations,Blood Relations,Easy,O is P’s brother; Q is P’s father. O is Q’s:,Son,Nephew,Cousin,Brother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son.
+48,blood-relations,Blood Relations,Easy,R is S’s wife; T is R’s brother. R is T’s:,Sister,Mother,Aunt,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Sister.
+49,blood-relations,Blood Relations,Easy,U is V’s son; W is U’s mother. U is W’s:,Son,Nephew,Husband,Cousin,(a),Applying Blood Relations rules step-by-step leads to Option (A): Son.
+50,blood-relations,Blood Relations,Easy,X is Y’s father; Z is X’s wife. Z is Y’s:,Mother,Aunt,Sister,Grandmother,(a),Applying Blood Relations rules step-by-step leads to Option (A): Mother.
