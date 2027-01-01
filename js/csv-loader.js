@@ -74,7 +74,7 @@ window.BankingCSV = (function () {
 
   function parseAnswerIndex(raw) {
     const cleaned = String(raw || "").trim().toLowerCase().replace(/[().\s]/g, "");
-    const map = { a: 0, b: 1, c: 2, d: 3 };
+    const map = { a: 0, b: 1, c: 2, d: 3, e: 4 };
     return Object.prototype.hasOwnProperty.call(map, cleaned) ? map[cleaned] : 0;
   }
 
@@ -88,9 +88,11 @@ window.BankingCSV = (function () {
       .map((r, idx) => {
         const topicId = r.Topic_ID || fallbackTopicId;
         const qNo = r.Q_No || String(idx + 1);
-        const correctIndex = parseAnswerIndex(r.Correct_Answer);
         const options = [r.Option_A, r.Option_B, r.Option_C, r.Option_D];
-        const letter = ["A", "B", "C", "D"][correctIndex];
+        if (r.Option_E) options.push(r.Option_E);
+        const rawCorrect = parseAnswerIndex(r.Correct_Answer);
+        const correctIndex = rawCorrect < options.length ? rawCorrect : 0;
+        const letter = ["A", "B", "C", "D", "E"][correctIndex];
         const explanation =
           r.Explanation ||
           `Correct answer is Option (${letter}): ${options[correctIndex]}.`;
@@ -106,6 +108,9 @@ window.BankingCSV = (function () {
           explanation,
           sourceCsv: defaults.csvFile || null
         };
+        if (r.Section) {
+          item.sectionLabel = r.Section;
+        }
         if (r.Passage) {
           item.passage = r.Passage;
         }
@@ -149,9 +154,11 @@ window.BankingCSV = (function () {
         const qNo = r.Q_No || String(idx + 1);
         const secId = (r.Section_ID || "").toLowerCase() || inferSectionId(r.Section);
         const secLabel = r.Section || secId;
-        const correctIndex = parseAnswerIndex(r.Correct_Answer);
         const options = [r.Option_A, r.Option_B, r.Option_C, r.Option_D];
-        const letter = ["A", "B", "C", "D"][correctIndex];
+        if (r.Option_E) options.push(r.Option_E);
+        const rawCorrect = parseAnswerIndex(r.Correct_Answer);
+        const correctIndex = rawCorrect < options.length ? rawCorrect : 0;
+        const letter = ["A", "B", "C", "D", "E"][correctIndex];
         const explanation =
           r.Explanation ||
           `Correct answer is Option (${letter}): ${options[correctIndex]}.`;

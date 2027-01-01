@@ -89,6 +89,18 @@ window.BANKING_DATA = {
         { id: "error-spotting", name: "Spotting Errors", difficulty: "Medium", csvFile: "spotting_errors.csv", description: "Subject-verb agreement, tenses, prepositions, modifiers & parallelism" },
         { id: "vocabulary", name: "Vocabulary: Synonyms & Antonyms", difficulty: "Hard", csvFile: "vocabulary_synonyms_antonyms.csv", description: "Editorial lexicon, banking/finance terms, and exact opposites" }
       ]
+    },
+    {
+      id: "whole-revision",
+      name: "Whole Revision",
+      shortName: "Whole Revision",
+      tagline: "Complete 3,000-MCQ Mains-level tough revision bank across Reasoning, Quant & English (5 options A–E)",
+      accent: "#047857",
+      topics: [
+        { id: "whole-revision-reasoning", name: "Reasoning — 1,000 Tough MCQs", difficulty: "Hard", csvFile: "whole_revision_reasoning_1000.csv", description: "12 Mains topics: syllogisms, coded inequalities, blood relations, directions, 3-row ops, input-output, puzzles & DS" },
+        { id: "whole-revision-quant", name: "Quantitative Aptitude — 1,000 Tough MCQs", difficulty: "Hard", csvFile: "whole_revision_quant_1000.csv", description: "10 Mains topics: number series, quadratic equations, BODMAS, banking DI tables, SI/CI, TSD, mixture, P&C & mensuration" },
+        { id: "whole-revision-english", name: "English Language — 1,000 Tough MCQs", difficulty: "Hard", csvFile: "whole_revision_english_1000.csv", description: "10 Mains topics: error spotting, sentence improvement, double fillers, word swap, idioms, para jumbles, cloze, connectors & RC" }
+      ]
     }
   ],
 

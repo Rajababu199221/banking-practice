@@ -11,9 +11,9 @@
   const DATA = window.BANKING_DATA;
   const Storage = window.BankingStorage;
   const CSVLoader = window.BankingCSV;
-  const OPTION_LETTERS = ["A", "B", "C", "D"];
+  const OPTION_LETTERS = ["A", "B", "C", "D", "E"];
 
-  // Hydrate Reasoning, Quantitative Aptitude, English & Mock Test Papers from authentic CSV datasets
+  // Hydrate Reasoning, Quantitative Aptitude, English, Whole Revision & Mock Test Papers from CSV datasets
   if (CSVLoader) {
     if (window.BANKING_REASONING_CSV_FILES) {
       CSVLoader.hydrateBundledCSVs(DATA, window.BANKING_REASONING_CSV_FILES, "reasoning");
@@ -23,6 +23,9 @@
     }
     if (window.BANKING_ENGLISH_CSV_FILES) {
       CSVLoader.hydrateBundledCSVs(DATA, window.BANKING_ENGLISH_CSV_FILES, "english");
+    }
+    if (window.BANKING_WHOLE_REVISION_CSV_FILES) {
+      CSVLoader.hydrateBundledCSVs(DATA, window.BANKING_WHOLE_REVISION_CSV_FILES, "whole-revision");
     }
     if (window.BANKING_MOCK_CSV_FILES) {
       CSVLoader.hydrateBundledMockPapers(DATA, window.BANKING_MOCK_CSV_FILES);
@@ -376,7 +379,7 @@
   }
 
   /**
-   * Shuffles the options (A, B, C, D) of an MCQ while keeping correctIndex,
+   * Shuffles the options (A–D or A–E) of an MCQ while keeping correctIndex,
    * positional meta-options ("All of these", "None of these", "Both A & B"),
    * and option-letter references inside explanations 100% consistent.
    */
@@ -393,8 +396,8 @@
     const lastText = String(oldOptions[count - 1] || "").trim();
     const isMetaLast =
       /^(all|none)\s+of\s+(the\s+)?(above|these)\.?$/i.test(lastText) ||
-      /^both\s*\(?[a-d]\)?\s*(?:&|and)\s*\(?[a-d]\)?\.?$/i.test(lastText) ||
-      /^either\s*\(?[a-d]\)?\s*or\s*\(?[a-d]\)?\.?$/i.test(lastText);
+      /^both\s*\(?[a-e]\)?\s*(?:&|and)\s*\(?[a-e]\)?\.?$/i.test(lastText) ||
+      /^either\s*\(?[a-e]\)?\s*or\s*\(?[a-e]\)?\.?$/i.test(lastText);
 
     let newOrder;
     if (isMetaLast && count > 2) {
@@ -423,7 +426,7 @@
     if (isMetaLast) {
       const origLast = newOptions[count - 1];
       const remappedLast = origLast.replace(
-        /^(Both|Either)(\s*\(?)([A-Da-d])(\)?\s*(?:&|and|or)\s*\(?)([A-Da-d])(\)?\.?)$/i,
+        /^(Both|Either)(\s*\(?)([A-Ea-e])(\)?\s*(?:&|and|or)\s*\(?)([A-Ea-e])(\)?\.?)$/i,
         (_m, prefix, p1, l1, mid, l2, p2) => {
           const pair = [mapLetter(l1), mapLetter(l2)].sort((a, b) =>
             a.toUpperCase().localeCompare(b.toUpperCase())
@@ -451,7 +454,7 @@
       }
       // Update "Option (B)", "option (b)", "Option B", "option C" (uppercase letter when unparenthesized to avoid English article "a")
       explanation = explanation.replace(
-        /\b([Oo]ptions?\s*)(\(([A-Da-d])\)|([A-D])\b)/g,
+        /\b([Oo]ptions?\s*)(\(([A-Ea-e])\)|([A-E])\b)/g,
         (_m, prefix, _full, parenLetter, plainLetter) => {
           if (parenLetter) return `${prefix}(${mapLetter(parenLetter)})`;
           return `${prefix}${mapLetter(plainLetter)}`;
@@ -459,12 +462,12 @@
       );
       // Update active/passive & direct/indirect pattern: `is (A) "..."` / `yield (A) "..."`
       explanation = explanation.replace(
-        /\b(is|yield|yields)\s*\(([A-D])\)(?=\s*")/g,
+        /\b(is|yield|yields)\s*\(([A-E])\)(?=\s*")/g,
         (_m, verb, letter) => `${verb} (${mapLetter(letter)})`
       );
       // Update "eliminates A and D" pattern
       explanation = explanation.replace(
-        /\b(eliminates\s+)([A-D])(\s+and\s+)([A-D])\b/g,
+        /\b(eliminates\s+)([A-E])(\s+and\s+)([A-E])\b/g,
         (_m, p1, l1, p2, l2) => `${p1}${mapLetter(l1)}${p2}${mapLetter(l2)}`
       );
     }
@@ -490,9 +493,10 @@
       subjectId: opts.subjectId,
       topicKey: opts.topicKey,
       questions: preparedQuestions,
-      answers: new Array(count).fill(null),      // selected index (0..3) or null
+      answers: new Array(count).fill(null),      // selected index (0..4) or null
       marked: new Array(count).fill(false),      // marked for review boolean
       currentIndex: 0,
+      palettePage: 0,                            // 100-question range page for large sets
       positiveMarks: opts.positiveMarks,
       negativeMarks: opts.negativeMarks,
       durationSeconds: opts.durationSeconds,     // null for untimed practice
@@ -542,6 +546,8 @@
   function selectOption(optionIndex) {
     const qz = state.quiz;
     if (!qz) return;
+    const currentQ = qz.questions[qz.currentIndex];
+    if (!currentQ || optionIndex < 0 || optionIndex >= currentQ.options.length) return;
     // In Instant Marks mode, once answered, keep locked unless user hits Clear Response
     if (qz.marksMode === "instant" && qz.answers[qz.currentIndex] !== null) return;
     qz.answers[qz.currentIndex] = optionIndex;
@@ -567,6 +573,7 @@
     if (!qz) return;
     if (idx < 0 || idx >= qz.questions.length) return;
     qz.currentIndex = idx;
+    qz.palettePage = Math.floor(idx / 100);
     renderQuizLayer();
   }
 
@@ -727,18 +734,21 @@
       reasoning: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>`,
       quant: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`,
       english: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>`,
+      "whole-revision": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>`,
       mock: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg>`
     };
 
     const subjectCardsHtml = DATA.subjects.map((subj) => {
       const qCount = getQuestionsBySubject(subj.id).length;
+      const extraCls = subj.id === "whole-revision" ? " is-revision" : "";
+      const footerUnit = subj.id === "whole-revision" ? `${subj.topics.length} Revision Banks` : `${subj.topics.length} Topics`;
       return `
-        <button type="button" class="category-card" id="card-subject-${subj.id}" data-open-subject="${subj.id}">
-          <div class="category-icon" aria-hidden="true">${icons[subj.id]}</div>
+        <button type="button" class="category-card${extraCls}" id="card-subject-${subj.id}" data-open-subject="${subj.id}">
+          <div class="category-icon" aria-hidden="true">${icons[subj.id] || icons.reasoning}</div>
           <h3 class="category-title">${escapeHtml(subj.shortName)}</h3>
           <p class="category-desc">${escapeHtml(subj.tagline)}</p>
           <div class="category-footer">
-            <span class="tabular">${subj.topics.length} Topics · ${qCount} MCQs</span>
+            <span class="tabular">${footerUnit} · ${qCount.toLocaleString()} MCQs</span>
             <span class="category-arrow" aria-hidden="true">Explore →</span>
           </div>
         </button>
@@ -751,7 +761,7 @@
         <h3 class="category-title">Full Mock Test</h3>
         <p class="category-desc">Timed exam papers across Banking Awareness, Quant, Reasoning &amp; English with +1 / −0.25 negative marking.</p>
         <div class="category-footer">
-          <span class="tabular">${mockPapers.length > 0 ? `${mockPapers.length} Full Papers · ${mockQuestionsTotal} MCQs` : `${DATA.mockConfigs[0].durationMinutes} min · ${DATA.mockConfigs[0].totalQuestions} MCQs`}</span>
+          <span class="tabular">${mockPapers.length > 0 ? `${mockPapers.length} Full Papers · ${mockQuestionsTotal.toLocaleString()} MCQs` : `${DATA.mockConfigs[0].durationMinutes} min · ${DATA.mockConfigs[0].totalQuestions} MCQs`}</span>
           <span class="category-arrow" aria-hidden="true">Launch →</span>
         </div>
       </button>
@@ -801,7 +811,7 @@
           <div class="hero-panel">
             <div class="hero-panel-title">Built for Exam Readiness</div>
             <ul class="hero-checklist">
-              <li><span class="hero-check-dot">✓</span><span class="tabular">${totalQuestions} curated banking-level MCQs across 3 core sections</span></li>
+              <li><span class="hero-check-dot">✓</span><span class="tabular">${totalQuestions.toLocaleString()} curated banking-level MCQs including Whole Revision</span></li>
               <li><span class="hero-check-dot">✓</span><span>Instant explanations in Practice Mode</span></li>
               <li><span class="hero-check-dot">✓</span><span>60-minute timed mock with +1 / −0.25 scoring</span></li>
               <li><span class="hero-check-dot">✓</span><span>Sectional analytics &amp; local progress tracking</span></li>
@@ -1223,24 +1233,51 @@
 
   function buildPaletteMarkup(isModal) {
     const qz = state.quiz;
+    const total = qz.questions.length;
     const answered = qz.answers.filter((a) => a !== null).length;
-    const unanswered = qz.questions.length - answered;
+    const unanswered = total - answered;
     const marked = qz.marked.filter(Boolean).length;
 
-    const buttonsHtml = qz.questions.map((_q, idx) => {
+    const PAGE_SIZE = 100;
+    const totalPages = Math.ceil(total / PAGE_SIZE);
+    const activePage = Math.max(0, Math.min(qz.palettePage || 0, totalPages - 1));
+    const startIdx = total > PAGE_SIZE ? activePage * PAGE_SIZE : 0;
+    const endIdx = total > PAGE_SIZE ? Math.min(total, startIdx + PAGE_SIZE) : total;
+
+    let rangeBarHtml = "";
+    if (total > PAGE_SIZE) {
+      const rangeBtns = [];
+      for (let p = 0; p < totalPages; p++) {
+        const s = p * PAGE_SIZE + 1;
+        const e = Math.min(total, (p + 1) * PAGE_SIZE);
+        rangeBtns.push(`
+          <button type="button" class="palette-range-btn ${p === activePage ? "is-active" : ""}" data-palette-page="${p}">
+            ${s}–${e}
+          </button>
+        `);
+      }
+      rangeBarHtml = `<div class="palette-range-bar" role="group" aria-label="Question range pages">${rangeBtns.join("")}</div>`;
+    }
+
+    const buttonsHtmlParts = [];
+    for (let idx = startIdx; idx < endIdx; idx++) {
       const statusCls = getPaletteStatusClass(idx);
       const currCls = idx === qz.currentIndex ? "is-current" : "";
-      return `
+      buttonsHtmlParts.push(`
         <button type="button" class="palette-item ${statusCls} ${currCls}" data-jump-idx="${idx}" aria-label="Go to Question ${idx + 1}">
           ${idx + 1}
         </button>
-      `;
-    }).join("");
+      `);
+    }
+    const buttonsHtml = buttonsHtmlParts.join("");
+
+    const activeQ = qz.questions[qz.currentIndex];
+    const optRangeLabel = activeQ && activeQ.options.length >= 5 ? "A–E" : "A–D";
 
     return `
       <div class="palette-header">
         <h2 class="palette-title">Question Palette</h2>
-        <span class="badge badge-navy tabular">${answered}/${qz.questions.length}</span>
+        <span class="badge badge-navy tabular">${answered}/${total}</span>
       </div>
 
       <div class="palette-counts">
@@ -1258,6 +1295,8 @@
         </div>
       </div>
 
+      ${rangeBarHtml}
+
       <div class="palette-grid">
         ${buttonsHtml}
       </div>
@@ -1272,7 +1311,7 @@
       <button type="button" class="btn btn-emerald" style="width:100%;" data-trigger-submit="true">
         Submit Test
       </button>
-      ${isModal ? "" : `<p class="shortcut-hint">Shortcuts: A–D select · ← / → navigate · M mark</p>`}
+      ${isModal ? "" : `<p class="shortcut-hint">Shortcuts: ${optRangeLabel} select · ← / → navigate · M mark</p>`}
     `;
   }
 
@@ -1341,7 +1380,7 @@
       ? `<div class="passage-box ${q.passage.includes("|") ? "is-table" : ""}">${escapeHtml(q.passage)}</div>`
       : "";
 
-    // Selectable Options (A, B, C, D)
+    // Selectable Options (A–D or A–E)
     const optionsHtml = q.options.map((optText, idx) => {
       let stateClass = "";
       let stateTag = "";
@@ -1393,6 +1432,10 @@
       modeSubtitle = `Practice Mode · ${marksLabel} · ${timeLabel}`;
     }
 
+    const subtopicBadgeText = q.subject === "whole-revision" && q.sectionLabel
+      ? q.sectionLabel
+      : (topic ? topic.name : "");
+
     rootEl.innerHTML = `
       <div class="container layer-view">
         <!-- Quiz Status Top Bar -->
@@ -1427,7 +1470,7 @@
               <span class="question-counter tabular">Question ${qz.currentIndex + 1} of ${qz.questions.length}</span>
               <div class="question-tags">
                 <span class="badge badge-navy">${escapeHtml(getSectionLabel(q.subject, q.sectionLabel))}</span>
-                ${topic ? `<span class="badge badge-navy" style="background:var(--surface-subtle); color:var(--ink-700); border-color:var(--border-subtle);">${escapeHtml(topic.name)}</span>` : ""}
+                ${subtopicBadgeText ? `<span class="badge badge-navy" style="background:var(--surface-subtle); color:var(--ink-700); border-color:var(--border-subtle);">${escapeHtml(subtopicBadgeText)}</span>` : ""}
                 <span class="badge ${difficultyBadgeClass(q.difficulty)}">${escapeHtml(q.difficulty)}</span>
               </div>
             </div>
@@ -1482,6 +1525,14 @@
       btn.addEventListener("click", () => jumpToQuestion(Number(btn.dataset.jumpIdx)));
     });
 
+    // Bind Palette Range Page Switching (for 1,000+ question sets)
+    rootEl.querySelectorAll("[data-palette-page]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        qz.palettePage = Number(btn.dataset.palettePage);
+        renderQuizLayer();
+      });
+    });
+
     // Bind Controls
     document.getElementById("btn-mark-review").addEventListener("click", toggleMarkForReview);
     document.getElementById("btn-clear-response").addEventListener("click", clearCurrentResponse);
@@ -1498,13 +1549,19 @@
     // Mobile Palette Drawer
     const mobilePaletteBtn = document.getElementById("open-mobile-palette-btn");
     if (mobilePaletteBtn) {
-      mobilePaletteBtn.addEventListener("click", () => {
+      const renderMobilePaletteModal = () => {
         openModal(`
           ${buildPaletteMarkup(true)}
           <div style="margin-top:12px;">
             <button type="button" class="btn btn-secondary" style="width:100%;" id="close-palette-modal">Close Palette</button>
           </div>
         `);
+        modalDialogEl.querySelectorAll("[data-palette-page]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            qz.palettePage = Number(btn.dataset.palettePage);
+            renderMobilePaletteModal();
+          });
+        });
         modalDialogEl.querySelectorAll("[data-jump-idx]").forEach((btn) => {
           btn.addEventListener("click", () => {
             const idx = Number(btn.dataset.jumpIdx);
@@ -1519,7 +1576,8 @@
           });
         });
         document.getElementById("close-palette-modal").addEventListener("click", closeModal);
-      });
+      };
+      mobilePaletteBtn.addEventListener("click", renderMobilePaletteModal);
     }
   }
 
@@ -1777,6 +1835,7 @@
     else if (key === "b" || key === "2") selectOption(1);
     else if (key === "c" || key === "3") selectOption(2);
     else if (key === "d" || key === "4") selectOption(3);
+    else if (key === "e" || key === "5") selectOption(4);
     else if (e.key === "ArrowRight") jumpToQuestion(state.quiz.currentIndex + 1);
     else if (e.key === "ArrowLeft") jumpToQuestion(state.quiz.currentIndex - 1);
     else if (key === "m") toggleMarkForReview();
