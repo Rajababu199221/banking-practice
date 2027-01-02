@@ -755,6 +755,7 @@
       quant: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`,
       english: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>`,
       "whole-revision": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>`,
+      percentage20: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>`,
       mock: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg>`
     };
 
@@ -773,6 +774,19 @@
         </button>
       `;
     }).join("");
+
+    const pct20Count = getQuestionsByTopic("quant", "percentage-2-0").length;
+    const pct20CardHtml = pct20Count > 0 ? `
+      <button type="button" class="category-card" id="card-percentage-2-0" data-start-home-topic="quant:percentage-2-0">
+        <div class="category-icon" aria-hidden="true">${icons.percentage20}</div>
+        <h3 class="category-title">Percentage 2.0</h3>
+        <p class="category-desc">Beginner-friendly percentage practice: Basic (15), Prelims L1/L2 (25), Simplified Mains (10) &amp; PYQ (10) with plain-English steps.</p>
+        <div class="category-footer">
+          <span class="tabular">Easy · ${pct20Count} MCQs</span>
+          <span class="category-arrow" aria-hidden="true">Practice →</span>
+        </div>
+      </button>
+    ` : "";
 
     const mockCardHtml = `
       <button type="button" class="category-card is-mock" id="card-full-mock" data-open-mock-lobby="true">
@@ -861,7 +875,7 @@
           </div>
         </section>
 
-        <!-- Four Interactive Category Cards -->
+        <!-- Interactive Category Cards -->
         <section aria-labelledby="categories-heading">
           <div class="section-header">
             <div>
@@ -871,6 +885,7 @@
           </div>
           <div class="category-grid">
             ${subjectCardsHtml}
+            ${pct20CardHtml}
             ${mockCardHtml}
           </div>
         </section>
@@ -891,6 +906,13 @@
     rootEl.querySelectorAll("[data-open-subject]").forEach((btn) => {
       btn.addEventListener("click", () => {
         navigateTo("subject", { subjectId: btn.dataset.openSubject, resetFilter: true });
+      });
+    });
+
+    rootEl.querySelectorAll("[data-start-home-topic]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const [sid, tid] = btn.dataset.startHomeTopic.split(":");
+        startPracticeQuiz(sid, tid);
       });
     });
 
