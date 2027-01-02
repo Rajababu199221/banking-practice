@@ -42,6 +42,51 @@
     return subjectId === "whole-revision" ? MAX_WHOLE_REVISION_MINUTES : MAX_PRACTICE_MINUTES;
   }
 
+  const PERCENTAGE_2_0_SECTION = {
+    id: "percentage-2-0",
+    name: "Percentage 2.0",
+    shortName: "Percentage 2.0",
+    tagline: "60 beginner-friendly percentage MCQs with plain-English step-by-step explanations (5 options A–E)",
+    accent: "#0284C7",
+    topics: [
+      {
+        id: "p2-basic",
+        name: "Basic Questions",
+        difficulty: "Easy",
+        sectionMatch: "Percentage 2.0 — Basic Questions",
+        description: "Direct percentage calculations, conversions, and simple one-step problems"
+      },
+      {
+        id: "p2-prelims-1",
+        name: "Prelims Level 1 — Everyday Word Problems",
+        difficulty: "Easy",
+        sectionMatch: "Percentage 2.0 — Prelims Level 1 — Everyday Word Problems",
+        description: "Single-concept word problems on exams, salary, population, price & comparisons"
+      },
+      {
+        id: "p2-prelims-2",
+        name: "Prelims Level 2 — Two-Step Word Problems",
+        difficulty: "Medium",
+        sectionMatch: "Percentage 2.0 — Prelims Level 2 — Two-Step Word Problems",
+        description: "Two-step banking drills on pass marks, elections, successive changes & mixtures"
+      },
+      {
+        id: "p2-mains",
+        name: "Mains Concept Builder — Simplified",
+        difficulty: "Medium",
+        sectionMatch: "Percentage 2.0 — Mains Concept Builder — Simplified",
+        description: "High-value banking concepts simplified with clear numbers and plain-English steps"
+      },
+      {
+        id: "p2-pyq",
+        name: "Exam-Pattern Practice — Easy PYQ Style",
+        difficulty: "Easy",
+        sectionMatch: "Percentage 2.0 — Exam-Pattern Practice — Easy PYQ Style",
+        description: "Exam-style questions modeled on IBPS, SBI, RRB & RBI banking papers"
+      }
+    ]
+  };
+
   const state = {
     layer: "dashboard", // 'dashboard' | 'subject' | 'mock-lobby' | 'quiz' | 'results'
     activeSubjectId: null,
@@ -50,9 +95,11 @@
     mockFilter: "All",  // 'All' | 'Full' | 'Tough' | 'Quick'
     reviewFilter: "all", // 'all' | 'correct' | 'wrong' | 'skipped'
     practicePrefs: {
-      marksMode: "instant", // 'instant' | 'timed_out'
+      marksMode: "instant",       // 'instant' | 'timed_out'
       timedEnabled: false,
-      timeLimitMinutes: 20  // 1..50 regular practice, 1..100 Whole Revision
+      timeLimitMinutes: 20,       // 1..50 regular practice, 1..100 Whole Revision
+      questionLimitMode: "all",   // 'all' | 'custom'
+      questionLimitCount: 20      // 1..max available in selected set
     },
     quiz: null,          // active quiz session object
     lastResult: null,    // last computed results object for Layer 4
@@ -61,6 +108,13 @@
 
   function clampPracticeMinutes(val, maxMinutes) {
     const limit = typeof maxMinutes === "number" && maxMinutes > 0 ? maxMinutes : MAX_PRACTICE_MINUTES;
+    const n = parseInt(val, 10);
+    if (isNaN(n) || n < 1) return 1;
+    return Math.min(limit, n);
+  }
+
+  function clampQuestionLimit(val, maxCount) {
+    const limit = typeof maxCount === "number" && maxCount > 0 ? maxCount : 3000;
     const n = parseInt(val, 10);
     if (isNaN(n) || n < 1) return 1;
     return Math.min(limit, n);
@@ -117,6 +171,7 @@
   }
 
   function getSubject(subjectId) {
+    if (subjectId === "percentage-2-0") return PERCENTAGE_2_0_SECTION;
     return DATA.subjects.find((s) => s.id === subjectId);
   }
 
@@ -127,10 +182,20 @@
   }
 
   function getQuestionsBySubject(subjectId) {
+    if (subjectId === "percentage-2-0") {
+      return DATA.questions.filter((q) => q.subject === "quant" && q.topic === "percentage-2-0");
+    }
     return DATA.questions.filter((q) => q.subject === subjectId);
   }
 
   function getQuestionsByTopic(subjectId, topicId) {
+    if (subjectId === "percentage-2-0") {
+      const topic = getTopic("percentage-2-0", topicId);
+      if (!topic) return [];
+      return DATA.questions.filter(
+        (q) => q.subject === "quant" && q.topic === "percentage-2-0" && q.sectionLabel === topic.sectionMatch
+      );
+    }
     return DATA.questions.filter((q) => q.subject === subjectId && q.topic === topicId);
   }
 
@@ -327,15 +392,27 @@
     const maxMinutes = getMaxPracticeMinutes(subjectId);
     const timeLimitMinutes = clampPracticeMinutes(prefs.timeLimitMinutes, maxMinutes);
     const durationSeconds = timedEnabled ? timeLimitMinutes * 60 : null;
+    const questionLimitMode = prefs.questionLimitMode === "custom" ? "custom" : "all";
+    const questionLimitCount = clampQuestionLimit(prefs.questionLimitCount, questions.length || 1);
 
     const launchConfig = {
       mode: "practice",
       subjectId,
       topicId,
-      practicePrefs: { marksMode, timedEnabled, timeLimitMinutes }
+      practicePrefs: {
+        marksMode,
+        timedEnabled,
+        timeLimitMinutes,
+        questionLimitMode,
+        questionLimitCount
+      }
     };
 
-    const shuffledQuestions = shufflePracticeQuestions(questions, topicKey);
+    const shuffledAll = shufflePracticeQuestions(questions, topicKey);
+    const finalQuestions =
+      questionLimitMode === "custom"
+        ? shuffledAll.slice(0, Math.min(questionLimitCount, shuffledAll.length))
+        : shuffledAll;
 
     launchQuizSession({
       mode: "practice",
@@ -343,7 +420,8 @@
       title,
       subjectId,
       topicKey,
-      questions: shuffledQuestions,
+      questions: finalQuestions,
+      totalPoolSize: questions.length,
       durationSeconds,
       positiveMarks: 1,
       negativeMarks: 0,
@@ -513,6 +591,7 @@
       subjectId: opts.subjectId,
       topicKey: opts.topicKey,
       questions: preparedQuestions,
+      totalPoolSize: opts.totalPoolSize || count,
       answers: new Array(count).fill(null),      // selected index (0..4) or null
       marked: new Array(count).fill(false),      // marked for review boolean
       currentIndex: 0,
@@ -775,15 +854,15 @@
       `;
     }).join("");
 
-    const pct20Count = getQuestionsByTopic("quant", "percentage-2-0").length;
+    const pct20Count = getQuestionsBySubject("percentage-2-0").length;
     const pct20CardHtml = pct20Count > 0 ? `
-      <button type="button" class="category-card" id="card-percentage-2-0" data-start-home-topic="quant:percentage-2-0">
+      <button type="button" class="category-card" id="card-percentage-2-0" data-open-subject="percentage-2-0">
         <div class="category-icon" aria-hidden="true">${icons.percentage20}</div>
         <h3 class="category-title">Percentage 2.0</h3>
-        <p class="category-desc">Beginner-friendly percentage practice: Basic (15), Prelims L1/L2 (25), Simplified Mains (10) &amp; PYQ (10) with plain-English steps.</p>
+        <p class="category-desc">Beginner-friendly percentage practice: Basic (15), Prelims L1/L2 (25), Simplified Mains (10) &amp; PYQ (10) with custom settings &amp; shuffling.</p>
         <div class="category-footer">
-          <span class="tabular">Easy · ${pct20Count} MCQs</span>
-          <span class="category-arrow" aria-hidden="true">Practice →</span>
+          <span class="tabular">${PERCENTAGE_2_0_SECTION.topics.length} Sections · ${pct20Count} MCQs</span>
+          <span class="category-arrow" aria-hidden="true">Explore →</span>
         </div>
       </button>
     ` : "";
@@ -955,6 +1034,7 @@
     const stats = Storage.getStats();
     const allSubjQuestions = getQuestionsBySubject(subj.id);
     const isWholeRevision = subj.id === "whole-revision";
+    const isPercentage20 = subj.id === "percentage-2-0";
     const difficulties = ["All", "Easy", "Medium", "Hard"];
     const revisionCategories = [
       { id: "All", label: `All Topics (${subj.topics.length})` },
@@ -967,7 +1047,16 @@
     const effectiveTimeMinutes = clampPracticeMinutes(prefs.timeLimitMinutes, maxMinutes);
     const presetMinutes = isWholeRevision ? [15, 30, 50, 75, 100] : [10, 15, 20, 30, 50];
 
-    const activeModeSummary = `${prefs.marksMode === "instant" ? "Instant Marks" : "Timed-Out Marks"} · ${prefs.timedEnabled ? effectiveTimeMinutes + " min" : "Untimed"}`;
+    const maxQuestionsInSubject = Math.max(1, allSubjQuestions.length);
+    const isCustomQCount = prefs.questionLimitMode === "custom";
+    const effectiveQCount = clampQuestionLimit(prefs.questionLimitCount, maxQuestionsInSubject);
+    const presetQCounts = isPercentage20
+      ? [5, 10, 15, 20, 30]
+      : isWholeRevision
+        ? [15, 25, 50, 75, 100]
+        : [10, 15, 20, 30, 50];
+
+    const activeModeSummary = `${prefs.marksMode === "instant" ? "Instant Answer" : "Timed-Out Answer"} · ${prefs.timedEnabled ? effectiveTimeMinutes + " min" : "Untimed"}`;
 
     const filteredTopics = subj.topics.filter((t) => {
       if (isWholeRevision) {
@@ -978,19 +1067,27 @@
       return t.difficulty === state.difficultyFilter;
     });
 
-    // Dynamic Practice All button target (respects active Whole Revision subject filter)
+    // Dynamic Practice All button target (respects active Whole Revision subject filter & custom question count)
     let practiceAllTopicArg = "all";
     let practiceAllCount = allSubjQuestions.length;
-    let practiceAllLabel = `Practice All (${practiceAllCount.toLocaleString()} MCQs)`;
+    let practiceAllScope = "";
     if (isWholeRevision && state.revisionCategoryFilter !== "All") {
       practiceAllTopicArg = `cat:${state.revisionCategoryFilter}`;
       const catTopicIds = new Set(filteredTopics.map((t) => t.id));
       practiceAllCount = allSubjQuestions.filter((q) => catTopicIds.has(q.topic)).length;
-      practiceAllLabel = `Practice All ${getSectionLabel(state.revisionCategoryFilter)} (${practiceAllCount.toLocaleString()} MCQs)`;
+      practiceAllScope = ` ${getSectionLabel(state.revisionCategoryFilter)}`;
     }
+    const practiceAllActual = isCustomQCount ? Math.min(effectiveQCount, practiceAllCount) : practiceAllCount;
+    const practiceAllLabel = isCustomQCount && practiceAllActual < practiceAllCount
+      ? `Practice ${practiceAllActual} Shuffled${practiceAllScope} (of ${practiceAllCount.toLocaleString()})`
+      : `Practice All${practiceAllScope} (${practiceAllCount.toLocaleString()} MCQs)`;
 
     const topicsHtml = filteredTopics.map((topic) => {
       const count = getQuestionsByTopic(subj.id, topic.id).length;
+      const attemptCount = isCustomQCount ? Math.min(effectiveQCount, count) : count;
+      const countLabel = isCustomQCount && attemptCount < count
+        ? `<strong>${attemptCount}</strong> of ${count} Questions`
+        : `<strong>${count}</strong> Questions`;
       const best = stats.topicBest[`${subj.id}:${topic.id}`];
       const catBadgeHtml = isWholeRevision && topic.category
         ? `<span class="badge badge-navy">${escapeHtml(getSectionLabel(topic.category))}</span>`
@@ -1011,7 +1108,7 @@
           </div>
           <div class="topic-card-bottom">
             <div class="topic-meta tabular">
-              <span><strong>${count}</strong> Questions</span>
+              <span>${countLabel}</span>
               <span>${escapeHtml(activeModeSummary)}</span>
               ${best ? `<span style="color: var(--emerald-700); font-weight:600;">Best: ${best.bestAccuracy}%</span>` : ""}
             </div>
@@ -1035,7 +1132,7 @@
         <div class="filter-pills" role="group" aria-label="Filter topics by difficulty">
           ${difficulties.map((diff) => `
             <button type="button" class="pill-btn ${state.difficultyFilter === diff ? "is-active" : ""}" data-diff-filter="${diff}">
-              ${diff === "All" ? `All Topics (${subj.topics.length})` : diff}
+              ${diff === "All" ? `All ${isPercentage20 ? "Sections" : "Topics"} (${subj.topics.length})` : diff}
             </button>
           `).join("")}
         </div>
@@ -1048,31 +1145,31 @@
         <div class="layer-header">
           <div>
             <h1 class="layer-title">${escapeHtml(subj.name)}</h1>
-            <p class="layer-subtitle">${escapeHtml(subj.tagline)}. Select a focused topic set below or practice all ${allSubjQuestions.length.toLocaleString()} questions in one session.</p>
+            <p class="layer-subtitle">${escapeHtml(subj.tagline)}. Customize answer mode, timer, and how many shuffled questions to attempt at a time.</p>
           </div>
           <button type="button" class="btn btn-primary" id="practice-all-subject-btn">
             ${escapeHtml(practiceAllLabel)}
           </button>
         </div>
 
-        <!-- Practice Mode Settings (Instant Marks vs Timed-Out Marks & Timed Practice up to 50 min) -->
+        <!-- Practice Mode Settings (Instant vs Timed-Out Answer, Timer & Questions at a Time) -->
         <section class="practice-settings-bar" aria-label="Practice session settings">
           <div class="setting-group">
             <div class="setting-label-row">
-              <span class="setting-label">Marks Display Mode</span>
+              <span class="setting-label">Answer Mode</span>
             </div>
-            <div class="segmented-control" role="group" aria-label="Marks display mode">
+            <div class="segmented-control" role="group" aria-label="Answer display mode">
               <button type="button" class="seg-btn ${prefs.marksMode === "instant" ? "is-active" : ""}" data-marks-mode="instant" id="opt-marks-instant">
-                Instant Marks
+                Instant Answer
               </button>
               <button type="button" class="seg-btn ${prefs.marksMode === "timed_out" ? "is-active" : ""}" data-marks-mode="timed_out" id="opt-marks-timed-out">
-                Timed-Out Marks
+                Timed-Out Answer
               </button>
             </div>
             <p class="setting-hint">
               ${prefs.marksMode === "instant"
-                ? "Live score &amp; step-by-step explanation shown immediately after each answer."
-                : "Exam-style: answers stay hidden and full marks are revealed upon submit or time expiry."}
+                ? "Live marks &amp; step-by-step answer explanation shown immediately after each click."
+                : "Exam-style: answers stay hidden and full marks + solutions are revealed on submit or time expiry."}
             </p>
           </div>
 
@@ -1100,7 +1197,34 @@
                   <span>min</span>
                 </label>
               </div>
-            ` : `<p class="setting-hint">Stopwatch tracks your pace with no countdown cutoff. Switch to <strong>Timed Countdown</strong> to set a limit up to ${maxMinutes} minutes.</p>`}
+            ` : `<p class="setting-hint">Stopwatch tracks your pace with no cutoff. Switch to <strong>Timed Countdown</strong> to set a limit up to ${maxMinutes} minutes.</p>`}
+          </div>
+
+          <div class="setting-group">
+            <div class="setting-label-row">
+              <span class="setting-label">Questions at a Time</span>
+              <span class="badge badge-easy">Auto-Shuffled</span>
+            </div>
+            <div class="segmented-control" role="group" aria-label="Questions per attempt mode">
+              <button type="button" class="seg-btn ${!isCustomQCount ? "is-active" : ""}" data-qlimit-mode="all" id="opt-qlimit-all">
+                All Questions
+              </button>
+              <button type="button" class="seg-btn ${isCustomQCount ? "is-active" : ""}" data-qlimit-mode="custom" id="opt-qlimit-custom">
+                Custom Count
+              </button>
+            </div>
+            ${isCustomQCount ? `
+              <div class="timer-config-row">
+                ${presetQCounts.map((c) => `
+                  <button type="button" class="time-chip ${effectiveQCount === c ? "is-active" : ""}" data-qlimit-preset="${c}">${c}Q</button>
+                `).join("")}
+                <label class="time-input-wrap" for="practice-qcount-input">
+                  <span>Custom:</span>
+                  <input type="number" class="time-input tabular" id="practice-qcount-input" min="1" max="${maxQuestionsInSubject}" value="${effectiveQCount}" aria-label="Number of questions to attempt (1 to ${maxQuestionsInSubject})" />
+                  <span>Qs</span>
+                </label>
+              </div>
+            ` : `<p class="setting-hint">Questions &amp; options shuffle fresh every attempt. Switch to <strong>Custom Count</strong> to pick how many questions to attempt at a time.</p>`}
           </div>
         </section>
 
@@ -1140,6 +1264,28 @@
     if (timeInput) {
       timeInput.addEventListener("change", () => {
         state.practicePrefs.timeLimitMinutes = clampPracticeMinutes(timeInput.value, maxMinutes);
+        renderSubjectLayer();
+      });
+    }
+
+    rootEl.querySelectorAll("[data-qlimit-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.practicePrefs.questionLimitMode = btn.dataset.qlimitMode;
+        renderSubjectLayer();
+      });
+    });
+
+    rootEl.querySelectorAll("[data-qlimit-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.practicePrefs.questionLimitCount = clampQuestionLimit(btn.dataset.qlimitPreset, maxQuestionsInSubject);
+        renderSubjectLayer();
+      });
+    });
+
+    const qCountInput = document.getElementById("practice-qcount-input");
+    if (qCountInput) {
+      qCountInput.addEventListener("change", () => {
+        state.practicePrefs.questionLimitCount = clampQuestionLimit(qCountInput.value, maxQuestionsInSubject);
         renderSubjectLayer();
       });
     }
@@ -1518,12 +1664,15 @@
 
     let modeSubtitle = "Mock Test Mode · +1 / −0.25 Marking";
     if (qz.mode === "practice") {
-      const marksLabel = isInstant ? "Instant Marks" : "Timed-Out Marks (Revealed on Submit / Timeout)";
+      const marksLabel = isInstant ? "Instant Answer" : "Timed-Out Answer (Revealed on Submit / Timeout)";
+      const countLabel = qz.totalPoolSize && qz.questions.length < qz.totalPoolSize
+        ? `${qz.questions.length} of ${qz.totalPoolSize} Shuffled`
+        : `${qz.questions.length} Shuffled`;
       const timeLabel = qz.isCountdown ? `${Math.round(qz.durationSeconds / 60)} min Countdown` : "Untimed";
-      modeSubtitle = `Practice Mode · ${marksLabel} · ${timeLabel}`;
+      modeSubtitle = `Practice Mode · ${marksLabel} · ${countLabel} · ${timeLabel}`;
     }
 
-    const subtopicBadgeText = q.subject === "whole-revision" && q.sectionLabel
+    const subtopicBadgeText = (q.subject === "whole-revision" || q.topic === "percentage-2-0") && q.sectionLabel
       ? q.sectionLabel
       : (topic ? topic.name : "");
 
