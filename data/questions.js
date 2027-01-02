@@ -94,7 +94,7 @@ window.BANKING_DATA = {
       id: "whole-revision",
       name: "Whole Revision",
       shortName: "Whole Revision",
-      tagline: "32 topic-wise Mains-level tough revision tests across Reasoning, Quant & English (3,000 MCQs · A–E)",
+      tagline: "32 topic-wise Mains-level revision tests across Reasoning, Quant & English (3,009 MCQs · A–E)",
       accent: "#047857",
       topics: [
         // Reasoning (12 topics — 1,000 Tough MCQs)
@@ -110,7 +110,7 @@ window.BANKING_DATA = {
         { id: "wr-reas-seating-puzzles", name: "Seating Arrangement & Logic Puzzles", category: "reasoning", difficulty: "Hard", csvFile: "wr_reasoning_seating_puzzles.csv", description: "Circular tables, linear rows, floor-flat & multi-attribute Mains scheduling puzzles" },
         { id: "wr-reas-critical-reasoning", name: "Critical Reasoning (Mains Level)", category: "reasoning", difficulty: "Hard", csvFile: "wr_reasoning_critical_reasoning.csv", description: "Implicit assumptions, strengthening/weakening arguments, inferences & courses of action" },
         { id: "wr-reas-data-sufficiency", name: "Data Sufficiency", category: "reasoning", difficulty: "Hard", csvFile: "wr_reasoning_data_sufficiency.csv", description: "Two- and three-statement sufficiency evaluation for banking reasoning problems" },
-        // Quantitative Aptitude (10 topics — 1,000 Tough MCQs)
+        // Quantitative Aptitude (10 topics — 1,009 MCQs)
         { id: "wr-quant-number-series", name: "Number Series (Missing & Wrong Term)", category: "quant", difficulty: "Hard", csvFile: "wr_quant_number_series.csv", description: "Mains-level missing and wrong-term series with squares, cubes, primes & alternating ops" },
         { id: "wr-quant-quadratic-equations", name: "Quadratic Equations (x vs y)", category: "quant", difficulty: "Hard", csvFile: "wr_quant_quadratic_equations.csv", description: "Root comparison between quadratic pairs with large coefficients & sign-rule traps" },
         { id: "wr-quant-simplification-bodmas", name: "Simplification & BODMAS (Mains)", category: "quant", difficulty: "Hard", csvFile: "wr_quant_simplification_bodmas.csv", description: "Multi-step percentage, root, fraction & power calculations under high-speed accuracy" },
@@ -119,7 +119,7 @@ window.BANKING_DATA = {
         { id: "wr-quant-si-ci", name: "Simple & Compound Interest", category: "quant", difficulty: "Hard", csvFile: "wr_quant_si_ci.csv", description: "Half-yearly/quarterly compounding, SI-CI differences, installments & rate finding" },
         { id: "wr-quant-time-work-pipes", name: "Time, Work, Pipes & Cisterns", category: "quant", difficulty: "Hard", csvFile: "wr_quant_time_work_pipes.csv", description: "Efficiency ratios, alternate-day work, leaving mid-task & inlet/outlet tank drills" },
         { id: "wr-quant-tsd-trains-boats", name: "Time, Speed, Distance, Trains & Boats", category: "quant", difficulty: "Hard", csvFile: "wr_quant_tsd_trains_boats.csv", description: "Relative speed, train crossings, upstream/downstream boats & variable speed journeys" },
-        { id: "wr-quant-percentage-mixture", name: "Percentage, Mixture & Alligation", category: "quant", difficulty: "Hard", csvFile: "wr_quant_percentage_mixture.csv", description: "Election/population percentage problems, weighted mixtures & repeated replacement" },
+        { id: "wr-quant-percentage-mixture", name: "Percentage (Chapter 03)", category: "quant", difficulty: "Hard", csvFile: "wr_quant_percentage_mixture.csv", description: "109 MCQs from Ace Quant Chapter 03: Basic (15), Prelims L1 (29), Prelims L2 (24), Mains (15) & PYQ (26)" },
         { id: "wr-quant-prob-pc-mensuration", name: "Probability, P&C & Mensuration", category: "quant", difficulty: "Hard", csvFile: "wr_quant_prob_pc_mensuration.csv", description: "Conditional ball/card probabilities, committee combinations & 2D/3D surface/volume" },
         // English Language (10 topics — 1,000 Tough MCQs)
         { id: "wr-eng-error-spotting", name: "Error Spotting (Grammar & Usage)", category: "english", difficulty: "Hard", csvFile: "wr_english_error_spotting.csv", description: "5-segment Mains grammar spotting covering conditionals, modifiers, inversion & agreement" },
