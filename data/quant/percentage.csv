@@ -1,51 +1,51 @@
 Q_No,Topic_ID,Section,Difficulty,Passage,Question,Option_A,Option_B,Option_C,Option_D,Correct_Answer,Explanation
-1,percentages,Percentage,Easy,,Successive increase of 10% and 20% equals:,30%,32%,34%,36%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 32%.
-2,percentages,Percentage,Easy,,20% of 450 is:,80,85,90,95,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 90.
-3,percentages,Percentage,Easy,,"If A is 25% more than B, B is less than A by:",20%,25%,16.67%,30%,(a),Applying the standard Percentage formula/method to the given values yields Option (A): 20%.
-4,percentages,Percentage,Easy,,Fraction equivalent of 37.5%:,1/8,3/8,5/8,7/8,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 3/8.
-5,percentages,Percentage,Easy,,A number increased by 20% becomes 600. Original number?,480,500,520,540,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 500.
-6,percentages,Percentage,Easy,,Successive +10% then −10% net effect:,0%,−1%,+1%,−2%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): −1%.
-7,percentages,Percentage,Easy,,60 is what % of 240?,20%,25%,30%,40%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 25%.
-8,percentages,Percentage,Easy,,Population 1000 grows 10% yearly. After 2 years?,1100,1200,1210,1220,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 1210.
-9,percentages,Percentage,Easy,,"Price up 25%, consumption cut to keep spend same. Cut %?",15%,20%,25%,30%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 20%.
-10,percentages,Percentage,Easy,,15% of x = 45. x = ?,200,250,300,350,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 300.
-11,percentages,Percentage,Easy,,1/6 as a percentage:,12.5%,16.67%,20%,25%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 16.67%.
-12,percentages,Percentage,Easy,,Salary 40000 raised by 15%. New salary?,44000,45000,46000,48000,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 46000.
-13,percentages,Percentage,Easy,,30% of 200 + 40% of 300 = ?,160,180,200,220,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 200.
-14,percentages,Percentage,Easy,,"If 40% pass, % failing is:",40%,50%,60%,70%,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 60%.
-15,percentages,Percentage,Easy,,0.08 as a percentage:,0.8%,8%,80%,0.08%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 8%.
-16,percentages,Percentage,Easy,,Price down 20% to 800. Original price?,960,1000,1040,1100,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 1000.
-17,percentages,Percentage,Easy,,5% of 1200 = ?,50,60,70,80,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
-18,percentages,Percentage,Easy,,Successive −20% and −10% equals:,−28%,−30%,−32%,−26%,(a),Applying the standard Percentage formula/method to the given values yields Option (A): −28%.
-19,percentages,Percentage,Easy,,12.5% as fraction:,1/4,1/6,1/8,1/10,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 1/8.
-20,percentages,Percentage,Easy,,90 is what % of 300?,25%,30%,35%,40%,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 30%.
-21,percentages,Percentage,Easy,,10% of 5000 = ?,400,500,600,700,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 500.
-22,percentages,Percentage,Easy,,25% of 800 = ?,150,180,200,220,(c),Applying the standard Percentage formula/method to the given values yields Option (C): 200.
-23,percentages,Percentage,Easy,,50% of 640 = ?,300,320,340,360,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 320.
-24,percentages,Percentage,Easy,,75% of 200 = ?,125,150,175,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 150.
-25,percentages,Percentage,Easy,,1% of 10000 = ?,10,100,1000,1,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 100.
-26,percentages,Percentage,Easy,,20% of 1000 = ?,100,200,300,400,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 200.
-27,percentages,Percentage,Easy,,30% of 500 = ?,100,150,200,250,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 150.
-28,percentages,Percentage,Easy,,40% of 250 = ?,80,100,120,140,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 100.
-29,percentages,Percentage,Easy,,60% of 400 = ?,200,240,260,280,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 240.
-30,percentages,Percentage,Easy,,80% of 300 = ?,200,240,260,280,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 240.
-31,percentages,Percentage,Easy,,90% of 200 = ?,160,180,190,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 180.
-32,percentages,Percentage,Easy,,15% of 400 = ?,50,60,70,80,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
-33,percentages,Percentage,Easy,,35% of 200 = ?,60,70,80,90,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 70.
-34,percentages,Percentage,Easy,,45% of 400 = ?,160,180,200,220,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 180.
-35,percentages,Percentage,Easy,,55% of 200 = ?,100,110,120,130,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 110.
-36,percentages,Percentage,Easy,,65% of 200 = ?,120,130,140,150,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 130.
-37,percentages,Percentage,Easy,,85% of 200 = ?,160,170,180,190,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 170.
-38,percentages,Percentage,Easy,,95% of 200 = ?,180,190,195,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 190.
-39,percentages,Percentage,Easy,,2% of 5000 = ?,50,100,150,200,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 100.
-40,percentages,Percentage,Easy,,3% of 2000 = ?,40,60,80,100,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
-41,percentages,Percentage,Easy,,4% of 3000 = ?,100,120,140,160,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 120.
-42,percentages,Percentage,Easy,,6% of 500 = ?,20,30,40,50,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 30.
-43,percentages,Percentage,Easy,,7% of 400 = ?,24,28,32,36,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 28.
-44,percentages,Percentage,Easy,,8% of 500 = ?,30,40,50,60,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 40.
-45,percentages,Percentage,Easy,,9% of 300 = ?,21,27,30,33,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 27.
-46,percentages,Percentage,Easy,,12% of 500 = ?,50,60,70,80,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
-47,percentages,Percentage,Easy,,16% of 250 = ?,30,40,50,60,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 40.
-48,percentages,Percentage,Easy,,18% of 500 = ?,80,90,100,110,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 90.
-49,percentages,Percentage,Easy,,22% of 500 = ?,100,110,120,130,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 110.
-50,percentages,Percentage,Easy,,24% of 500 = ?,100,120,140,160,(b),Applying the standard Percentage formula/method to the given values yields Option (B): 120.
+1,percentages,Percentage,Easy,,Successive increase of 10% and 20% equals:,36%,34%,30%,32%,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 32%.
+2,percentages,Percentage,Easy,,20% of 450 is:,95,85,90,80,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 90.
+3,percentages,Percentage,Easy,,"If A is 25% more than B, B is less than A by:",20%,16.67%,25%,30%,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 20%.
+4,percentages,Percentage,Easy,,Fraction equivalent of 37.5%:,7/8,3/8,5/8,1/8,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 3/8.
+5,percentages,Percentage,Easy,,A number increased by 20% becomes 600. Original number?,480,520,500,540,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 500.
+6,percentages,Percentage,Easy,,Successive +10% then −10% net effect:,−2%,+1%,−1%,0%,(C),Applying the standard Percentage formula/method to the given values yields Option (C): −1%.
+7,percentages,Percentage,Easy,,60 is what % of 240?,40%,30%,20%,25%,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 25%.
+8,percentages,Percentage,Easy,,Population 1000 grows 10% yearly. After 2 years?,1210,1100,1220,1200,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 1210.
+9,percentages,Percentage,Easy,,"Price up 25%, consumption cut to keep spend same. Cut %?",15%,25%,20%,30%,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 20%.
+10,percentages,Percentage,Easy,,15% of x = 45. x = ?,250,300,350,200,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 300.
+11,percentages,Percentage,Easy,,1/6 as a percentage:,12.5%,25%,20%,16.67%,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 16.67%.
+12,percentages,Percentage,Easy,,Salary 40000 raised by 15%. New salary?,45000,46000,48000,44000,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 46000.
+13,percentages,Percentage,Easy,,30% of 200 + 40% of 300 = ?,220,180,200,160,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 200.
+14,percentages,Percentage,Easy,,"If 40% pass, % failing is:",40%,50%,70%,60%,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 60%.
+15,percentages,Percentage,Easy,,0.08 as a percentage:,8%,0.08%,80%,0.8%,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 8%.
+16,percentages,Percentage,Easy,,Price down 20% to 800. Original price?,1100,1000,1040,960,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 1000.
+17,percentages,Percentage,Easy,,5% of 1200 = ?,50,70,60,80,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 60.
+18,percentages,Percentage,Easy,,Successive −20% and −10% equals:,−30%,−28%,−26%,−32%,(B),Applying the standard Percentage formula/method to the given values yields Option (B): −28%.
+19,percentages,Percentage,Easy,,12.5% as fraction:,1/4,1/8,1/10,1/6,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 1/8.
+20,percentages,Percentage,Easy,,90 is what % of 300?,35%,25%,40%,30%,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 30%.
+21,percentages,Percentage,Easy,,10% of 5000 = ?,400,600,500,700,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 500.
+22,percentages,Percentage,Easy,,25% of 800 = ?,200,220,180,150,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 200.
+23,percentages,Percentage,Easy,,50% of 640 = ?,300,340,320,360,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 320.
+24,percentages,Percentage,Easy,,75% of 200 = ?,150,175,200,125,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 150.
+25,percentages,Percentage,Easy,,1% of 10000 = ?,10,1,1000,100,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 100.
+26,percentages,Percentage,Easy,,20% of 1000 = ?,400,100,300,200,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 200.
+27,percentages,Percentage,Easy,,30% of 500 = ?,150,200,250,100,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 150.
+28,percentages,Percentage,Easy,,40% of 250 = ?,100,80,120,140,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 100.
+29,percentages,Percentage,Easy,,60% of 400 = ?,200,240,280,260,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 240.
+30,percentages,Percentage,Easy,,80% of 300 = ?,200,280,240,260,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 240.
+31,percentages,Percentage,Easy,,90% of 200 = ?,200,180,190,160,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 180.
+32,percentages,Percentage,Easy,,15% of 400 = ?,50,80,60,70,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 60.
+33,percentages,Percentage,Easy,,35% of 200 = ?,70,90,60,80,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 70.
+34,percentages,Percentage,Easy,,45% of 400 = ?,180,160,220,200,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 180.
+35,percentages,Percentage,Easy,,55% of 200 = ?,120,130,110,100,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 110.
+36,percentages,Percentage,Easy,,65% of 200 = ?,150,140,130,120,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 130.
+37,percentages,Percentage,Easy,,85% of 200 = ?,180,160,190,170,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 170.
+38,percentages,Percentage,Easy,,95% of 200 = ?,195,180,200,190,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 190.
+39,percentages,Percentage,Easy,,2% of 5000 = ?,150,100,200,50,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 100.
+40,percentages,Percentage,Easy,,3% of 2000 = ?,80,100,60,40,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 60.
+41,percentages,Percentage,Easy,,4% of 3000 = ?,120,140,160,100,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 120.
+42,percentages,Percentage,Easy,,6% of 500 = ?,50,20,40,30,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 30.
+43,percentages,Percentage,Easy,,7% of 400 = ?,36,28,24,32,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 28.
+44,percentages,Percentage,Easy,,8% of 500 = ?,40,50,60,30,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 40.
+45,percentages,Percentage,Easy,,9% of 300 = ?,27,33,30,21,(A),Applying the standard Percentage formula/method to the given values yields Option (A): 27.
+46,percentages,Percentage,Easy,,12% of 500 = ?,70,60,50,80,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 60.
+47,percentages,Percentage,Easy,,16% of 250 = ?,50,30,60,40,(D),Applying the standard Percentage formula/method to the given values yields Option (D): 40.
+48,percentages,Percentage,Easy,,18% of 500 = ?,100,90,110,80,(B),Applying the standard Percentage formula/method to the given values yields Option (B): 90.
+49,percentages,Percentage,Easy,,22% of 500 = ?,120,130,110,100,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 110.
+50,percentages,Percentage,Easy,,24% of 500 = ?,140,160,120,100,(C),Applying the standard Percentage formula/method to the given values yields Option (C): 120.
