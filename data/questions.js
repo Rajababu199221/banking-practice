@@ -57,6 +57,7 @@ window.BANKING_DATA = {
         { id: "mixture-allegations", name: "Mixture & Allegations", difficulty: "Medium", csvFile: "mixture_and_allegations.csv", description: "Alligation rule, weighted mixtures, dilution, and replacement problems" },
         { id: "number-series", name: "Number Series", difficulty: "Medium", csvFile: "number_series.csv", description: "Missing and wrong number series: AP, GP, squares, cubes & alternating rules" },
         { id: "percentages", name: "Percentage", difficulty: "Easy", csvFile: "percentage.csv", description: "Percentage conversions, successive changes, comparisons & banking drills" },
+        { id: "percentage-2-0", name: "Percentage 2.0", difficulty: "Easy", csvFile: "percentage_2_0.csv", description: "60 beginner-friendly MCQs with plain-English explanations: Basic (15), Prelims L1 (15), Prelims L2 (10), Mains (10) & PYQ (10)" },
         { id: "permutation-combination", name: "Permutation & Combination", difficulty: "Hard", csvFile: "permutation_and_combination.csv", description: "Factorials, ⁿPᵣ/ⁿCᵣ formulas, word arrangements & committee selections" },
         { id: "probability", name: "Probability", difficulty: "Hard", csvFile: "probability.csv", description: "Coins, dice, playing cards, colored balls, and independent events" },
         { id: "profit-loss", name: "Profit & Loss", difficulty: "Medium", csvFile: "profit_and_loss.csv", description: "Cost price, selling price, markup, successive discounts & profit margins" },
